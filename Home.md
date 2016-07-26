@@ -3,7 +3,7 @@ Welcome to EPP 622/ LFSC 696 Bioinformatics Applications
 The purpose of this site is to provide a resource for students and instructors participating in the course.
 
 ###Lessons
-1. Wednesday, August 17th - [Introduction to Linux/ Shell Lab I] 
+1. Wednesday, August 17th - [[Introduction to Linux/ Shell Lab I]]
 2. Monday, August 22nd - Bioinformatics / Shell Lab II
    * HW1 assigned
 3. Wednesday, August 24th - HPC Resources and Newton / Shell Lab III
