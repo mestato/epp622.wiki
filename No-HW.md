@@ -13,5 +13,5 @@
 * [A Quick Guide for Developing Effective Bioinformatics Programming Skills by Joel Dudley and Atul Butte](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
 
 ##Terminal Software
-* If you are on an Apple, the default shell in all versions of Mac OS X is bash, so no need to install anything. You access bash from the Terminal (found in /Applications/Utilities). You may want to keep Terminal in your dock for this workshop.
+* If you are on an Apple, Terminal comes with the OS and is found in /Applications/Utilities
 * If you are on Windows, [install PuTTY](http://www.putty.org/)
