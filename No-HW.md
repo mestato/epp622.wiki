@@ -1,8 +1,8 @@
 ##Goals
-*Take attendance
-*Go through syllabus
-*Log into newton via terminal 
-*Learn shell commands for moving around and creating things
+* Take attendance
+* Go through syllabus
+* Log into newton via terminal 
+* Learn shell commands for moving around and creating things
 
 ##Links to materials
 *UTK's high performance computational cluster, [Newton](https://newton.utk.edu/)
