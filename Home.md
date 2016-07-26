@@ -8,7 +8,8 @@ The purpose of this site is to provide a resource for students and instructors p
 3. Wednesday, August 24th - HPC Resources and Newton / Shell Lab III
 4. Monday, August 29th -    Unix Shell IV / Python Lab I
 5. Wednesday, August 31st   Online resources and databases / Python Lab II
--  Monday, September 5th - Labor Day Holiday
+
+  Monday, September 5th - Labor Day Holiday
 6. Wednesday, September 7th -   Overview of high-throughput sequencing / Python Lab III
 7. Monday, September 12th - Test 1
 8. Wednesday, September 14th -  Pairwise sequence alignments & BLAST / BLAST Lab
