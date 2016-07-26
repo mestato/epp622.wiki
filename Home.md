@@ -36,12 +36,12 @@ The purpose of this site is to provide a resource for students and instructors p
    * HW8 due
 21. Monday, October 31st - Work on Project
 22. Wednesday, November 2nd -   Test 2 (material from 9/21 to 10/26 covered)
-23. Monday, November 7th -  Work on Project 
-24. Wednesday, November 9th -   Work on Project 
+23. Monday, November 7th - Work on Project 
+24. Wednesday, November 9th - Work on Project 
 25. Monday, November 14th - Work on Project 
-26. Wednesday, November 16th -  Work on Project 
-27. Monday, November 21st   Project Final Presentations 
-28. Wednesday, November 23rd -  Project Final Presentations 
+26. Wednesday, November 16th - Work on Project 
+27. Monday, November 21st - Project Final Presentations 
+28. Wednesday, November 23rd - Project Final Presentations 
 29. Monday, November 28th - Project Final Presentations 
 
 ###Extra Credit Opportunities
