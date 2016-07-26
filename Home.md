@@ -2,6 +2,8 @@ Welcome to EPP 622/ LFSC 696 Bioinformatics Applications
 --------------------------------------------------------
 The purpose of this site is to provide a resource for students and instructors participating in the course.
 
+[Syllabus Version 1](https://github.com/mestato/epp622/blob/2016/EPP622-2016syllabusv1.pdf)
+
 ###Lessons
 1. Wednesday, August 17th - [[Introduction to Linux/ Shell Lab I]]
 2. Monday, August 22nd - Bioinformatics / Shell Lab II
