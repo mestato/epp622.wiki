@@ -11,24 +11,20 @@
 Slides - Bioinformatics and Unix
 
 Laboratory
-* [[Day 1 Review]]
-* Lab Part 1: [[Exploring Files]]
- * du
- * unzip/gunzip
- * tar
- * wc
- * wildcards
- * output redirect
- * cat
- * sort
- * head
- * tail
- * uniq
- * |
- * stdin/stdout
- * wget
- * man
- * less
+[[Day 1 Review]]
+
+Lab Part 1: [[Exploring Files]]
+Skills:
+ * check the size of a file
+ * decompress a file (.gz, .zip, .tar.gz)
+ * use wildcards to specify more than one file
+ * redirect command output to a file
+ * view a file
+ * sort a file
+ * look at the top or bottom of a file
+ * pipe output from one command to another
+ * download data from an http URL
+ * look at documentation for a shell command
 * Lab Part 2: [[Loops]]
  * Write a loop that applies one or more commands separately to each file in a set of files.
  * Trace the values taken on by a loop variable during execution of the loop.
