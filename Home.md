@@ -10,7 +10,7 @@ The purpose of this site is to provide a resource for students and instructors p
 3. Wednesday, August 24th - HPC Resources and Newton / Shell Lab III (Readings assigned)
 4. Monday, August 29th -    Unix Shell IV / Python Lab I (HW2 assigned; **HW1 due**)
 5. Wednesday, August 31st   Online resources and databases / Python Lab II
-   Monday, September 5th - Labor Day Holiday  
+* _Monday, September 5th - Labor Day Holiday_  
 6. Wednesday, September 7th -   Overview of high-throughput sequencing / Python Lab III (HW3 assigned; **HW2 due**)
 7. Monday, September 12th -  Pairwise sequence alignments & BLAST / BLAST Lab (Readings assigned)
 8. Wednesday, September 14th - Applications of DNA sequencing / Python Lab IV (HW4 assigned; **HW3 due**)
