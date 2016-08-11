@@ -1,17 +1,6 @@
 Loops in the Shell
 ==================
 
-> ## Learning Objectives 
->
-> *   Write a loop that applies one or more commands separately to each file in a set of files.
-> *   Trace the values taken on by a loop variable during execution of the loop.
-> *   Explain the difference between a variable's name and its value.
-> *   Explain why spaces and some punctuation characters shouldn't be used in file names.
-> *   Demonstrate how to see what commands have recently been executed.
-> *   Re-run recently executed commands without retyping them.
-
-We'll be using a new directory for this lesson. Move into 
-
 ~~~
 lesson2/data/users/nelle/creatures
 ~~~
