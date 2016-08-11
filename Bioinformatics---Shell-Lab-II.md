@@ -13,5 +13,21 @@ Slides - Bioinformatics and Unix
 Laboratory
 * [[Day 1 Review]]
 * Lab Part 1: [[Exploring Files]]
+ *du
+ *unzip/gunzip
+ *tar
+ *wc
+ *wildcards
+ *output redirect
+ *cat
+ *sort
+ *head
+ *tail
+ *uniq
+ * |
+ *stdin/stdout
+ *wget
+ *man
+ *less
 * Lab Part 2: [[Loops]]
 * Homework 
