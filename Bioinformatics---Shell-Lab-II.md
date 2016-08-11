@@ -12,7 +12,7 @@ Slides - Bioinformatics and Unix
 
 Laboratory
 * [[Day 1 Review]]
-* 
+* [[Exploring Files]]
 
 * You should already have an account with UTK's high performance computational cluster, [Newton](https://newton.utk.edu/)
  * (If not, [register here](https://newton.utk.edu/manager/))
