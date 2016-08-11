@@ -5,7 +5,7 @@
 * Learn shell commands for moving around and creating things
 
 ##Materials
-You are going to use a **shell** and the **ssh** protocol to log into a **server**. (You'll need to understand the words in bold)
+You are going to use a **shell** and the **ssh** protocol to log into a **server**. 
 
 * You should already have an account with UTK's high performance computational cluster, [Newton](https://newton.utk.edu/)
  * (If not, [register here](https://newton.utk.edu/manager/))
