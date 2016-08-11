@@ -14,6 +14,7 @@ Laboratory
 [[Day 1 Review]]
 
 Lab Part 1: [[Exploring Files]]
+
 Skills:
  * check the size of a file
  * decompress a file (.gz, .zip, .tar.gz)
@@ -25,11 +26,14 @@ Skills:
  * pipe output from one command to another
  * download data from an http URL
  * look at documentation for a shell command
-* Lab Part 2: [[Loops]]
- * Write a loop that applies one or more commands separately to each file in a set of files.
- * Trace the values taken on by a loop variable during execution of the loop.
- * Explain the difference between a variable's name and its value.
- * Explain why spaces and some punctuation characters shouldn't be used in file names.
- * Demonstrate how to see what commands have recently been executed.
- * Re-run recently executed commands without retyping them.
-* Homework 
+Lab Part 2: [[Loops]]
+
+Skills:
+ * write a loop that applies one or more commands separately to each file in a set of files.
+ * trace the values taken on by a loop variable during execution of the loop.
+ * explain the difference between a variable's name and its value.
+ * explain why spaces and some punctuation characters shouldn't be used in file names.
+ * demonstrate how to see what commands have recently been executed.
+ * re-run recently executed commands without retyping them.
+
+**Homework**
