@@ -6,7 +6,12 @@
 
 ##Links to materials
 * UTK's high performance computational cluster, [Newton](https://newton.utk.edu/)
-* [Lessons 1-4 of Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
+ * [SSH from Mac](https://newton.utk.edu/doc/Documentation/ConnectingFromAMacOSDesktop)
+ * SSH from Windows options:
+  * If you are feeling adventurous and have Windows 10, then try out the new [Windows Subsystem for Linux](http://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/)
+  * [PuTTY](https://newton.utk.edu/doc/Documentation/ConnectingFromAWindowsDesktop) - supported by OIT
+  * [MobaXterm](http://mobaxterm.mobatek.net/) - more features
+* Lessons 1-4 of [Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
  * [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/)
  * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/)
  * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/)
