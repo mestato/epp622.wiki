@@ -5,7 +5,9 @@
 * Learn shell commands for moving around and creating things
 
 ##Links to materials
-* UTK's high performance computational cluster, [Newton](https://newton.utk.edu/)
+* You should already have an account with UTK's high performance computational cluster, [Newton](https://newton.utk.edu/)
+ * (If not, [register here](https://newton.utk.edu/manager/))
+* Log into newton via ssh
  * [SSH from Mac](https://newton.utk.edu/doc/Documentation/ConnectingFromAMacOSDesktop)
  * SSH from Windows options:
    * If you are feeling adventurous and have Windows 10, then try out the new [Windows Subsystem for Linux](http://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/)
