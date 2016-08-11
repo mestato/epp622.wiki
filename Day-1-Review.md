@@ -1,7 +1,4 @@
-Review of last class
---------------------
 * newton log in
-* if your shell isn't working and you are on Windows, don't despair, just grab [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 
 #### vocabulary
 * shell
