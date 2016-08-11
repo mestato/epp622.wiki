@@ -10,6 +10,7 @@
  * [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/)
  * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/)
  * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/)
+ * [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/)
 
 ##Readings
 * [So you want to be a computational biologist? By Nick Loman & Mick Watson](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
