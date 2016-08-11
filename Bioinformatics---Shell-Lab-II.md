@@ -10,7 +10,6 @@
 
 Slides - Bioinformatics and Unix
 
-Laboratory
 [[Day 1 Review]]
 
 ####Lab Part 1: [[Exploring Files]]
@@ -28,7 +27,7 @@ Skills:
  * look at documentation for a shell command
 
 
-Lab Part 2: [[Loops]]
+####Lab Part 2: [[Loops]]
 
 Skills:
  * write a loop that applies one or more commands separately to each file in a set of files.
