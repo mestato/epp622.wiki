@@ -6,7 +6,10 @@
 
 ##Links to materials
 * UTK's high performance computational cluster, [Newton](https://newton.utk.edu/)
-* [Lessons 1-3 of Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
+* [Lessons 1-4 of Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
+** [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/)
+** []()
+** []()
 
 ##Readings
 * [So you want to be a computational biologist? By Nick Loman & Mick Watson](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
