@@ -89,7 +89,7 @@ Finally,
 the command that's actually being run is our old friend `head`,
 so this loop prints out the first three lines of each data file in turn.
 
-> ## Follow the Prompt {.callout}
+> ## Follow the Prompt 
 >
 > The shell prompt changes from `$` to `>` and back again as we were
 > typing in our loop. The second prompt, `>`, is different to remind
@@ -166,7 +166,7 @@ when `$filename` expanded to `basilisk.dat`, the shell would try to run `basilis
 Finally,
 the `head` and `tail` combination selects lines 81-100 from whatever file is being processed.
 
-> ## Spaces in Names {.callout}
+> ## Spaces in Names 
 > 
 > Filename expansion in loops is another reason you should not use spaces in filenames.
 > Suppose our data files are named:
@@ -244,7 +244,7 @@ The second time, the command is:
 mv unicorn.dat original-unicorn.dat
 ~~~
 
-> ## Measure Twice, Run Once {.callout}
+> ## Measure Twice, Run Once 
 > 
 > A loop is a way to do many things at once --- or to make many mistakes at
 > once if it does the wrong thing. One way to check what a loop *would* do
@@ -401,7 +401,7 @@ and edits it to read:
 $ for datafile in *[AB].txt; do echo $datafile; bash goostats $datafile stats-$datafile; done
 ~~~
 
-> ## Beginning and End (Ctrl-A, Ctrl-E) {.callout}
+> ## Beginning and End (Ctrl-A, Ctrl-E)
 >
 > We can move to the beginning of a line in the shell by typing `^A`
 > (which means Control-A)
@@ -428,7 +428,7 @@ to examine one of the output files.
 It looks good,
 so she decides to get some coffee and catch up on her reading.
 
-> ## Those Who Know History Can Choose to Repeat It {.callout}
+> ## Those Who Know History Can Choose to Repeat It 
 > 
 > Another way to repeat previous work is to use the `history` command to
 > get a list of the last few hundred commands that have been executed, and
