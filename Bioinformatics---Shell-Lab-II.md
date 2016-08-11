@@ -13,7 +13,7 @@ Slides - Bioinformatics and Unix
 Laboratory
 [[Day 1 Review]]
 
-Lab Part 1: [[Exploring Files]]
+####Lab Part 1: [[Exploring Files]]
 
 Skills:
  * check the size of a file
@@ -26,6 +26,8 @@ Skills:
  * pipe output from one command to another
  * download data from an http URL
  * look at documentation for a shell command
+
+
 Lab Part 2: [[Loops]]
 
 Skills:
