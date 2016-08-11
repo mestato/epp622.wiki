@@ -7,42 +7,34 @@ The purpose of this site is to provide a resource for students and instructors p
 ###Lessons
 1. Wednesday, August 17th - [[Introduction to Linux/ Shell Lab I]] (Readings assigned)
 2. Monday, August 22nd - Bioinformatics / Shell Lab II (HW1 assigned)
-3. Wednesday, August 24th - HPC Resources and Newton / Shell Lab III
+3. Wednesday, August 24th - HPC Resources and Newton / Shell Lab III (Readings assigned)
 4. Monday, August 29th -    Unix Shell IV / Python Lab I (HW2 assigned; **HW1 due**)
 5. Wednesday, August 31st   Online resources and databases / Python Lab II
-
    Monday, September 5th - Labor Day Holiday  
-6. Wednesday, September 7th -   Overview of high-throughput sequencing / Python Lab III
-   * HW3 assigned; HW2 due
-7. Monday, September 12th -  Pairwise sequence alignments & BLAST / BLAST Lab
-8. Wednesday, September 14th - Applications of DNA sequencing / Python Lab IV
-   * HW4 assigned; HW3 due
-9. Monday, September 19th - Short Read QC and Mapping / DNASeq Lab I
-10. Wednesday, September 21st -  Variant Calling and Visualization / DNASeq Lab II
-   * HW5 assigned; HW4 due
-11. Monday, September 26th - Test 1 (all material through 9/19 covered)
-12. Wednesday, September 28th - Genome Assembly / DNASeq Lab III
-13. Monday, October 3rd -   Genome Annotation /  Biopython Lab
-   * HW6 assigned; HW5 due
-14. Wednesday, October 5th -  RNAseq Intro / RNASeq Lab I 
-15. Monday, October 10th -   Differential Expression Statistics / RNASeq Lab II 
-   * HW7 assigned; HW6 due
-16. Wednesday, October 12th -  Transcriptome Assembly / RNASeq Lab III 
-17. Monday, October 17th -   Project Proposal Presentations
-18. Wednesday, October 19th -  HMMs and Gene Networks / RNASeq Lab IV 
-   * HW8 assigned; HW7 due
-19. Monday, October 24th -   Metagenomics and 16S Amplicon Sequencing / 16S Lab I
-20. Wednesday, October 26th - Version Control with Github / 16S Lab II
-   * HW8 due
+6. Wednesday, September 7th -   Overview of high-throughput sequencing / Python Lab III (HW3 assigned; **HW2 due**)
+7. Monday, September 12th -  Pairwise sequence alignments & BLAST / BLAST Lab (Readings assigned)
+8. Wednesday, September 14th - Applications of DNA sequencing / Python Lab IV (HW4 assigned; **HW3 due**)
+9. Monday, September 19th - Short Read QC and Mapping / DNASeq Lab I (Readings assigned)
+10. Wednesday, September 21st -  Variant Calling and Visualization / DNASeq Lab II (HW5 assigned; **HW4 due**)
+11. Monday, September 26th - **Test 1** (all material through 9/19 covered)
+12. Wednesday, September 28th - Genome Assembly / DNASeq Lab III (Readings assigned)
+13. Monday, October 3rd -   Genome Annotation /  Biopython Lab (HW6 assigned; **HW5 due**)
+14. Wednesday, October 5th -  RNAseq Intro / RNASeq Lab I (Readings assigned)
+15. Monday, October 10th -   Differential Expression Statistics / RNASeq Lab II (HW7 assigned; **HW6 due**)
+16. Wednesday, October 12th -  Transcriptome Assembly / RNASeq Lab III (Readings assigned)
+17. Monday, October 17th -   **Project Proposal Presentations**
+18. Wednesday, October 19th -  HMMs and Gene Networks / RNASeq Lab IV (HW8 assigned; **HW7 due**)
+19. Monday, October 24th -   Metagenomics and 16S Amplicon Sequencing / 16S Lab I (Readings assigned)
+20. Wednesday, October 26th - Version Control with Github / 16S Lab II (**HW8 due**)
 21. Monday, October 31st - Work on Project
-22. Wednesday, November 2nd -   Test 2 (material from 9/21 to 10/26 covered)
+22. Wednesday, November 2nd -   **Test 2** (material from 9/21 to 10/26 covered)
 23. Monday, November 7th - Work on Project 
 24. Wednesday, November 9th - Work on Project 
 25. Monday, November 14th - Work on Project 
 26. Wednesday, November 16th - Work on Project 
-27. Monday, November 21st - Project Final Presentations 
-28. Wednesday, November 23rd - Project Final Presentations 
-29. Monday, November 28th - Project Final Presentations 
+27. Monday, November 21st - **Project Final Presentations**
+28. Wednesday, November 23rd - **Project Final Presentations**
+29. Monday, November 28th - **Project Final Presentations**
 
 ###Extra Credit Opportunities
 1. Attendance at OIT training for one of the following topics. Get Geri or the instructor to email me that you attended. 5 points added to a test grade. [OIT Schedule of Training](https://oit.utk.edu/Training/Pages/default.aspx)
