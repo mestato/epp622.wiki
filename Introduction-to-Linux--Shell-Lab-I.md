@@ -23,5 +23,5 @@ You are going to use a **shell** and the **ssh** protocol to log into a **server
 
 ##Readings
 * [So you want to be a computational biologist? By Nick Loman & Mick Watson](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
-* [A Quick Guide for Developing Effective Bioinformatics Programming Skills by Joel Dudley and Atul Butte](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
+* [A Quick Guide for Developing Effective Bioinformatics Programming Skills by Joel Dudley and Atul Butte](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000589)
 
