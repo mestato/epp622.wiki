@@ -4,7 +4,9 @@
 * Log into newton via terminal 
 * Learn shell commands for moving around and creating things
 
-##Links to materials
+##Materials
+You are going to use a **shell** and the **ssh** protocol to log into a **server**. (You'll need to understand the words in bold)
+
 * You should already have an account with UTK's high performance computational cluster, [Newton](https://newton.utk.edu/)
  * (If not, [register here](https://newton.utk.edu/manager/))
 * Log into newton via ssh
@@ -23,6 +25,3 @@
 * [So you want to be a computational biologist? By Nick Loman & Mick Watson](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
 * [A Quick Guide for Developing Effective Bioinformatics Programming Skills by Joel Dudley and Atul Butte](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
 
-##Terminal Software
-* If you are on an Apple, Terminal comes with the OS and is found in /Applications/Utilities
-* If you are on Windows, [install PuTTY](http://www.putty.org/)
