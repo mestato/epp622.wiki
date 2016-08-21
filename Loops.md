@@ -263,42 +263,73 @@ mv unicorn.dat original-unicorn.dat
 
 ####Square Brackets Wildcard
 
-The third type of wildcard in shell commands is a pair of square brackets, which can represent any of the characters enclosed in the brackets. Thus, for example, the following would provide information about all objects in the current directory that have an x, y and/or z in them:
+The third type of wildcard in shell commands is a pair of square brackets, which can represent any of the characters enclosed in the brackets. Thus, for example, the following would list all files that had an extension that begins with x, y or z:
 
-file *[xyz]*
-
-And the following would list all files that had an extension that begins with x, y or z:
-
+~~~{.bash}
 ls *.[xyz]*
+~~~
 
-The same results can be achieved by merely using the star and question mark wildcards. However, it is clearly more efficient to use the bracket wildcard.
+Navigate to  `~/lesson2/data/users/nelle`. What does this ls report?
 
-When a hyphen is used between two characters in the square brackets wildcard, it indicates a range inclusive of those two characters. For example, the following would provide information about all of the objects in the current directory that begin with any letter from a through f:
+~~~{.bash}
+ls *.[pt]*
+~~~
 
-file [a-f]*
+When a hyphen is used between two characters in the square brackets wildcard, it indicates a range inclusive of those two characters. For example, the following would list all of the objects in the current directory that begin with any letter from a through f:
 
-And the following would provide information about every object in the current directory whose name includes at least one numeral:
+~~~{.bash}
+ls [a-f]*
+~~~
 
-file *[0-9]*
+Try this in our current dir:
 
-The use of the square brackets to indicate a range can be combined with its use to indicate a list. Thus, for example, the following would provide information about all filesystem objects whose names begin with any letter from a through c or begin with s or t:
+~~~{.bash}
+ls *.[m-z]*
+~~~
 
-file [a-cst]*
+And the following would provide a list of every object in the current directory whose name includes at least one numeral:
 
-Likewise, multiple sets of ranges can be specified. Thus, for instance, the following would return information about all objects whose names begin with the first three or the final three lower case letters of the alphabet:
-
-file [a-cx-z]*
+~~~{.bash}
+ls *[0-9]*
+~~~
 
 Sometimes it can be useful to have a succession of square bracket wildcards. For example, the following would display all filenames in the current directory that consist of jones followed by a three-digit number:
 
+~~~{.bash}
 ls jones[0-9][0-9][0-9]
+~~~
 
-## An Example: Nelle's Pipeline to Process Files
-
-Nelle is now ready to process her data files. She normally runs goostats on each file one by one.
+In the directory `~/lesson2/data/users/nelle/data/elements` try
 
 ~~~{.bash}
-goostats NENE01729A.txt stats-NENE01729A.txt
+ls [A-C][c-g]*
+~~~
+
+## An Example: A Pipeline to Process Files
+
+Navigate to Nelle's data files at `~/lesson2/data/users/nelle/north-pacific-gyre/2012-07-03`. We need to help Nelle process her data files. Lets see whats in one of the data files.
+
+~~~
+cat NENE01729A.txt
+~~~
+
+Nelle normally runs goostats on each file one by one. We would like to try this out. We've got the goostats program in this directory. See if you have permission to execute.
+
+~~~
+ls -l
+~~~
+
+Add permission to execute:
+
+~~~
+chmod u+x goostats
+ls -l
+~~~
+
+Now that we can execute it, lets try it out.
+
+~~~{.bash}
+./goostats NENE01729A.txt stats-NENE01729A.txt
 ~~~
 
 goostats is a piece of software that takes an input file as the first argument, calculates some statistics, and outputs the information. The output goes into the file name provided as the second argument.
@@ -306,38 +337,20 @@ goostats is a piece of software that takes an input file as the first argument, 
 ~~~{.bash}
 cat stats-NENE01729A.txt
 ~~~
-~~~ {.output}
-0.224455411571
-1.03150932862
-1.44755225695
-~~~
 
-Since she's learning how to use loops,
-she decides to automate her work with a bash loop. She begins by building up the required commands in stages.
-Her first step is to make sure that she can select the right files --- she wants the ones whose names end in 'A' or 'B', rather than 'Z'. 
-
-Starting from her home directory, Nelle types:
+The goal is to run goostats on files twhose names end in 'A' or 'B', rather than 'Z'. Lets use a bash loop to automate the work with a bash loop. Lets build up the required commands in stages. First, lets select the files we want in a loop and make sure it works as expected.
 
 ~~~ {.bash}
-$ cd north-pacific-gyre/2012-07-03
-$ for datafile in *[AB].txt
-> do
->     echo $datafile
-> done
-~~~
-~~~ {.output}
-NENE01729A.txt
-NENE01729B.txt
-NENE01736A.txt
-...
-NENE02043A.txt
-NENE02043B.txt
+for datafile in *[AB].txt
+do
+echo $datafile
+done
 ~~~
 
-Her next step is to decide
+The next step is to decide
 what to call the files that the `goostats` analysis program will create.
 Prefixing each input file's name with "stats" seems simple,
-so she modifies her loop to do that:
+so lets modify the loop to do that:
 
 ~~~ {.bash}
 $ for datafile in *[AB].txt
@@ -345,23 +358,10 @@ $ for datafile in *[AB].txt
 >     echo $datafile stats-$datafile
 > done
 ~~~
-~~~ {.output}
-NENE01729A.txt stats-NENE01729A.txt
-NENE01729B.txt stats-NENE01729B.txt
-NENE01736A.txt stats-NENE01736A.txt
-...
-NENE02043A.txt stats-NENE02043A.txt
-NENE02043B.txt stats-NENE02043B.txt
-~~~
-
-She hasn't actually run `goostats` yet,
-but now she's sure she can select the right files and generate the right output filenames.
 
 Typing in commands over and over again is becoming tedious,
-though,
-and Nelle is worried about making mistakes,
-so instead of re-entering her loop,
-she presses the up arrow.
+though, so instead of re-entering the loop,
+you can press the up arrow.
 In response,
 the shell redisplays the whole loop on one line
 (using semi-colons to separate the pieces):
@@ -370,21 +370,19 @@ the shell redisplays the whole loop on one line
 $ for datafile in *[AB].txt; do echo $datafile stats-$datafile; done
 ~~~
 
-Using the left arrow key,
-Nelle backs up and changes the command `echo` to `goostats`:
+Using the left arrow key, back up and changes the command `echo` to `./goostats`:
 
 ~~~ {.bash}
-$ for datafile in *[AB].txt; do bash goostats $datafile stats-$datafile; done
+$ for datafile in *[AB].txt; do bash ./goostats $datafile stats-$datafile; done
 ~~~
 
-When she presses enter,
-the shell runs the modified command.
-However, nothing appears to happen --- there is no output.
-After a moment, Nelle realizes that since her script doesn't print anything to the screen any longer,
-she has no idea whether it is running, much less how quickly.
-She kills the job by typing **Control-C**,
-uses up-arrow to repeat the command,
-and edits it to read:
+Nothing appears to happen --- there is no output.
+However, the script doesn't print anything to the screen any longer, its putting all 
+the output into the output files.
+This is frustrating as we have no idea whether it is running, much less how quickly.
+ You can kill the job by typing **Control-C**,
+use the up-arrow to repeat the command,
+and edit it to read:
 
 ~~~ {.bash}
 $ for datafile in *[AB].txt; do echo $datafile; bash goostats $datafile stats-$datafile; done
@@ -396,7 +394,7 @@ $ for datafile in *[AB].txt; do echo $datafile; bash goostats $datafile stats-$d
 > (which means Control-A)
 > and to the end using `^E`.
 
-When she runs her program now,
+When we run the program now,
 it produces one line of output every five seconds or so:
 
 ~~~ {.output}
@@ -406,35 +404,22 @@ NENE01736A.txt
 ...
 ~~~
 
-1518 times 5 seconds,
-divided by 60,
-tells her that her script will take about two hours to run.
-As a final check,
-she opens another terminal window,
-goes into `north-pacific-gyre/2012-07-03`,
-and uses `cat stats-NENE01729B.txt`
-to examine one of the output files.
-It looks good,
-so she decides to get some coffee and catch up on her reading.
+Done!
 
 > ## Those Who Know History Can Choose to Repeat It 
 > 
 > Another way to repeat previous work is to use the `history` command to
 > get a list of the last few hundred commands that have been executed, and
 > then to use `!123` (where "123" is replaced by the command number) to
-> repeat one of those commands. For example, if Nelle types this:
+> repeat one of those commands. For example, if you type this:
 > 
 > ~~~
-> $ history | tail -5
->   456  ls -l NENE0*.txt
->   457  rm stats-NENE01729B.txt.txt
->   458  bash goostats NENE01729B.txt stats-NENE01729B.txt
->   459  ls -l NENE0*.txt
->   460  history
+> history | tail -5
 > ~~~
 > 
-> then she can re-run `goostats` on `NENE01729B.txt` simply by typing
+> then she can re-run the command of your choice with:
 > `!458`.
+> (Modified to the number of hte line you wish to rerun)
 
 
 Attribution
