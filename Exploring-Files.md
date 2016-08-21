@@ -452,6 +452,31 @@ less white_oak_hqSSR_seqs.fasta
 
 The same commands (q to exit, f for forward one page, b for back one page, etc) will work while using less.
 
+#### File Ownership and Permissions
+All files and directories have an owner and a group. When you create a file or make a copy of a file to your own workspace, you are (usually) the owner. You can check this with `ls -l`. 
+
+To view permissions, you can also use the information from `ls -l`. This gives you the permissions in a 9 letter format, such as 'rwxrwxrwx' or 'r--r--r--'. The first three letters indicate permissions for the file owner (r for read, w for write and x for execute). The next three letters indicate the permissions for the group, and the final three letters for the world.
+
+Lets add write permissions to the pdb files. 
+
+~~~ {.bash}
+chmod a+w *pdb
+ls -l
+~~~
+
+This is dangerous, as now anyone on newton could overwrite your files! Lets change it back to no write permissions.
+
+~~~ {.bash}
+chmod a-w *pdb
+ls -l
+~~~
+
+If you need to edit a file, you can give only yourself (not everyone) write permissions
+
+~~~ {.bash}
+chmod u+w cubane.pdb
+ls -l
+~~~
 
 Attribution
 -----------
