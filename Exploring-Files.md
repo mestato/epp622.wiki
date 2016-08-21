@@ -35,6 +35,8 @@ $ du -skh *
 
 Compress/Decompress
 -------------------
+You will commonly run into files that are compressed. The ending of the filename will tell you the type of compression and, based on that information, you can run a command line utility to decompress. The most common compression types: *.gz, *.tar.gz, *.zip
+
 #### zip
 This file has been compressed by zip (as indicated by the .zip extension). We need to un-zip it in order to read or use it:
 
