@@ -1,6 +1,6 @@
 Loops in the Shell
 ==================
-
+Navigate to:
 ~~~
 lesson2/data/users/nelle/creatures
 ~~~
