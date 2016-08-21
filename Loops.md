@@ -404,7 +404,7 @@ NENE01736A.txt
 ...
 ~~~
 
-Done!
+If you check the output for each file, you should see different results. We have finished writing a successful loop to execute a program on a list of files.
 
 > ## Those Who Know History Can Choose to Repeat It 
 > 
@@ -417,7 +417,7 @@ Done!
 > history | tail -5
 > ~~~
 > 
-> then she can re-run the command of your choice with:
+> then you can re-run the command of your choice with:
 > ~~~
 > !458
 > ~~~
