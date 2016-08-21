@@ -418,8 +418,10 @@ Done!
 > ~~~
 > 
 > then she can re-run the command of your choice with:
-> `!458`.
-> (Modified to the number of hte line you wish to rerun)
+> ~~~
+> !458
+> ~~~
+> (Modified to the number of the line you wish to rerun)
 
 
 Attribution
