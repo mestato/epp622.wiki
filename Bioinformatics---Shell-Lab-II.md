@@ -39,4 +39,5 @@ Skills:
 
 **Homework**
 Due August 27th - submit to Blackboard.
-[[HW1]]
+
+**[[HW1]]**
