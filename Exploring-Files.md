@@ -163,7 +163,7 @@ $ wc -l *.pdb
 ~~~
 
 We can also use `-w` to get only the number of words,
-or `-c` to get only the number of bytess.
+or `-c` to get only the number of characters.
 
 Which of these files is shortest?
 It's an easy question to answer when there are only six files,
@@ -181,13 +181,10 @@ The shell will create the file if it doesn't exist,
 or overwrite the contents of that file if it does.
 (This is why there is no screen output:
 everything that `wc` would have printed has gone into the file `lengths.txt` instead.)
-`ls lengths.txt` confirms that the file exists:
+`ls` confirms that the file exists:
 
 ~~~ {.bash}
-$ ls lengths.txt
-~~~
-~~~ {.output}
-lengths.txt
+$ ls 
 ~~~
 
 #### cat
@@ -412,16 +409,6 @@ can be combined with every other program that behaves this way as well.
 You can *and should* write your programs this way
 so that you and other people can put those programs into pipes to multiply their power.
 
-> ## Redirecting Input
-> 
-> As well as using `>` to redirect a program's output, we can use `<` to
-> redirect its input, i.e., to read from a file instead of from standard
-> input. For example, instead of writing `wc ammonia.pdb`, we could write
-> `wc < ammonia.pdb`. In the first case, `wc` gets a command line
-> parameter telling it what file to open. In the second, `wc` doesn't have
-> any command line parameters, so it reads from standard input, but we
-> have told the shell to send the contents of `ammonia.pdb` to `wc`'s
-> standard input.
 
 > ## Overwriting Output vs. Concatenating Output {.callout}
 > 
@@ -432,7 +419,7 @@ so that you and other people can put those programs into pipes to multiply their
 
 
 #### Wget
-There are two common tools allow you to download files from HTTP, HTTPS, FTP (i.e. the internet): one is wget, one is curl. We'll use wget in this course. 
+There are two common tools allow you to download files from HTTP, HTTPS, FTP (i.e. the internet): one is wget, one is curl. We'll mostly use wget in this course. 
 
 ~~~ {.bash}
 	wget http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_oak_hqSSR_seqs.fasta
