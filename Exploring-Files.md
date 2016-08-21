@@ -129,6 +129,9 @@ $ wc *.pdb
  107  819 6081 total
 ~~~
 
+The first column is the number of lines, the second is the number of words and the third is the number of characters.
+
+
 > ## Wildcards 
 > 
 > `*` is a **wildcard**. It matches zero or more
