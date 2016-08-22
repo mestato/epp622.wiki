@@ -37,7 +37,7 @@ Skills:
  * demonstrate how to see what commands have recently been executed.
  * re-run recently executed commands without retyping them.
 
-**Homework**
+##Homework
 Due August 27th - submit to Blackboard.
 
 **[[HW1]]**
