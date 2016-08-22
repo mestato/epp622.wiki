@@ -5,8 +5,8 @@ Upload to blackboard by Monday August 28th.
 
 1. You type `pwd` and the terminal output is `/data/home/username/data/reads`. Your home directory is `/data/home/username`. You wish to return to your home directory. Which of these commands will work? (More than one answer may be correct, specify yes or no for each)
 
-   * cd ~
-   * cd ..
+   a. cd ~
+   b. cd ..
    * cd ../..
    * cd /data/home/username
 
