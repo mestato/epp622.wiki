@@ -33,7 +33,7 @@ Consider the filesystem below.
 
    Inside that directory, there are files of RNA sequence reads. The reads come in pairs (forward and reverse). For each library (GA2, GA3, GA4) there should always be the same number of forward reads (file R1) and reverse reads (R2). 
 
-Decompress any compressed files and report size of each of the 6 files in human-readable format.
+   Decompress any compressed files and report size of each of the 6 files in human-readable format.
 
 8. What command would you use to remove write permissions from both GA2 read files for everyone?
 
