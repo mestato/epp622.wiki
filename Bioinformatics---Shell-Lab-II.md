@@ -41,3 +41,12 @@ Skills:
 Due Monday August 29th - submit via Blackboard.
 
 **[[HW1]]**
+
+##More Ways to Learn Linux
+[Command Line Bootcamp](http://rik.smith-unna.com/command_line_bootcamp/?id=id8t6xrvf5azb23a1u5pi7ldi)
+
+This site lets you practice your command line skills right in the browser, no need to log into newton. Be warned, all your files and folders will disappear if you linger for over an hour.
+
+[linuxcommand.org](http://linuxcommand.org/)
+
+Another site for learning the basics, including navigation, manipulating files and shell scripts.
