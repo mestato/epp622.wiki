@@ -25,15 +25,15 @@ Consider the filesystem below.
 6. You are now in the directory /home/Zaphod/VogonData (i.e. you type `pwd` and the terminal returns `/home/Zaphod/VogonData`). Write a loop to concatenate all of the text files that begin with "poem" into a file named "VogonPoetry.txt". 
 
 
-The remaining questions are about a set of files you need to download and examine. Copy this directory and all of its contents to your home directory on newton:
+7. The remaining questions are about a set of files you need to download and examine. Copy this directory and all of its contents to your home directory on newton:
 
-~~~
-`/lustre/projects/staton/teaching/epp622/2/mangled_reads/`
-~~~
+   ~~~
+   `/lustre/projects/staton/teaching/epp622/2/mangled_reads/`
+   ~~~
 
-Inside that directory, there are files of RNA sequence reads. The reads come in pairs (forward and reverse). For each library (GA2, GA3, GA4) there should always be the same number of forward reads (file R1) and reverse reads (R2). 
-	
-7. Decompress any compressed files and report size of each of the 6 files in human-readable format.
+   Inside that directory, there are files of RNA sequence reads. The reads come in pairs (forward and reverse). For each library (GA2, GA3, GA4) there should always be the same number of forward reads (file R1) and reverse reads (R2). 
+
+Decompress any compressed files and report size of each of the 6 files in human-readable format.
 
 8. What command would you use to remove write permissions from both GA2 read files for everyone?
 
@@ -47,5 +47,5 @@ Inside that directory, there are files of RNA sequence reads. The reads come in 
 
 Attribution
 -----------
-This material is made available under the [Creative Commons Attribution license](https://creativecommons.org/licenses/by/4.0/legalcode). Much of the material has been adapted from lessons by [Software Carpentry](http://software-carpentry.org/lessons.html).
+This material is made available under the [Creative Commons Attribution license](https://creativecommons.org/licenses/by/4.0/legalcode). Some material has been adapted from lessons by [Software Carpentry](http://software-carpentry.org/lessons.html).
 
