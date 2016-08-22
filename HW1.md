@@ -10,7 +10,8 @@ Upload to blackboard by Monday August 28th.
    b. cd ..
 
    c. cd ../..
-   * cd /data/home/username
+   
+   d. cd /data/home/username
 
 2. Consider the filesystem below. You type `pwd`. The terminal returns `/home/Trillian`. What will `ls ../Zaphod` display?
 
