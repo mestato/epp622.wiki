@@ -3,8 +3,7 @@ HW1
 Upload to blackboard by Monday August 28th. 
 
 Consider the filesystem below. 
-
-![](epp622/HGGfilesystem.jpg)
+![](mestato/epp622/blob/master/HGGfilesystem.jpg)
 
 1. You type `pwd`. The terminal returns `/home/Trillian/robots/Marvin`. Your home directory is `/home/Trillian`. You wish to return to your home directory. Which of these commands will work? (More than one answer may be correct, specify yes or no for each)
 
