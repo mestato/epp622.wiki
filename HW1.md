@@ -23,7 +23,7 @@ Consider the filesystem below.
 
 5. You haven't changed directories (i.e. you type `pwd` and the terminal still returns `/home/Trillian`). What is a relative path to the folder Zaphod?
 
-6. You are now in the directory /home/Zaphod/VogonData (i.e. you type `pwd` and the terminal returns `/home/Zaphod/VogonData`). Write a loop to concatenate all of the text files that begin with "poem" into a file named "VogonPoetry.txt". 
+6. You are now in the directory /home/Zaphod/VogonData (i.e. you type `pwd` and the terminal returns `/home/Zaphod/VogonData`). Write a for loop to concatenate all of the text files that begin with "poem" into a file named "VogonPoetry.txt". 
 
 
 7. The remaining questions are about a set of files you need to download and examine. Copy this directory and all of its contents to your home directory on newton:
