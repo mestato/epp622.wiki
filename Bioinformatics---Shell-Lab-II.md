@@ -38,6 +38,6 @@ Skills:
  * re-run recently executed commands without retyping them.
 
 ##Homework
-Due August 27th - submit to Blackboard.
+Due Monday August 29th - submit via Blackboard.
 
 **[[HW1]]**
