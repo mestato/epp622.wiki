@@ -1,9 +1,10 @@
 HW1
 ---
-
 Upload to blackboard by Monday August 28th. 
 
-1. You type `pwd` and the terminal output is `/data/home/username/data/reads`. Your home directory is `/data/home/username`. You wish to return to your home directory. Which of these commands will work? (More than one answer may be correct, specify yes or no for each)
+Consider the filesystem below. 
+
+1. You type `pwd`. The terminal returns `/home/Trillian/robots/Marvin`. Your home directory is `/home/Trillian`. You wish to return to your home directory. Which of these commands will work? (More than one answer may be correct, specify yes or no for each)
 
    a. cd ~
 
@@ -11,9 +12,9 @@ Upload to blackboard by Monday August 28th.
 
    c. cd ../..
    
-   d. cd /data/home/username
+   d. cd /home/Trillian
 
-2. Consider the filesystem below. You type `pwd`. The terminal returns `/home/Trillian`. What will `ls ../Zaphod` display?
+2. You type `pwd`. The terminal returns `/home/Trillian`. What will `ls ../Zaphod` display?
 
 3. You haven't changed directories (i.e. you type `pwd` and the terminal still returns `/home/Trillian`). You wish to move the robots directory inside of the spaceships directory. What command will accomplish this?
 
