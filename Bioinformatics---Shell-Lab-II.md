@@ -8,7 +8,7 @@
 
 ##Materials
 
-Slides - Bioinformatics and Unix
+[Slides - Bioinformatics and Unix](https://github.com/mestato/epp622/blob/master/Lesson2-BioinformaticsAndUnix.pdf)
 
 [[Day 1 Review]]
 
