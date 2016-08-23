@@ -41,6 +41,9 @@ The purpose of this site is to provide a resource for students and instructors p
 ###Extra Credit Opportunities
 1. Attendance at OIT training for one of the following topics. Get Geri or the instructor to email me that you attended. 5 points added to a test grade. [OIT Schedule of Training](https://oit.utk.edu/Training/Pages/default.aspx)
  * Linux 1 (Introduction to the Linux Command Line)
+   * [Sept 9th 3pm, Greve 520, register online](https://workshop.utk.edu/workshopinfo.php?workshop=35)
  * Newton 1 (Introduction to Newton HPC)
+   * [Sept 16th 3pm, Greve 520, register online](https://workshop.utk.edu/workshopinfo.php?workshop=42)
  * R 1 (R Programming)
- * SQLite 1 (Basics)
+   * [Sept 15th 2pm, Greve 520, register online](https://workshop.utk.edu/workshopinfo.php?workshop=52)
+
