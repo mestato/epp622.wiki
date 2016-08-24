@@ -94,7 +94,7 @@ or on a different file like this:
 $ ./middle.sh pentane.pdb
 ~~~
 
-> ## Double-Quotes Around Arguments {.callout}
+> ## Double-Quotes Around Arguments
 >
 > We put the `$1` inside of double-quotes in case the filename happens to contain any spaces.
 > The shell uses whitespace to separate arguments,
@@ -174,7 +174,7 @@ wc -l "$@" | sort -n
 $ ./sorted.sh *.pdb ../creatures/*.dat
 ~~~
 
-> ## Why Isn't It Doing Anything? {.callout}
+> ## Why Isn't It Doing Anything?
 >
 > What happens if a script is supposed to process a bunch of files, but we
 > don't give it any filenames? For example, what if we type:
@@ -243,7 +243,7 @@ The file `redo-figure-3.sh` now contains:
 After a moment's work in an editor to remove the serial numbers on the commands,
 we have a completely accurate record of how we created that figure.
 
-> ## Unnumbering {.callout}
+> ## Unnumbering
 >
 > You could also use `colrm` (short for "column removal") to remove the
 > serial numbers on the previous commands.
