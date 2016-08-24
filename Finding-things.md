@@ -74,7 +74,7 @@ $ cat haiku.txt
 ~~~
 
 
-> ## Forever, or Five Years {.callout}
+> ## Forever, or Five Years
 >
 > We haven't linked to the original haikus because they don't appear to be on *Salon*'s site any longer.
 > As [Jeff Rothenberg said](http://www.clir.org/pubs/archives/ensuring.pdf),
@@ -330,4 +330,4 @@ about them."
 
 Attribution
 -----------
-This material is made available under the [Creative Commons Attribution license](https://creativecommons.org/licenses/by/4.0/legalcode). Much of the material has been adapted from lessons by [Software Carpentry](http://software-carpentry.org/lessons.html).
+This material is made available under the [Creative Commons Attribution license](https://creativecommons.org/licenses/by/4.0/legalcode). Much of the material is directly from (or has been adapted from) lessons by [Software Carpentry](http://software-carpentry.org/lessons.html).
