@@ -1,7 +1,7 @@
 Unix: Finding Things
 ====================
 ---
-> ## Learning Objectives {.objectives}
+> ## Learning Objectives 
 >
 > *   Use `grep` to select lines from text files that match simple patterns.
 > *   Use `find` to find files whose names match simple patterns.
