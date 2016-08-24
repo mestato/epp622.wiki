@@ -7,7 +7,7 @@ The purpose of this site is to provide a resource for students and instructors p
 ###Lessons
 1. Wednesday, August 17th - [[Introduction to Linux/ Shell Lab I]] (Readings assigned)
 2. Monday, August 22nd - [[Bioinformatics / Shell Lab II]] (HW1 assigned)
-3. Wednesday, August 24th - HPC Resources and Newton / Shell Lab III (Readings assigned)
+3. Wednesday, August 24th - [[HPC Resources and Newton / Shell Lab III]] (Readings assigned)
 4. Monday, August 29th -    Unix Shell IV / Python Lab I (HW2 assigned; **HW1 due**)
 5. Wednesday, August 31st   Online resources and databases / Python Lab II
 
