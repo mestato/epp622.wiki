@@ -213,28 +213,12 @@ Sure enough,
 ~~~ {.bash}
 $ find . -type d
 ~~~
-~~~ {.output}
-./
-./data
-./thesis
-./tools
-./tools/old
-~~~
 
 If we change `-type d` to `-type f`,
 we get a listing of all the files instead:
 
 ~~~ {.bash}
 $ find . -type f
-~~~
-~~~ {.output}
-./haiku.txt
-./tools/stats
-./tools/old/oldtool
-./tools/format
-./thesis/empty-draft.md
-./data/one.txt
-./data/two.txt
 ~~~
 
 `find` automatically goes into subdirectories,
@@ -246,9 +230,6 @@ we can use `-maxdepth` to restrict the depth of search:
 ~~~ {.bash}
 $ find . -maxdepth 1 -type f
 ~~~
-~~~ {.output}
-./haiku.txt
-~~~
 
 The opposite of `-maxdepth` is `-mindepth`,
 which tells `find` to only report things that are at or below a certain depth.
@@ -257,20 +238,11 @@ which tells `find` to only report things that are at or below a certain depth.
 ~~~ {.bash}
 $ find . -mindepth 2 -type f
 ~~~
-~~~ {.output}
-./data/one.txt
-./data/two.txt
-./tools/format
-./tools/stats
-~~~
 
 Now let's try matching by name:
 
 ~~~ {.bash}
 $ find . -name *.txt
-~~~
-~~~ {.output}
-./haiku.txt
 ~~~
 
 We expected it to find all the text files,
@@ -294,28 +266,27 @@ This way,
 ~~~ {.bash}
 $ find . -name '*.txt'
 ~~~
-~~~ {.output}
-./data/one.txt
-./data/two.txt
-./haiku.txt
-~~~
 
-> ## Listing vs. Finding {.callout}
+> ## Listing vs. Finding 
 >
 > `ls` and `find` can be made to do similar things given the right options,
 > but under normal circumstances,
 > `ls` lists everything it can,
 > while `find` searches for things with certain properties and shows them.
 
+## Binary Files 
 
-> ## Binary Files {.callout}
->
-> The commands we have learned find things in text files. Many types
-> of data are in binary format, which is more readable for a computer, 
-> but not readable for humans. Try to perform a "head" or "tail" command on
-> a gzipped file to see an example of what binary looks like when it is
-> printed. Other examples of binary files include images, databases and
-> some executable software programs.
+The commands we have learned find things in text files. Many types
+of data are in binary format, which is more readable for a computer, 
+but not readable for humans. Try to perform a "head" or "tail" command on
+a gzipped file to see an example of what binary looks like when it is
+printed. Other examples of binary files include images, databases and
+some executable software programs.
+
+~~~
+cp /lustre/projects/staton/teaching/epp622/2/mangled_reads/GA3_S3.R1.trimmed.paired.fastq.gz .
+head GA3_S3.R1.trimmed.paired.fastq.gz
+~~~
 
 The Unix shell is older than most of the people who use it. It has
 survived so long because it is one of the most productive programming
