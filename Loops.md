@@ -293,18 +293,6 @@ And the following would provide a list of every object in the current directory 
 ls *[0-9]*
 ~~~
 
-Sometimes it can be useful to have a succession of square bracket wildcards. For example, the following would display all filenames in the current directory that consist of jones followed by a three-digit number:
-
-~~~{.bash}
-ls jones[0-9][0-9][0-9]
-~~~
-
-In the directory `~/lesson2/data/users/nelle/data/elements` try
-
-~~~{.bash}
-ls [A-C][c-g]*
-~~~
-
 ## An Example: A Pipeline to Process Files
 
 Navigate to Nelle's data files at `~/lesson2/data/users/nelle/north-pacific-gyre/2012-07-03`. We need to help Nelle process her data files. Lets see whats in one of the data files.
