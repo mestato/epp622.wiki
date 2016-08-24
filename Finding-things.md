@@ -169,15 +169,16 @@ Quit the `man` pages by typing "q".
 > these is **regular expressions**, which
 > is what the "re" in "grep" stands for.) Regular expressions are both complex
 > and powerful; if you want to do complex searches, please look at the lesson
-> on [our website](http://software-carpentry.org/v4/regexp/index.html). As a taster, we can
+> on [the software carpentry website](http://v4.software-carpentry.org/regexp/patterns.html). 
+> As a taster, we can
 > find lines that have an 'o' in the second position like this:
 >
->     $ grep -E '^.o' haiku.txt
+>     $ grep '^.o' haiku.txt
 >     You bring fresh toner.
 >     Today it is not working
 >     Software is like that.
 >
-> We use the `-E` flag and put the pattern in quotes to prevent the shell
+> We put the pattern in quotes to prevent the shell
 > from trying to interpret it. (If the pattern contained a '\*', for
 > example, the shell would try to expand it before running `grep`.) The
 > '\^' in the pattern anchors the match to the start of the line. The '.'
@@ -191,7 +192,7 @@ Again,
 it has a lot of options;
 to show how the simplest ones work, we'll use the directory tree shown below.
 
-![File Tree for Find Example](fig/find-file-tree.svg)
+![File Tree for Find Example](http://swcarpentry.github.io/shell-novice/fig/find-file-tree.svg)
 
 Nelle's `writing` directory contains one file called `haiku.txt` and four subdirectories:
 `thesis` (which is sadly empty),
