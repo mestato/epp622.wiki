@@ -10,7 +10,7 @@ Copy in a file to use for the lesson
 ~~~ {.bash}
 $ cp /lustre/projects/staton/teaching/epp622/2/shell-novice-data.zip .
 $ cp /lustre/projects/staton/teaching/epp622/2/green_ash.tar.gz .
-$ cp /lustre/projects/staton/teaching/epp622/2/mangled_reads/GA1_S1.R1.trimmed.paired.fastq.gz .
+$ cp /lustre/projects/staton/teaching/epp622/2/mangled_reads/GA3_S3.R2.trimmed.paired.fastq.gz .
 ~~~
 
 #### File Sizes
@@ -51,7 +51,7 @@ Note that the zip file does not disappear. Its still available.
 Another common type of compressed file uses gzip. Gzip is a better version of zip (and you'll see it much more often). Extension is .gz.
 
 ~~~ {.bash}
-$ gunzip GA1_S1.R1.trimmed.paired.fastq.gz .
+$ gunzip GA3_S3.R2.trimmed.paired.fastq.gz .
 $ ls	
 ~~~
 
