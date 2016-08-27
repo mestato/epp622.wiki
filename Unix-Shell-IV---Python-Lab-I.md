@@ -8,4 +8,5 @@
 * Lab Part 1 - [[Newton Jobs]]
 * Slides - [Python Background](https://github.com/mestato/epp622/blob/master/Lesson4-Slides-Python.pdf)
 * Lab Part 2 - From Python For Biologists, Chapter 2 [Printing and manipulating text](http://pythonforbiologists.com/index.php/introduction-to-python-for-biologists/2-printing-and-manipulating-text/)
+
 ## HW
