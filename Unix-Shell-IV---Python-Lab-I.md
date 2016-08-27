@@ -6,7 +6,7 @@
 
 ## Materials
 * Lab Part 1 - [[Newton Jobs]]
-* Slides - Python
-* Lab Part 2 - Intro to Python
+* Slides - [Python Background](https://github.com/mestato/epp622/blob/master/Lesson4-Slides-Python.pdf)
+* Lab Part 2 - [[Intro to Python]]
 
 ## HW
