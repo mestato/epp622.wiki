@@ -1,6 +1,5 @@
 ## Goals
-* Transfer files to and from Newton
-* Write job scripts and submit to Newton
+* Write job scripts (simple, parallel and MPI) and submit to Newton
 * Learn about Python the programming language
 * Intro to writing Python code - basics of manipulating text
 
