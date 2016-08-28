@@ -12,22 +12,22 @@ Upload to blackboard by Wednesday, September 7th, 11:59pm.
 4. You would like to know What are all the files in the /data/users/nelle/data/molecules whose file name includes the letter t. The you would like to sort that list. What single command would you use to get this result?
 
 5. You have just received sequence data. (Located at 
-/lustre/projects/staton/teaching/epp622/3/GA3_S3.R1.trimmed.paired.fasta). You would like to discover restriction enzyme cut sites in this sequence data.For each of the following REs, how many lines in the file have the specified cut sites? (One answer per RE and it is safe to assume the sequence names will not match). 
+/lustre/projects/staton/teaching/epp622/3/GA3_S3.R1.trimmed.paired.fasta). You would like to discover restriction enzyme cut sites in this sequence data.For each of the following restriction enzymes (PstI, SbfI and MspI), how many lines in the file have the specified cut sites? (One answer per RE and it is safe to assume the names of each sequence in the files will not match). 
 
-	PstI CTGCAG
+	PstI: CTGCAG
 	
-	SbfI CCTGCAGG
+	SbfI: CCTGCAGG
 	
-	MspI CCGG
+	MspI: CCGG
 
 
 6. (Continued from 5). Grep returns the number of lines that have a pattern, not the total instances of a pattern in a file. (So if a pattern is on the same line twice, that is only reported as 1 match). Knowing this, what is the total number of times each RE cut site is contained in the file? (Hint: Investigate the grep man pages for the -o flag. And then think about using a pipe to another tool. Google is a great resource too.)
 
-	PstI CTGCAG
+	PstI: CTGCAG
 	
-	SbfI CCTGCAGG
+	SbfI: CCTGCAGG
 	
-	MspI CCGG
+	MspI: CCGG
 
 
 
@@ -45,14 +45,14 @@ following commands:
 	./script.sh '*.pdb' -1 -1
 	~~~
 
-	Which of the following outputs would you expect to see? (Or create the script and find out!)
+	Which of the following outputs would you expect to see? (Or create the script and find out! Don't forget to change the permissions to allow you to execute the script.)
 
 	A. All of the lines between the first and the last lines of each file ending in `*.pdb`in the molecules directory
 	
-	B. The first and the last line of each file ending in `*.pdb` in the molecules directory
+	B. The first line of each file ending in `*.pdb` in the molecules directory and then the last line of each file ending in `*.pdb` in the molecules director
 	
-	C. The first and the last line of each file in the molecules directory
-	
+	C. The first line of each file in the molecules directory and then the last line of each file in the molecules directory
+
 	D. An error because of the quotes around `*.pdb`
 
 
