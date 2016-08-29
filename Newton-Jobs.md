@@ -16,6 +16,7 @@ Create a job file "test.sge". Put the following contents in it:
 ~~~{.output}
 #$ -N Test
 #$ -cwd
+#$ -S /bin/bash
 #$ -q short*
 
 hostname
