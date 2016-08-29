@@ -9,7 +9,7 @@ The purpose of this site is to provide a resource for students and instructors p
 2. Monday, August 22nd - [[Bioinformatics / Shell Lab II]] (HW1 assigned)
 3. Wednesday, August 24th - [[HPC Resources and Newton / Shell Lab III]] (Readings assigned)
 4. Monday, August 29th -    [[Unix Shell IV / Python Lab I]] (HW2 assigned; **HW1 due**)
-5. Wednesday, August 31st   [[Online resources and databases / Python Lab II]]
+5. Wednesday, August 31st   [[Nucleotide databases / Python Lab II]]
 
    _Monday, September 5th - Labor Day Holiday_  
 
