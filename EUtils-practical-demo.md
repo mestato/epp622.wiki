@@ -96,7 +96,7 @@ We know how to:
 * Use the FTP site, find each genome, and download manually or with wget
 * Build an eutils URL and use wget
 
-These aren't great options if you have 300 records. However, this turns out to be very useful when you know how to write a bash script, or write some python code or R code or perl code or something that does loops. Here's is a bash script:
+These aren't great options if you have 300 records. However, this turns out to be very useful when you know how to write a bash script, or write some python code or R code or perl code or something that does loops. Here's a bash script:
 
 ```
 cat GIs.txt | while read line
