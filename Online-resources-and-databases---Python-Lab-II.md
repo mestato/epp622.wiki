@@ -7,7 +7,7 @@
 ## Materials
 * Database slides
 * EUtils practical demo
-* SRA Toolkit practical demo
+* [[SRA Toolkit practical demo]]
 * Python for biologists Lab
 * Python for biologists exercise files OR
   * Exercise files can be found at: /lustre/projects/staton/teaching/epp622/5/exercises/chapter_3/
