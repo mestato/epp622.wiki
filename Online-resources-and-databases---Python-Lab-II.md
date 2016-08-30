@@ -6,7 +6,7 @@
 
 ## Materials
 * Database slides
-* EUtils practical demo
+* [[EUtils practical demo]]
 * [[SRA Toolkit practical demo]]
 * Python for biologists Lab
 * Python for biologists exercise files OR
