@@ -4,6 +4,9 @@ The purpose of this site is to provide a resource for students and instructors p
 
 [Syllabus Version 1](https://github.com/mestato/epp622/blob/2016/EPP622-2016syllabusv1.pdf)
 
+###Surveys
+[Getting to know you](https://docs.google.com/forms/d/e/1FAIpQLSe-nlUOcgEHpTHq7pS5GQwe3NpX7Jn_2sMgPe5VIJLX2t7JlQ/viewform)
+
 ###Lessons
 1. Wednesday, August 17th - [[Introduction to Linux/ Shell Lab I]] (Readings assigned)
 2. Monday, August 22nd - [[Bioinformatics / Shell Lab II]] (HW1 assigned)
