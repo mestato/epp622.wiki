@@ -39,4 +39,5 @@ fastq-dump -X 5 -Z SRR390728
 ~~~
 
 -X indicates to send just the first 5 reads
+
 -Z indicates to print to the terminal (standard out) instead of saving to a file
