@@ -32,3 +32,11 @@ Check out the file this yielded. This is actually still a bit odd - usually pair
 fastq-dump --split-files SRR1778760
 ~~~
 
+What if you just want to check out a file, see about read lengths and format and such? You can't use head, because you don't already have the file. Fastq-dump will also let you do that.
+
+~~~
+fastq-dump -X 5 -Z SRR390728
+~~~
+
+-X indicates to send just the first 5 reads
+-Z indicates to print to the terminal (standard out) instead of saving to a file
