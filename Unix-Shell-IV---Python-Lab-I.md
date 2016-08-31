@@ -12,3 +12,4 @@
 
 ## HW
 [[HW3]] - Upload to blackboard by Wednesday, September 7th, 11:59pm.
+[[HW2]] - Upload to blackboard by Wednesday, September 7th, 11:59pm.
