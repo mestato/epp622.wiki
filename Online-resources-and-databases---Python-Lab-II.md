@@ -5,7 +5,7 @@
 * Python Skills: read and write to files
 
 ## Materials
-* Database slides
+* [Database slides](https://github.com/mestato/epp622/blob/master/Lesson5-SRA.pdf)
 * [[EUtils practical demo]]
 * [[SRA Toolkit practical demo]]
 * Python for biologists Chapter 3 - [Reading and Writing Files](http://pythonforbiologists.com/index.php/introduction-to-python-for-biologists/reading-and-writing-files/)
