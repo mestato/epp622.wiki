@@ -99,16 +99,18 @@ We know how to:
 These aren't great options if you have 300 records. However, this turns out to be very useful when you know how to write a bash script, or write some python code or R code or perl code or something that does loops. Here's a bash script:
 
 ```
-cat GIs.txt | while read line
+cat $1 | while read line
 do
   echo $line
-  begin="http://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id="
+  begin="http://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id="
   end="&rettype=fasta&retmode=text"
   url=$begin$line$end
   echo "${url}"
-  curl $url >> GIs.fasta
+  curl $url >> $1.fasta
 done 
 ```
+
+This script searches the protein database of NCBI. It accepts a file on the command line. This file should contain the GI numbers of the records to retrieve, one per line.
 
 How would you alter this script to get genbank format instead of fasta format?
 
