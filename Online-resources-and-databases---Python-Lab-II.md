@@ -9,8 +9,8 @@
 * [[EUtils practical demo]]
 * [[SRA Toolkit practical demo]]
 * Python for biologists Chapter 3 - [Reading and Writing Files](http://pythonforbiologists.com/index.php/introduction-to-python-for-biologists/reading-and-writing-files/)
-* Python for biologists exercise files OR
-  * Exercise files can be found at: /lustre/projects/staton/teaching/epp622/5/exercises/chapter_3/
+* [Python for biologists exercise files](http://pythonforbiologists.com/index.php/exercise-files/) (use wget on newton) OR
+  * Exercise files can be copied from: /lustre/projects/staton/teaching/epp622/5/exercises/chapter_3/ (use cp on newton)
 
 ## Readings
 
