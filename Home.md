@@ -16,7 +16,7 @@ The purpose of this site is to provide a resource for students and instructors p
 
    _Monday, September 5th - Labor Day Holiday_  
 
-6. Wednesday, September 7th -   [[Overview of high-throughput sequencing / Python Lab III]] (HW3 assigned; **HW2 due**, [HW1](https://github.com/mestato/epp622/wiki/HW1-solution))
+6. Wednesday, September 7th -   [[Overview of high-throughput sequencing / Python Lab III]] (HW3 assigned; **HW2 due**, [HW1 solution](https://github.com/mestato/epp622/wiki/HW1-solution))
 7. Monday, September 12th -  Pairwise sequence alignments & BLAST / BLAST Lab (Readings assigned)
 8. Wednesday, September 14th - Applications of DNA sequencing / Python Lab IV (HW4 assigned; **HW3 due**)
 9. Monday, September 19th - Short Read QC and Mapping / DNASeq Lab I (Readings assigned)
