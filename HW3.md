@@ -1,22 +1,22 @@
 Lesson 3 Homework
 -----------------
 
-## 1. Write a single line of python code that creates a list that holds these three strings, in this order. (1 point)
+#### 1. Write a single line of python code that creates a list that holds these three strings, in this order. (1 point)
 
 
 		Fraxinus pennsylvanica
 		Castanea mollissima
 		Quercus rubra
 	
-## 2. Which element of that list would be printed by: (1 point) *Provide just the printed result*
+#### 2. Which element of that list would be printed by: (1 point) *Provide just the printed result*
 
 		print(trees[-1])
 		
-## 3. Write a simple loop to print each element of the trees list (2 points) *Provide a bit of code*
+#### 3. Write a simple loop to print each element of the trees list (2 points) *Provide a bit of code*
 
-## 4. What numbers are specified by `range(1, 31, 4)`? (1 point) *Provide a list of numbers*
+#### 4. What numbers are specified by `range(1, 31, 4)`? (1 point) *Provide a list of numbers*
 
-## 5. This script has two errors. You can assume that input_seqs.txt exists and has lines of text. Fix so that it does not have any errors. (2 points) *Provide the fixed code*: 
+#### 5. This script has two errors. You can assume that input_seqs.txt exists and has lines of text. Fix so that it does not have any errors. (2 points) *Provide the fixed code*: 
 
 		file_name = "input_seqs.txt"
 		restriction_enzyme = "CTGCAG"
@@ -27,7 +27,7 @@ Lesson 3 Homework
     		print(index)
     		
 
-## 6. This script has three errors. You can assume that input_seqs.txt exists and has lines of text. Fix so that it does not have any errors. (3 points) *Provide the fixed code*:
+#### 6. This script has three errors. You can assume that input_seqs.txt exists and has lines of text. Fix so that it does not have any errors. (3 points) *Provide the fixed code*:
 
         # open the input file
         file = open("input_seqs.txt")
