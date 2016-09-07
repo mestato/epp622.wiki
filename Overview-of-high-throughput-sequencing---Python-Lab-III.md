@@ -8,4 +8,4 @@
 * [HTS Overview Slides](https://github.com/mestato/epp622/blob/master/Lesson6_HTS_Slides.pdf)
 * Python for Biologists - [Chapter 4 Lists and Loops](http://pythonforbiologists.com/index.php/introduction-to-python-for-biologists/lists-and-loops/)
 
-## HW
+## [HW3](https://github.com/mestato/epp622/wiki/HW3)
