@@ -9,3 +9,4 @@
 * Python for Biologists - [Chapter 4 Lists and Loops](http://pythonforbiologists.com/index.php/introduction-to-python-for-biologists/lists-and-loops/)
 
 ## [HW3](https://github.com/mestato/epp622/wiki/HW3)
+Due Wednesday, September 14th at midnight.
