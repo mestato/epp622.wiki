@@ -33,6 +33,7 @@ sorted-lengths.txt:0
 ## Q4
 * solution 1: `find . -name '*t*' | sort`
 * solution 2: `ls | grep "t" | sort`
+* solution 3: `ls *t* | sort`
 
 ## Q5
 
