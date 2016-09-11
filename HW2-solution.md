@@ -34,6 +34,8 @@ grep 'ATOM' * | wc -l
 
 ## Q7
 
+choose B
+
 ```
 ==> cubane.pdb <==
 COMPND      CUBANE
@@ -70,3 +72,17 @@ END
 ==> propane.pdb <==
 END
 ```
+
+## Q8
+
+* `Hello`
+
+## Q9
+
+* `The content of the three files`
+
+## Q10
+
+* `grep "GGGCCC" $@`
+
+You can also use a `for loop` to do this. But the script above is enough. 
