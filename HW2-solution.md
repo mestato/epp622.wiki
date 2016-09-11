@@ -16,3 +16,20 @@ grep '0.001' *
 grep 'ATOM' * | wc -l
 ```
 
+## Q4
+* solution 1: `find . -name '*t*' | sort`
+* solution 2: `ls | grep "t" | sort`
+
+## Q5
+
+* PstI(13509): `grep "CTGCAG" GA3_S3.R1.trimmed.paired.fasta | wc -l`
+* SbfI(329): `grep "CCTGCAGG" GA3_S3.R1.trimmed.paired.fasta | wc -l`
+* MspI(56903): `grep "CCGG" GA3_S3.R1.trimmed.paired.fasta | wc -l`
+
+## Q6
+
+* PstI(13746): `grep -o "CTGCAG" GA3_S3.R1.trimmed.paired.fasta | wc -l`
+* SbfI(329): `grep -o "CCTGCAGG" GA3_S3.R1.trimmed.paired.fasta | wc -l`
+* MspI(62523): `grep -o "CCGG" GA3_S3.R1.trimmed.paired.fasta | wc -l`
+
+## Q7
