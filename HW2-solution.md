@@ -5,7 +5,7 @@
 
 ## Q2
 
-* grep '0.001' *
+* __ethane.pdb__ and __octane.pdb__: `grep 0.001 *`
 
 
 ## Q3
