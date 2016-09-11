@@ -33,3 +33,40 @@ grep 'ATOM' * | wc -l
 * MspI(62523): `grep -o "CCGG" GA3_S3.R1.trimmed.paired.fasta | wc -l`
 
 ## Q7
+
+```
+==> cubane.pdb <==
+COMPND      CUBANE
+
+==> ethane.pdb <==
+COMPND      ETHANE
+
+==> methane.pdb <==
+COMPND      METHANE
+
+==> octane.pdb <==
+COMPND      OCTANE
+
+==> pentane.pdb <==
+COMPND      PENTANE
+
+==> propane.pdb <==
+COMPND      PROPANE
+==> cubane.pdb <==
+END
+
+==> ethane.pdb <==
+END
+
+==> methane.pdb <==
+END
+
+==> octane.pdb <==
+END
+
+==> pentane.pdb <==
+END
+
+==> propane.pdb <==
+END
+```
