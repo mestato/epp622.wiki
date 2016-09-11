@@ -10,7 +10,24 @@
 
 ## Q3
 
-* 83 lines: `grep 'ATOM' * | wc -l`
+*  `grep -c 'ATOM' *`
+* Example output:
+```
+cubane.pdb:16
+ethane.pdb:8
+example0.sh:0
+example.sh:0
+lengths.txt:0
+methane.pdb:5
+octane.pdb:26
+pentane.pdb:17
+propane.pdb:11
+Q10.sh:0
+script.sh:0
+sorted-lengths.txt:0
+```    
+
+
 
 
 ## Q4
