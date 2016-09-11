@@ -1,20 +1,17 @@
 ## Q1
 
-```
-grep -w 'of' haiku.txt
-```
+* grep -w 'of' haiku.txt
+
 
 ## Q2
 
-```
-grep '0.001' *
-```
+* grep '0.001' *
+
 
 ## Q3
 
-```
-grep 'ATOM' * | wc -l
-```
+* 83 lines: `grep 'ATOM' * | wc -l`
+
 
 ## Q4
 * solution 1: `find . -name '*t*' | sort`
