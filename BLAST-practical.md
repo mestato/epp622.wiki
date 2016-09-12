@@ -182,6 +182,6 @@ Now run:
 	qsub newton_threaded_blast.qsh
 ~~~
 
-Note - this is limited by the number of cores per node. Check out the [newton technical details page](https://newton.utk.edu/bin/view/Main/ClusterOverview). You can't request more threads than there are cores in a single machine.
+Note - this is limited by the number of cores per node. Check out the [newton technical details page](https://newton.utk.edu/doc/Documentation/Systems/). You can't request more threads than there are cores in a single machine.
 	
 As soon as we learn some biopython, we can split the query file into multiple segments and run this as a parallel job instead of a threaded job! That's coming up soon.
