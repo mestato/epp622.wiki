@@ -41,11 +41,11 @@ Lab Exercises 8
 
 8. Make a function called "convert_dna_to_rna" that accepts a DNA sequence in an argument called "dna". The function should return the corresponding RNA sequence, ie, all T's are converted to U's.  (2 points) *Please return code of ~3-4 lines, just the function*
 
-(Hint: look at functions we learned during the very first python lesson, the ones that manipulate strings.)
+   (Hint: look at functions we learned during the very first python lesson, the ones that manipulate strings.)
 
 
 	
-##### EC A (2 points)
+#### EC A (2 points)
 Take this list of restriction enzyme cut sites and dna sequence 
 ~~~
 res = ["GAATTC", "CTGCAG", "GAAGA"]
@@ -54,9 +54,7 @@ dna = "CGCGTTTGCTGCAGCAATCAGCCCTGATTTCTCCATTGTTTCCTGTCAGTGGACTTATATTTCCCATCTTTAT
 
 Write a loop that iterates over the list, and prints the index of the RE cut site if it exists in the dna sequence (see first lesson, where we learned how to find substrings in a larger string). If it does find the RE cut site, print it, if not, print -1.
 
-
-
-###### EC B (3 points)
+#### EC B (3 points)
 Loops can exist inside of python functions. Try to write a function that:
 - takes as the first argument a dna sequence and as a second argument a list of restriction enzymes
 - for each restriction enzyme in the list, check if it exists in the dna sequence and print the index if it does
