@@ -52,7 +52,7 @@ res = ["GAATTC", "CTGCAG", "GAAGA"]
 dna = "CGCGTTTGCTGCAGCAATCAGCCCTGATTTCTCCATTGTTTCCTGTCAGTGGACTTATATTTCCCATCTTTATCGAAGAATGGACTGAACAAAAGCATCGAAAAATTCACTCTGGCTATTCCCAAATCGGTTGACTATAGCAAGAATTCCGGTATCAGCTCCACTTGT"
 ~~~
 
-Write a loop that iterates over the list, and prints the index of the RE cut site if it exists in the dna sequence (see first lesson, where we learned how to find substrings in a larger string). If it does find the RE cut site, print it, if not, print -1.
+Write a loop that iterates over the list, and prints the index of the RE cut site if it exists in the dna sequence (see first lesson, where we learned how to find substrings in a larger string). If it does find the RE cut site, print it, if not, print -1. *Please provide the code*
 
 #### EC B (3 points)
 Loops can exist inside of python functions. Try to write a function that:
@@ -76,3 +76,4 @@ When you run it, it should print
 -1
 68
 ~~~
+*Please provide the code*
