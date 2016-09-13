@@ -24,7 +24,7 @@ Lab Exercises 8
 	
 4. Say you wrote a function that adds two numbers called `add_two_numbers` and the function takes two arguments. Write an assertion statement that would check if the function is working correctly (1 point). *Please provide one line of code*
 	
-5. What does this code output using a version of python 2?  What does that same code output using a version of python 3? (Please return a number for each question). (1 point) *Please return a number*
+5. What does this code output using a version of python 2?  What does that same code output using a version of python 3? *Please return a number for each of these 2 questions*. (1 point)
 ~~~
 		def get_gc_content(dna):
     		length = len(dna)
