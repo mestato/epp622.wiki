@@ -3,19 +3,19 @@ Lab Exercises 8
 1. You would like to make the word size smaller in a blastp search (in order to make the search more sensitive). What is the blastp command line flag to use for that? *Please return the flag* (1 point)
 
 2. Here is the cow gene for cornulin:
-~~~
->NM_001191303
-MPQLLRNINGIIEAFRRYARMEGDCAVLERGELKRLLEKEFADV
-IVKPHDPATVDEVLRLLDEDDTGTVEFKEFLVLVFKVAQACFETLSEGPEGVCGSQES
-GRGAPAATQEPGAGQRSSTAVGRPGNRQGPAGSSDSQSEQASRGPGGPGPQTQGQDIS
-CAQVSHQDRQSESQRQEGVSQSTQARGHVEQAQRMREDKSSQTRERGTERQLQASNQD
-RAHQTSETITGTITQTRTSATQAVEQDRSHQTGSASTHTSTQPRESTRGTETHSQDGN
-QTSQVVTGGHVQAETRPQTQIHTHTTEQDRSHQTGSTSTQPQESTRGSTRGTETHSQD
-RYQTRQVVTGGHIQTQGGAPQAMEQDRGQITRHTGAGEQGQPQRQSGSSQRQTQVSNC
-EAGETVLGGQAQTGASTVTGRQDRSSTHPPSSATGGQGERDPTVVHQEWVDDHTRETV
-IRRQDQGSLHASVPSAQGREAAPPDGKRGLTARGLYSYFKSSKP 
-~~~
-Please place this sequence in a file and use blastp to compare it to the same human database we used in the lesson: human.1.protein.faa. Don't worry about specifying any additional flags such as evalue; run blastp with the query, database and out flags only. What is the best hit returned and what is the e-value associated with that hit? (2 points)
+   ~~~
+   >NM_001191303
+   MPQLLRNINGIIEAFRRYARMEGDCAVLERGELKRLLEKEFADV
+   IVKPHDPATVDEVLRLLDEDDTGTVEFKEFLVLVFKVAQACFETLSEGPEGVCGSQES
+   GRGAPAATQEPGAGQRSSTAVGRPGNRQGPAGSSDSQSEQASRGPGGPGPQTQGQDIS
+   CAQVSHQDRQSESQRQEGVSQSTQARGHVEQAQRMREDKSSQTRERGTERQLQASNQD
+   RAHQTSETITGTITQTRTSATQAVEQDRSHQTGSASTHTSTQPRESTRGTETHSQDGN
+   QTSQVVTGGHVQAETRPQTQIHTHTTEQDRSHQTGSTSTQPQESTRGSTRGTETHSQD
+   RYQTRQVVTGGHIQTQGGAPQAMEQDRGQITRHTGAGEQGQPQRQSGSSQRQTQVSNC
+   EAGETVLGGQAQTGASTVTGRQDRSSTHPPSSATGGQGERDPTVVHQEWVDDHTRETV
+   IRRQDQGSLHASVPSAQGREAAPPDGKRGLTARGLYSYFKSSKP 
+   ~~~
+   Please place this sequence in a file and use blastp to compare it to the same human database we used in the lesson: human.1.protein.faa. Don't worry about specifying any additional flags such as evalue; run blastp with the query, database and out flags only. What is the best hit returned and what is the e-value associated with that hit? (2 points)
 
 3. Calculate the N50 for an assembly given that it has 7 contigs of length: (1 point) *Please give a number*
 
