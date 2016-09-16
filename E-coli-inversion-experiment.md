@@ -65,6 +65,7 @@ skewer \
 ~~~
 
 Lets break that command down:
+~~~
 skewer # program name
 -l 25 # minimum read length allowed after trimming. 
 -m pe # trimming mode, in this case paired ends
@@ -74,7 +75,7 @@ skewer # program name
 -t 2 # number of threads
 ../../raw_data/DRR021342_1.fastq # read 1 file
 ../../raw_data/DRR021342_2.fastq # read 2 file
-
+~~~
 
 Lets say we wanted to get rid of adapters too, we could do that as well (and should if you know adapters!!!)
 ~~~
