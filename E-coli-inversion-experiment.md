@@ -66,13 +66,13 @@ skewer \
 
 Lets break that command down:
 ~~~
-skewer # program name
--l 25 # minimum read length allowed after trimming. 
--m pe # trimming mode, in this case paired ends
--o skewerQ10 # output directory
---mean-quality 10 # the lowest mean quality value allowed before trimming
---end-quality 10 # trim 3' end until specified or higher quality reached
--t 2 # number of threads
+skewer                           # program name
+-l 25                            # minimum read length allowed after trimming. 
+-m pe                            # trimming mode, in this case paired ends
+-o skewerQ10                     # output directory
+--mean-quality 10                # the lowest mean quality value allowed before trimming
+--end-quality 10                 # trim 3' end until specified or higher quality reached
+-t 2                             # number of threads
 ../../raw_data/DRR021342_1.fastq # read 1 file
 ../../raw_data/DRR021342_2.fastq # read 2 file
 ~~~
