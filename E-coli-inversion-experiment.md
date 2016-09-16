@@ -36,7 +36,7 @@ fastqc -t 2 DRR021342_2.fastq
 Copy fastqc to your computer to check the quality with either scp or FileZilla.
 From a terminal on your computer (not newton!)
 ~~~
-scp login.newton.utk.edu:~/e_coli/analysis/1_trimming/*html
+scp login.newton.utk.edu:~/e_coli/analysis/1_fastqc/*html .
 ~~~
 
 Open these files and see what kind of quality we have. Looks like we have a few quality issues, especially with R2.
@@ -56,7 +56,7 @@ Now lets run skewer with a reasonable quality cut off of 10:
 skewer \
 -l 25 \
 -m pe \
--o skewerQ10 \
+-o DRR021342 \
 --mean-quality 10 \
 --end-quality 10 \
 -t 2 \
@@ -69,7 +69,7 @@ Lets break that command down:
 skewer                           # program name
 -l 25                            # minimum read length allowed after trimming. 
 -m pe                            # trimming mode, in this case paired ends
--o skewerQ10                     # output directory
+-o DRR021342                     # output directory
 --mean-quality 10                # the lowest mean quality value allowed before trimming
 --end-quality 10                 # trim 3' end until specified or higher quality reached
 -t 2                             # number of threads
@@ -77,9 +77,7 @@ skewer                           # program name
 ../../raw_data/DRR021342_2.fastq # read 2 file
 ~~~
 
-Lets say we wanted to get rid of adapters too, we could do that as well (and you should almost always do this!!!)
-
-First, download the adapter file or create it by pasting in the sequences from the library manual.
+This uses the default TruSeq Illumina Universal adapter for trimming. Lets say we wanted to specify a different adapter (and you should always check on adapter seqs!!!). First, download the new adapter file or create it by pasting in the sequences from the library manual.
 ~~~
 curl -LO https://s3.amazonaws.com/gen711/TruSeq3-PE.fa
 ~~~
@@ -89,11 +87,30 @@ Now run skewer with the additional -x flag to specify fasta file of adapters:
 skewer \
 -l 25 \
 -m pe \
--o skewerQ10 \
+-o DRR021342 \
 --mean-quality 10 \
 --end-quality 10 \
 -t 2 \
 -x TruSeq3-PE.fa \
 ../../raw_data/DRR021342_1.fastq \
 ../../raw_data/DRR021342_2.fastq
+~~~
+
+## Check quality again
+Another new directory.
+~~~
+cd ..
+mkdir 3_fastqc
+cd 3_fastqc
+~~~
+
+Now we run fastqc again, but specify the trimmed files instead of the raw files.
+~~~
+fastqc -t 2 ../2_skewer/DRR021342-trimmed-pair1.fastq
+fastqc -t 2 ../2_skewer/DRR021342-trimmed-pair2.fastq
+~~~
+
+And once it completes, transfer files to your computer to view again.
+~~~
+scp login.newton.utk.edu:~/e_coli/analysis/3_fastqc/*html .
 ~~~
