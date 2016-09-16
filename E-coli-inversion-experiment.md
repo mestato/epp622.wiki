@@ -77,16 +77,17 @@ skewer                           # program name
 ../../raw_data/DRR021342_2.fastq # read 2 file
 ~~~
 
-Lets say we wanted to get rid of adapters too, we could do that as well (and should if you know adapters!!!)
+Lets say we wanted to get rid of adapters too, we could do that as well (and you should almost always do this!!!)
 ~~~
 curl -LO https://s3.amazonaws.com/gen711/TruSeq3-PE.fa
-skewer -l 25 -m pe -o skewerQ2 --mean-quality 2 --end-quality 2 -t 2 ../../raw_data/DRR021342_1.fastq ../../raw_data/DRR021342_2.fastq
-skewer -l 25 -m pe -o skewerQ2 --mean-quality 2 --end-quality 2 -t 16 \
+skewer \
+-l 25 \
+-m pe \
+-o skewerQ10 \
+--mean-quality 10 \
+--end-quality 10 \
+-t 2 \
 -x TruSeq3-PE.fa \
-$HOME/reads/root_S13.R1.fq $HOME/reads/root_S13.R2.fq
-
-#and
-
-skewer -l 25 -m pe -o skewerQ30 --mean-quality 30 --end-quality 30 -t 16 \
--x TruSeq3-PE.fa \
-$HOME/reads/root_S13.R1.fq $HOME/reads/root_S13.R2.fq
+../../raw_data/DRR021342_1.fastq \
+../../raw_data/DRR021342_2.fastq
+~~~
