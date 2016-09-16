@@ -78,8 +78,14 @@ skewer                           # program name
 ~~~
 
 Lets say we wanted to get rid of adapters too, we could do that as well (and you should almost always do this!!!)
+
+First, download the adapter file or create it by pasting in the sequences from the library manual.
 ~~~
 curl -LO https://s3.amazonaws.com/gen711/TruSeq3-PE.fa
+~~~
+
+Now run skewer with the additional -x flag to specify fasta file of adapters:
+~~~
 skewer \
 -l 25 \
 -m pe \
