@@ -106,3 +106,36 @@ And once it completes, transfer files to your computer to view again.
 ~~~
 scp login.newton.utk.edu:~/e_coli/analysis/3_fastqc/*html .
 ~~~
+
+
+## Mapping
+Lets make a mapping directory
+~~~
+mkdir 4_bwa
+cd 4_bwa
+~~~
+
+Get the reference genome, which will use to map the reads against
+~~~
+wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000005845.2_ASM584v2/GCF_000005845.2_ASM584v2_genomic.fna.gz
+gunzip GCF_000005845.2_ASM584v2_genomic.fna.gz
+~~~
+
+To use bwa to map the reads, we first need to index the genome
+~~~
+bwa index GCF_000005845.2_ASM584v2_genomic.fna
+ls
+~~~
+After the `ls` command you should see some new files that are named like the reference, but with new suffixes.
+
+Now we can do the alignment. 
+~~~
+bwa mem \
+-t 2 \
+GCF_000005845.2_ASM584v2_genomic.fna \
+../2_trimmomatic/DRR021342_1.trimmed.paired.fastq \
+../2_trimmomatic/DRR021342_2.trimmed.paired.fastq \
+> DRR021342.sam
+~~~
+
+Check out the sam file with head and tail.
