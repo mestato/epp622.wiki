@@ -144,3 +144,20 @@ ln -s ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq
 ln -s ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq
 abyss-pe k=48 name=DRR021342 in='DRR021342_1.trimmed.paired.fastq DRR021342_2.trimmed.paired.fastq'
 ~~~
+
+## Generate stats
+cd ../../
+mkdir software
+https://github.com/sanger-pathogens/assembly-stats/releases
+wget https://github.com/sanger-pathogens/assembly-stats/archive/v1.0.0.tar.gz
+ tar xvzf v1.0.0.tar.gz
+ cd assembly-stats-1.0.0/
+module load cmake
+mkdir build
+cd build
+cmake -DINSTALL_DIR:PATH=/lustre/projects/staton/teaching/epp622/e_coli_inversion/software/assembly-stats-1.0.0/bin ..
+make install
+
+
+cd ../../analysis/7_abyss/
+../../software/assembly-stats-1.0.0/bin/assembly-stats DRR021342-scaffolds.fa
