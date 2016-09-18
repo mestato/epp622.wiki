@@ -19,10 +19,16 @@ fastq-dump --split-files DRR021342
 ~~~
 
 ## Quality and Stats
-Do some stats on the command line
+Lets examine the files.
+~~~
+wc -l DRR021342_1.fastq
+wc -l DRR021342_2.fastq
+head DRR021342_1.fastq
+tail DRR021342_1.fastq
+~~~
 
-
-Time for quality control. FASTQC
+## Quality Examination
+We can use FASTQC to generate a report summarizing many quality statistics.
 ~~~
 cd ..
 mkdir analysis
@@ -104,7 +110,7 @@ scp login.newton.utk.edu:~/e_coli/analysis/3_fastqc/*html .
 ~~~
 
 ## Mapping
-Lets make a mapping director
+Lets make a mapping directory
 ~~~
 mkdir 4_bwa
 cd 4_bwa
@@ -119,12 +125,14 @@ gunzip GCF_000005845.2_ASM584v2_genomic.fna.gz
 To use bwa to map the reads, we first need to index the genome
 ~~~
 bwa index GCF_000005845.2_ASM584v2_genomic.fna
+ls
 ~~~
+After the `ls` command you should see some new files that are named like the reference, but with new suffixes.
 
-Now we can do the alignment. We'll go back to an analysis folder for that.
+Now we can do the alignment. 
 ~~~
-
-bwa mem -t2 \
+bwa mem \
+-t 2 \
 GCF_000005845.2_ASM584v2_genomic.fna \
 ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq \
 ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq \
