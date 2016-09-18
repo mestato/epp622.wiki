@@ -133,6 +133,7 @@ Now we can do the alignment.
 ~~~
 bwa mem \
 -t 2 \
+-M \
 GCF_000005845.2_ASM584v2_genomic.fna \
 ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq \
 ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq \
