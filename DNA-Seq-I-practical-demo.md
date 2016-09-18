@@ -10,7 +10,6 @@ Get software
 module load sra-tools trimmomatic bwa fastqc
 ~~~
 
-
 Download data
 ~~~
 mkdir raw_data
@@ -18,7 +17,6 @@ cd raw_data
 fastq-dump --split-files DRR021342
 ~~~
 
-## Quality and Stats
 Lets examine the files.
 ~~~
 wc -l DRR021342_1.fastq
