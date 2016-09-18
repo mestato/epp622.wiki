@@ -28,7 +28,7 @@ The purpose of this site is to provide a resource for students and instructors p
 14. Wednesday, October 5th -  RNAseq Intro / RNASeq Lab I (Readings assigned)
 15. Monday, October 10th -   Differential Expression Statistics / RNASeq Lab II (HW7 assigned; **HW6 due**)
 16. Wednesday, October 12th -  Transcriptome Assembly / RNASeq Lab III (Readings assigned)
-17. Monday, October 17th -   **Project Proposal Presentations**
+17. Monday, October 17th -   Work on Project (Project Proposal Due)
 18. Wednesday, October 19th -  HMMs and Gene Networks / RNASeq Lab IV (HW8 assigned; **HW7 due**)
 19. Monday, October 24th -   Metagenomics and 16S Amplicon Sequencing / 16S Lab I (Readings assigned)
 20. Wednesday, October 26th - Version Control with Github / 16S Lab II (**HW8 due**)
