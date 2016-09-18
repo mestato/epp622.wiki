@@ -104,9 +104,14 @@ scp login.newton.utk.edu:~/e_coli/analysis/3_fastqc/*html .
 ~~~
 
 ## Mapping
-Get the reference genome. Lets put it in the same directory as the raw reads.
+Lets make a mapping director
 ~~~
-cd ../../raw_reads
+mkdir 4_bwa
+cd 4_bwa
+~~~
+
+Get the reference genome, which will use to map the reads against
+~~~
 wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000005845.2_ASM584v2/GCF_000005845.2_ASM584v2_genomic.fna.gz
 gunzip GCF_000005845.2_ASM584v2_genomic.fna.gz
 ~~~
@@ -118,20 +123,67 @@ bwa index GCF_000005845.2_ASM584v2_genomic.fna
 
 Now we can do the alignment. We'll go back to an analysis folder for that.
 ~~~
-cd ../analysis
-mkdir 4_bwa
-cd 4_bwa
-bwa mem -t2 ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq > DRR021342.sam
+
+bwa mem -t2 \
+GCF_000005845.2_ASM584v2_genomic.fna \
+../2_trimmomatic/DRR021342_1.trimmed.paired.fastq \
+../2_trimmomatic/DRR021342_2.trimmed.paired.fastq \
+> DRR021342.sam
 ~~~
 
 Check out the sam file with head and tail.
 
 ## Samtools (Visualizing the alignments)
+[Samtools manual](http://www.htslib.org/doc/samtools.html) is a great place to start learning about this software.
+
 ~~~
-mkdir 5_samtools
+module load samtools
+~~~
+
+Convert to sorted bam, then index
+~~~
+samtools sort -@ 2 -o DRR021342.bam DRR021342.sam
+samtools index DRR021342.bam  
+~~~
+
+To view, we need to index the reference as well
+~~~
+samtools faidx GCF_000005845.2_ASM584v2_genomic.fna
+~~~
+
+Now we can try out the samtools viewer to see the mappings
+~~~
+samtools tview DRR021342.bam GCF_000005845.2_ASM584v2_genomic.fna
 ~~~
 
 ## Samtools (Calling Variants)
+This is going to produce a whole slew of new files, so lets create a new directory
+~~~
+cd ..
+mkdir 5_samtools
+cd 5_samtools
+~~~
+
+Get the software
+~~~
+module load bcftools
+~~~
+
+You first need to call samtools to produce the mpileup format, then pipe that to bcftools to do the actual variant calling. 
+~~~
+ln -s ../4_bwa/DRR021342.bam
+ln -s ../4_bwa/GCF_000005845.2_ASM584v2_genomic.fna
+samtools mpileup \
+-uf GCF_000005845.2_ASM584v2_genomic.fna DRR021342.bam \
+| \
+bcftools call -mv > DRR021342.raw.vcf
+~~~
+
+There could still be low quality SNPs in this file, lets do some basic filtering
+~~~
+bcftools filter -s LowQual -e '%QUAL<20 || DP>100' DRR021342.raw.vcf > DRR021342.flt.vcf
+~~~
+
 ## SNPEff
 ~~~
 mkdir 6_snpEff
