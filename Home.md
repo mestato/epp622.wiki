@@ -4,6 +4,7 @@ The purpose of this site is to provide a resource for students and instructors p
 
 [Syllabus Version 1](https://github.com/mestato/epp622/blob/2016/EPP622-2016syllabusv1.pdf)
 
+[[Final project details]]
 ###Surveys
 [Getting to know you](https://docs.google.com/forms/d/e/1FAIpQLSe-nlUOcgEHpTHq7pS5GQwe3NpX7Jn_2sMgPe5VIJLX2t7JlQ/viewform)
 
