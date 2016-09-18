@@ -64,7 +64,7 @@ DRR021342_1.trimmed.unpaired.fastq \
 DRR021342_2.trimmed.paired.fastq \
 DRR021342_2.trimmed.unpaired.fastq \
 ILLUMINACLIP:/data/apps/trimmomatic/0.36/adapters/TruSeq3-PE.fa:2:30:10 \
-SLIDINGWINDOW:4:10 MINLEN:36
+LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 ~~~
 
 Lets break that command down:
@@ -77,7 +77,9 @@ DRR021342_1.trimmed.unpaired.fastq # output - first reads, not paired, trimmed
 DRR021342_2.trimmed.paired.fastq   # output - second reads, part of pair, trimmed
 DRR021342_2.trimmed.unpaired.fastq # output - second reads, not paired, trimmed
 ILLUMINACLIP:/data/apps/trimmomatic/0.36/adapters/TruSeq3-PE.fa:2:30:10 # adapter file
-SLIDINGWINDOW:4:10                 # trim bases if the average quality over a 4 base window is less than 10
+LEADING:3                          # trim bases at the end of the read if they are less than quality value of 3
+TRAILING:3                         # trim bases at the beginning of the read if they are less than quality value of 3
+SLIDINGWINDOW:4:15                 # trim bases if the average quality over a 4 base window is less than 15
 MINLEN:36                          # discard reads if they are less than 36 bases
 ~~~
 
@@ -92,8 +94,8 @@ cd 3_fastqc
 
 Now we run fastqc again, but specify the trimmed files instead of the raw files.
 ~~~
-fastqc -t 2 -o . ../2_trimmomatic/DRR021342_1.paired.trimmed.fastq
-fastqc -t 2 -o . ../2_trimmomatic/DRR021342_2.paired.trimmed.fastq
+fastqc -t 2 -o . ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq
+fastqc -t 2 -o . ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq
 ~~~
 
 And once it completes, transfer files to your computer to view again.
