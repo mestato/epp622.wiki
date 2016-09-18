@@ -7,7 +7,7 @@ cd e_coli
 
 Get software
 ~~~
-module load sra-tools skewer bwa fastqc
+module load sra-tools trimmomatic bwa fastqc
 ~~~
 
 
@@ -50,59 +50,37 @@ New dir. Keep it clean and organized.
 
 ~~~
 cd ..
-mkdir 2_skewer
-cd 2_skewer
+mkdir 2_trimmmomatic
+cd 2_trimmomatic
 ~~~
 
-Now lets run skewer with a reasonable quality cut off of 10:
+Now lets run trimmomatic with a reasonable quality cut off of 10:
 ~~~
-skewer \
--l 25 \
--m pe \
--o DRR021342 \
---mean-quality 10 \
---end-quality 10 \
--t 2 \
-../../raw_data/DRR021342_1.fastq \
-../../raw_data/DRR021342_2.fastq
+trimmomatic PE \
+../raw_data/DRR021342_1.fastq \
+../raw_data/DRR021342_2.fastq \
+DRR021342_1.trimmed.paired.fastq \
+DRR021342_1.trimmed.unpaired.fastq \
+DRR021342_2.trimmed.paired.fastq \
+DRR021342_2.trimmed.unpaired.fastq \
+ILLUMINACLIP:/data/apps/trimmomatic/0.36/adapters/TruSeq3-PE.fa:2:30:10 \
+SLIDINGWINDOW:4:10 MINLEN:36
 ~~~
 
 Lets break that command down:
 ~~~
-skewer                           # program name
--l 25                            # minimum read length allowed after trimming. 
--m pe                            # trimming mode, in this case paired ends
--o DRR021342                     # output directory
---mean-quality 10                # the lowest mean quality value allowed before trimming
---end-quality 10                 # trim 3' end until specified or higher quality reached
--t 2                             # number of threads
-../../raw_data/DRR021342_1.fastq # read 1 file
-../../raw_data/DRR021342_2.fastq # read 2 file
+trimmomatic PE                     # Paired end mode
+../raw_data/DRR021342_1.fastq      # first read
+../raw_data/DRR021342_2.fastq      # second read
+DRR021342_1.trimmed.paired.fastq   # output - first reads, part of pair, trimmed
+DRR021342_1.trimmed.unpaired.fastq # output - first reads, not paired, trimmed
+DRR021342_2.trimmed.paired.fastq   # output - second reads, part of pair, trimmed
+DRR021342_2.trimmed.unpaired.fastq # output - second reads, not paired, trimmed
+ILLUMINACLIP:/data/apps/trimmomatic/0.36/adapters/TruSeq3-PE.fa:2:30:10 # adapter file
+SLIDINGWINDOW:4:10                 # trim bases if the average quality over a 4 base window is less than 10
+MINLEN:36                          # discard reads if they are less than 36 bases
 ~~~
 
-This uses the default TruSeq Illumina Universal adapter for trimming. Lets say we wanted to specify a different adapter (and you should always check on adapter seqs!!!). First, download the new adapter file or create it by pasting in the sequences from the library manual.
-~~~
-curl -LO https://s3.amazonaws.com/gen711/TruSeq3-PE.fa
-~~~
-
-Now run skewer with the additional -x flag to specify fasta file of adapters:
-~~~
-skewer \
--l 25 \
--m pe \
--o DRR021342 \
---mean-quality 10 \
---end-quality 10 \
--t 2 \
--x TruSeq3-PE.fa \
-../../raw_data/DRR021342_1.fastq \
-../../raw_data/DRR021342_2.fastq
-~~~
-
-Now normally, you would go check the quality with fastqc again. But I've already done that, and I know that skewer hasnt' fixed the first base in read 2. So lets fix that next.
-~~~
-skewer -m head -o DRR021342-trimmed-pair2 --end-quality 10 --mean-quality 10 -t 2 DRR021342-trimmed-pair2.fastq
-~~~
 
 ## Check quality again
 Another new directory.
@@ -114,8 +92,8 @@ cd 3_fastqc
 
 Now we run fastqc again, but specify the trimmed files instead of the raw files.
 ~~~
-fastqc -t 2 -o . ../2_skewer/DRR021342-trimmed-pair1.fastq
-fastqc -t 2 -o . ../2_skewer/DRR021342-trimmed-pair2.fastq
+fastqc -t 2 -o . ../2_trimmomatic/DRR021342_1.paired.trimmed.fastq
+fastqc -t 2 -o . ../2_trimmomatic/DRR021342_2.paired.trimmed.fastq
 ~~~
 
 And once it completes, transfer files to your computer to view again.
