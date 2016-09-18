@@ -29,11 +29,14 @@ mkdir analysis
 cd analysis
 mkdir 1_fastqc
 cd 1_fastqc
-fastqc -t 2 DRR021342_1.fastq
-fastqc -t 2 DRR021342_2.fastq
+fastqc -t 2 -o . DRR021342_1.fastq
+fastqc -t 2 -o . DRR021342_2.fastq
 ~~~
 
-Copy fastqc to your computer to check the quality with either scp or FileZilla.
+The -t flag specifies number of threads and the -o flag specifies where to put the output files.
+
+
+Copy the fastqc results to your computer to check the quality with either scp or FileZilla.
 From a terminal on your computer (not newton!)
 ~~~
 scp login.newton.utk.edu:~/e_coli/analysis/1_fastqc/*html .
@@ -96,6 +99,11 @@ skewer \
 ../../raw_data/DRR021342_2.fastq
 ~~~
 
+Now normally, you would go check the quality with fastqc again. But I've already done that, and I know that skewer hasnt' fixed the first base in read 2. So lets fix that next.
+~~~
+skewer -m head -o DRR021342-trimmed-pair2 --end-quality 10 --mean-quality 10 -t 2 DRR021342-trimmed-pair2.fastq
+~~~
+
 ## Check quality again
 Another new directory.
 ~~~
@@ -106,8 +114,8 @@ cd 3_fastqc
 
 Now we run fastqc again, but specify the trimmed files instead of the raw files.
 ~~~
-fastqc -t 2 ../2_skewer/DRR021342-trimmed-pair1.fastq
-fastqc -t 2 ../2_skewer/DRR021342-trimmed-pair2.fastq
+fastqc -t 2 -o . ../2_skewer/DRR021342-trimmed-pair1.fastq
+fastqc -t 2 -o . ../2_skewer/DRR021342-trimmed-pair2.fastq
 ~~~
 
 And once it completes, transfer files to your computer to view again.
