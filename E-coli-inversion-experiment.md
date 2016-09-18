@@ -102,3 +102,45 @@ And once it completes, transfer files to your computer to view again.
 ~~~
 scp login.newton.utk.edu:~/e_coli/analysis/3_fastqc/*html .
 ~~~
+
+## Mapping
+Get the reference genome. Lets put it in the same directory as the raw reads.
+~~~
+cd ../../raw_reads
+wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000005845.2_ASM584v2/GCF_000005845.2_ASM584v2_genomic.fna.gz
+gunzip GCF_000005845.2_ASM584v2_genomic.fna.gz
+~~~
+
+To use bwa to map the reads, we first need to index the genome
+~~~
+bwa index GCF_000005845.2_ASM584v2_genomic.fna
+~~~
+
+Now we can do the alignment. We'll go back to an analysis folder for that.
+~~~
+cd ../analysis
+mkdir 4_bwa
+cd 4_bwa
+bwa mem -t2 ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq > DRR021342.sam
+~~~
+
+Check out the sam file with head and tail.
+
+## Samtools (Visualizing the alignments)
+~~~
+mkdir 5_samtools
+~~~
+
+## Samtools (Calling Variants)
+## SNPEff
+~~~
+mkdir 6_snpEff
+~~~
+## Assembly
+~~~
+mkdir 7_abyss
+module load abyss
+ln -s ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq
+ln -s ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq
+abyss-pe k=48 name=DRR021342 in='DRR021342_1.trimmed.paired.fastq DRR021342_2.trimmed.paired.fastq'
+~~~
