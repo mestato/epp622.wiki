@@ -4,6 +4,14 @@
 * Specific download examples: eutils and SRA toolkit
 * Python Skills: read and write to files
 
+## Concepts to Know
+* Reasons we need databases.
+* What is metadata? Examples?
+* The international nucleotide sequence databases
+* Entrez, BioProject, SRA, RefSeq ­ what are they, what do they store/provide access to?
+* Uniprot, SwissProt, Trembl ­ what are they, what do they store/provide access to?
+* What is an ontology? What is the gene ontology?
+
 ## Materials
 * [Database slides](https://github.com/mestato/epp622/blob/master/Lesson5-SRA.pdf)
 * [[EUtils practical demo]]
