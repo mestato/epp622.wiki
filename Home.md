@@ -3,6 +3,7 @@ Welcome to EPP 622/ LFSC 696 Bioinformatics Applications
 The purpose of this site is to provide a resource for students and instructors participating in the course.
 
 ~~[Syllabus Version 1](https://github.com/mestato/epp622/blob/2016/EPP622-2016syllabusv1.pdf)~~
+
 [Syllabus Version 2](https://github.com/mestato/epp622/blob/2016/EPP622-2016syllabusv2.pdf)
 
 [[Final project details]]
