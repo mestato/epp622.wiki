@@ -157,12 +157,12 @@ samtools index DRR021342.bam
 
 To view, we need to index the reference as well
 ~~~
-samtools faidx GCF_000005845.2_ASM584v2_genomic.fna
+samtools faidx ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 ~~~
 
 Now we can try out the samtools viewer to see the mappings
 ~~~
-samtools tview DRR021342.bam GCF_000005845.2_ASM584v2_genomic.fna
+samtools tview DRR021342.bam ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 ~~~
 
 ## Samtools (Calling Variants)
@@ -181,7 +181,7 @@ module load bcftools
 You first need to call samtools to produce the mpileup format, then pipe that to bcftools to do the actual variant calling. 
 ~~~
 ln -s ../4_bwa/DRR021342.bam
-ln -s ../4_bwa/GCF_000005845.2_ASM584v2_genomic.fna
+ln -s ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 samtools mpileup \
 -uf GCF_000005845.2_ASM584v2_genomic.fna DRR021342.bam \
 | \
@@ -196,7 +196,18 @@ bcftools filter -s LowQual -e '%QUAL<20 || DP>100' DRR021342.raw.vcf > DRR021342
 ## SNPEff
 ~~~
 mkdir 6_snpEff
+cd 6_snpEff
+module load snpeff
 ~~~
+
+To find a database (over 20,000 represented)
+~~~
+java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i Escherichia_coli
+~~~
+
+
+
+
 ## Assembly
 ~~~
 mkdir 7_abyss
