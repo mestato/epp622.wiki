@@ -49,6 +49,8 @@ There could still be low quality SNPs in this file, lets do some basic filtering
 bcftools filter -s LowQual -e '%QUAL<20 || DP>100' DRR021342.raw.vcf > DRR021342.flt.vcf
 ~~~
 
+## Intregrative Genomics Viewer
+
 ## SNPEff
 ~~~
 mkdir 6_snpEff
