@@ -5,6 +5,22 @@
 * Use pipes, filters and loops in the shell
 * Download files from the internet in the shell
 
+## Concepts to Know
+* What disciplines overlap to form bioinformatics?
+* What are topics often addressed by bioinformatics?
+* What types of data are analyzed by bioinformaticians?
+* Uses of sequencing data.
+* What is an algorithm?
+* What is reproducibility in terms of science, and what are ways to make your informatic
+analysis reproducible?
+* What is open source?
+* What is linux?
+* Who is the author of Linux?
+* What are the main differences between UNIX and Linux?
+* What are the reasons to use a CLI instead of a GUI?
+* What is a shell?
+* Ways to protect your data from accidentally being lost/destroyed.
+* What are the basic elements of linux permissions? (user types, interaction types) Given a 9 letter permission code, interpret the permissions.
 
 ##Materials
 
