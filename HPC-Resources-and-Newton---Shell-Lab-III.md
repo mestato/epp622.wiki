@@ -6,6 +6,20 @@ Memory vs RAM, CPUs vs processors - IE how to get a computer that will do what y
 * Find things in the file directory
 * Write shell scripts
 
+## Concepts to Know
+* Basic understanding of parts of the computer: CPU, RAM, hard drive, GPU
+* Bit vs Byte
+* Differences in parallel vs threaded
+* What is the secure shell protocol?
+* What is "embarassingly parallel"?
+* Head node vs compute node
+* What is an example of a text editor you could use for writing code? Why is Word not ok?
+* What does the Grid Engine (for example on newton) do?
+* Why is organizing your files during analysis important?
+* What types of documentation you should keep during an informatics analysis
+* What is an md5sum (generic term: checksum) used for?
+* HTTP vs FTP
+
 ##Materials
 [Slides - Computers, HPC and Newton](https://github.com/mestato/epp622/blob/master/Lesson3-HPCAndUnix.pdf)
 
