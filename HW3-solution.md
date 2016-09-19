@@ -29,7 +29,7 @@ Lab 6 Answers
     		index = seq.find(restriction_enzyme)
     		print(index)
     		
-6. 
+6. answer:
 
         # open the input file
         file = open("input_seqs.txt")
