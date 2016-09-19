@@ -1,5 +1,12 @@
 Log in to newton, but stay on the head node for now.
 
+## New download commands
+~~~
+cp /lustre/projects/staton/teaching/epp622/DRR021342_1.fastq .
+cp /lustre/projects/staton/teaching/epp622/DRR021342_2.fastq .
+cp /lustre/projects/staton/teaching/epp622/GCF_000005845.2_ASM584v2_genomic.fna .
+~~~
+
 ## Set Up
 Start a project directory (inside your home directory)
 ~~~
