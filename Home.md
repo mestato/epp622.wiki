@@ -21,7 +21,7 @@ The purpose of this site is to provide a resource for students and instructors p
 7. Monday, September 12th -  [[Pairwise sequence alignments & BLAST / BLAST Lab]] (Readings assigned)
 8. Wednesday, September 14th - [[Applications of DNA sequencing / Python Lab IV]] ([__HW4 assigned__](https://github.com/mestato/epp622/wiki/HW4); **HW3 due**; [HW2 solution](https://github.com/mestato/epp622/wiki/HW2-solution))
 9. Monday, September 19th - [[Short Read QC and Mapping / DNASeq Lab I]] (Readings assigned, Example test questions, Project specs)
-10. Wednesday, September 21st -  Variant Calling and Visualization / DNASeq Lab II (HW5 assigned; **HW4 due**)
+10. Wednesday, September 21st -  [[Variant Calling and Visualization / DNASeq Lab II]] (HW5 assigned; **HW4 due**)
 11. Monday, September 26th - **Test 1** (all material through 9/19 covered)
 12. Wednesday, September 28th - Genome Assembly / DNASeq Lab III (Readings assigned)
 13. Monday, October 3rd -   Genome Annotation /  Biopython Lab (HW6 assigned; **HW5 due**)
