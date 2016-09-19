@@ -37,7 +37,7 @@ tail DRR021342_1.fastq
 ## Get an interactive session
 Lets request 2 cores and 3Gb of RAM for each to speed things along
 ~~~
-qrsh -pe threads 2 -l mem=3G
+qrsh -pe threads 2 -l mem=4G
 ~~~
 
 ## Quality Examination
@@ -74,7 +74,6 @@ cd 2_trimmomatic
 Now lets run trimmomatic with a reasonable quality cut off of 10:
 ~~~
 trimmomatic PE \
--threads 2 \
 ../../raw_data/DRR021342_1.fastq \
 ../../raw_data/DRR021342_2.fastq \
 DRR021342_1.trimmed.paired.fastq \
@@ -88,7 +87,6 @@ LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 Lets break that command down:
 ~~~
 trimmomatic PE                     # Paired end mode
--threads 2                         # Use two threads to run the software 
 ../raw_data/DRR021342_1.fastq      # first read
 ../raw_data/DRR021342_2.fastq      # second read
 DRR021342_1.trimmed.paired.fastq   # output - first reads, part of pair, trimmed
