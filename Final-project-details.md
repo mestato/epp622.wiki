@@ -47,10 +47,10 @@ Peer grading for other's presentations are due during class period of presentati
 
 Final project grades are based on a 100 point scale:
 
-* Project plan – 5 points
-* Final oral presentation – 15 points
+* Project plan – 10 points
+* Final oral presentation – 10 points
 * Written report - 30 points
-* Quality of data, analysis, code and documentation – 30 points
+* Code and methodology documentation ("lab notebook") – 30 points
 * Grade from peers – 10 points
 * Providing feedback for other’s projects – 10 points
 
