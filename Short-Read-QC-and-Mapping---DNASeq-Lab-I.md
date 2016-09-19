@@ -20,6 +20,7 @@
 
 ## Materials
 * [Slides](https://github.com/mestato/epp622/blob/master/Lesson9-mapping_and_mapping_file_formats.pdf)
+* [Bonus slides for the lab](https://github.com/mestato/epp622/blob/master/Lesson9-LabNotes.pdf) - File directory structure, symbolic linking, splitting long command lines across multiple lines
 * [[DNA Seq I practical demo]]
 
 
