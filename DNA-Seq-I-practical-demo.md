@@ -1,6 +1,7 @@
 Log in to newton, but stay on the head node for now.
 
-## New download commands
+## New download commands 
+In case the download instructions below are not working, here is how you can copy the files straight into your directory.
 ~~~
 cp /lustre/projects/staton/teaching/epp622/DRR021342_1.fastq .
 cp /lustre/projects/staton/teaching/epp622/DRR021342_2.fastq .
