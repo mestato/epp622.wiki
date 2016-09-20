@@ -50,6 +50,7 @@ The purpose of this site is to provide a resource for students and instructors p
    * [Sept 9th 3pm, Greve 520, register online](https://workshop.utk.edu/workshopinfo.php?workshop=35)
  * Newton 1 (Introduction to Newton HPC)
    * [Sept 16th 3pm, Greve 520, register online](https://workshop.utk.edu/workshopinfo.php?workshop=42)
+   * Since this class was canceled, you can try the [Newton MPI EC opportunity instead]
  * R 1 (R Programming)
    * [Sept 15th 2pm, Greve 520, register online](https://workshop.utk.edu/workshopinfo.php?workshop=52)
 
