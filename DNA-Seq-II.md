@@ -138,10 +138,10 @@ Get the software
 module load bcftools
 ~~~
 
-You first need to call samtools to produce the mpileup format, then pipe that to bcftools to do the actual variant calling. 
+You first need to call samtools to produce the mpileup format, then pipe that to bcftools to do the actual variant calling. We'll create some more symbolic links to make the command easier to understand/type.
 ~~~
 ln -s ../4_bwa/DRR021342.bam
-ln -s ../4_bwa/GCF_000005845.2_ASM584v2_genomic.fna
+ln -s ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 samtools mpileup \
 -uf GCF_000005845.2_ASM584v2_genomic.fna DRR021342.bam \
 | \
@@ -153,9 +153,40 @@ There could still be low quality SNPs in this file, lets do some basic filtering
 bcftools filter -s LowQual -e '%QUAL<20 || DP>100' DRR021342.raw.vcf > DRR021342.flt.vcf
 ~~~
 
-## Intregrative Genomics Viewer
-
 ## SNPEff
+
+We have to manually install the software in our home directories, this is based on [these directions](http://snpeff.sourceforge.net/download.html)
+~~~
+cd ~
+mkdir software
+cd software
+wget http://sourceforge.net/projects/snpeff/files/snpEff_latest_core.zip
+unzip snpEff_latest_core.zip
+~~~
+
 ~~~
 mkdir 6_snpEff
+cd 6_snpEff
 ~~~
+
+To find a database (over 20,000 represented)
+~~~
+java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i Escherichia_coli
+~~~
+This produces a lot files - a lot of E coli strains have been sequenced. Lets search by our particular reference
+~~~
+java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i  GCA_000005845
+~~~
+
+
+Fix genome sequence name
+~~~
+sed 's/NC_000913.3/Chromosome/' DRR021342.flt.vcf  > DRR021342.flt.renamed.vcf
+~~~
+
+Lets run snpEff with our genome and filtered vcf file. This will output a new vcf file with the functional annotations.
+~~~
+java -Xmx4g -jar ~/software/snpEff/snpEff.jar GCA_000005845.2.29 ../5_samtools/DRR021342.flt.vcf > DRR021342.flt.ann.vcf
+~~~
+
+Extensive [SnpEff documentation](http://snpeff.sourceforge.net/SnpEff_manual.html#trouble)
