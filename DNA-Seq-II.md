@@ -10,9 +10,9 @@ _**If you weren't here on Monday or you aren't sure your files are correctly tri
 Now we need to recheck the quality to see if the trimming was appropriate and removed any major problems.
 
 ## Trimmomatic (again)
-Another new directory.
+Lets create another new directory to hold our new fastqc output files.
 ~~~
-cd ..
+cd e_coli/analysis
 mkdir 3_fastqc
 cd 3_fastqc
 ~~~
@@ -30,7 +30,7 @@ fastqc -t 2 -o . ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq
 
 And once it completes, transfer files to your computer to view again.
 ~~~
-scp login.newton.utk.edu:~/e_coli/analysis/3_fastqc/*html .
+scp username@login.newton.utk.edu:~/e_coli/analysis/3_fastqc/*html .
 ~~~
 
 
@@ -56,7 +56,7 @@ ls ~/e_coli/raw_data/
 
 After the `ls` command you should see some new files that are named like the reference, but with new suffixes.
 
-Now we can do the alignment. 
+Now we can do the alignment. (This will take 5-10 minutes)
 ~~~
 bwa mem \
 -t 2 \
@@ -83,7 +83,15 @@ samtools sort -@ 2 -o DRR021342.bam DRR021342.sam
 samtools index DRR021342.bam  
 ~~~
 
-To view, we need to index the reference as well
+The -@ flag specifies the number of threads and the -o flag is used to specify the name of the output file.
+
+To view, we need to index the reference as well. We'll create a symbolic link to the reference genome, for convenience. Its basically a file holder (not a real file) that **points to ** the real file. You can see where it points with `ls -l`
+~~~
+ln -s ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
+ls -l
+~~~
+
+Now to index
 ~~~
 samtools faidx GCF_000005845.2_ASM584v2_genomic.fna
 ~~~
@@ -91,6 +99,30 @@ samtools faidx GCF_000005845.2_ASM584v2_genomic.fna
 Now we can try out the samtools viewer to see the mappings
 ~~~
 samtools tview DRR021342.bam GCF_000005845.2_ASM584v2_genomic.fna
+~~~
+
+Here some navigation information for the tview interface:
+To work, this requires that both the reference fasta file and the mapping file are indexed.
+
+To see a help menu, type
+~~~
+?
+~~~
+To get out of the help menu, type
+~~~
+q
+~~~
+To get out of the software entirely, type
+~~~
+Ctrl-C
+~~~
+To go to a particular place, type
+~~~
+g
+~~~
+And in the box that appears, type
+~~~
+=753200
 ~~~
 
 ## Samtools (Calling Variants)
