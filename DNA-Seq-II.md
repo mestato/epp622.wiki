@@ -1,3 +1,8 @@
+Start by logging into newton and getting an interactive session with 2 cores and 4Gb of RAM for each core.
+~~~
+qrsh -pe threads 2 -l mem=4G
+~~~
+
 At the end of the last class period, we finished trimming the read files. 
 
 _**If you weren't here on Monday or you aren't sure your files are correctly trimmed, here are [[instructions to get the materials|Lesson10CatchUp]]. This is a clean copy of the directory from the end of Monday's class.**_
@@ -12,7 +17,12 @@ mkdir 3_fastqc
 cd 3_fastqc
 ~~~
 
-Now we run fastqc again, but specify the trimmed files instead of the raw files.
+Load the software
+~~~
+module load fastqc
+~~~
+
+Now we run fastqc again, but specify the trimmed files instead of the raw files. The -t flag specifies the number of threads, the -o file is where to put the output files (in this case, in the current directory)
 ~~~
 fastqc -t 2 -o . ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq
 fastqc -t 2 -o . ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq
@@ -25,10 +35,16 @@ scp login.newton.utk.edu:~/e_coli/analysis/3_fastqc/*html .
 
 
 ## Mapping
-Lets make a mapping directory
+Now that we are satisfied with the trimming, its time to map the reads to the reference genome. Lets make a mapping directory
 ~~~
+cd ..
 mkdir 4_bwa
 cd 4_bwa
+~~~
+
+Load the software
+~~~
+module load bwa
 ~~~
 
 
@@ -37,6 +53,7 @@ To use bwa to map the reads, we first need to index the genome.
 bwa index ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 ls ~/e_coli/raw_data/
 ~~~
+
 After the `ls` command you should see some new files that are named like the reference, but with new suffixes.
 
 Now we can do the alignment. 
@@ -48,8 +65,9 @@ bwa mem \
 ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq \
 > DRR021342.sam
 ~~~
+The only flag is the -t, which specifies the number of threads to use. [Check out the bwa home page for more info on other flags](http://bio-bwa.sourceforge.net/)
 
-Check out the sam file with head and tail.
+If you list the files in the directory, you should now see a sam file - use head and tail to examine the file and see if it really looks like a sam file.
 
 
 ## Samtools (Visualizing the alignments)
@@ -59,7 +77,7 @@ Check out the sam file with head and tail.
 module load samtools
 ~~~
 
-Convert to sorted bam, then index
+Convert to sorted bam (this will take a little while), then index the bam file.
 ~~~
 samtools sort -@ 2 -o DRR021342.bam DRR021342.sam
 samtools index DRR021342.bam  
