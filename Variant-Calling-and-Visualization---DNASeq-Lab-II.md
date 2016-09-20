@@ -1,6 +1,6 @@
 ## Goals
 ## Materials
-* Slides
+* [Slides](https://github.com/mestato/epp622/blob/master/Lesson10-Variants.pdf)
 * Lab - [[DNA Seq II]] - Variant Calling and IGV Visualization
 
 ## Concepts to Know
