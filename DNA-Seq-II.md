@@ -1,6 +1,6 @@
 At the end of the last class period, we finished trimming the read files. 
 
-_**If you weren't here on Monday or you aren't sure your files are correctly trimmed, here are [[Lesson10CatchUp|instructions to get the materials]]. This is a clean copy of the directory from the end of Monday's class.**_
+_**If you weren't here on Monday or you aren't sure your files are correctly trimmed, here are [[instructions to get the materials|Lesson10CatchUp]]. This is a clean copy of the directory from the end of Monday's class.**_
 
 Now we need to recheck the quality to see if the trimming was appropriate and removed any major problems.
 
