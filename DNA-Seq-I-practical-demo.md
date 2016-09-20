@@ -64,7 +64,7 @@ The -t flag specifies number of threads and the -o flag specifies where to put t
 
 Copy the fastqc results to your computer to check the quality with either scp or FileZilla. Here's an example of an scp command, to be run from a terminal on your computer (not from newton!)
 ~~~
-scp login.newton.utk.edu:~/e_coli/analysis/1_fastqc/*html .
+scp username@login.newton.utk.edu:~/e_coli/analysis/1_fastqc/*html .
 ~~~
 
 Open these files and see what kind of quality we have. Looks like we have a few quality issues, especially with R2.
