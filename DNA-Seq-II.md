@@ -155,7 +155,7 @@ bcftools filter -s LowQual -e '%QUAL<20 || DP>100' DRR021342.raw.vcf > DRR021342
 
 ## SNPEff
 
-We have to manually install the software in our home directories, this is based on [these directions](http://snpeff.sourceforge.net/download.html)
+We have to manually install the software in our home directories - its installed on newton, but we can't add a new reference genome due to permission issues. These install instructions are taken from [these SnpEff installation directions](http://snpeff.sourceforge.net/download.html)
 ~~~
 cd ~
 mkdir software
@@ -165,6 +165,7 @@ unzip snpEff_latest_core.zip
 ~~~
 
 ~~~
+cd ~/e_coli/analysis
 mkdir 6_snpEff
 cd 6_snpEff
 ~~~
