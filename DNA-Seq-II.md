@@ -9,7 +9,7 @@ _**If you weren't here on Monday or you aren't sure your files are correctly tri
 
 Now we need to recheck the quality to see if the trimming was appropriate and removed any major problems.
 
-## Trimmomatic (again)
+## Fastqc (again)
 Lets create another new directory to hold our new fastqc output files.
 ~~~
 cd e_coli/analysis
