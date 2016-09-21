@@ -2,5 +2,5 @@ If you already have a version of the e_coli directory in your home directory del
 ~~~
 cd ~
 cp /lustre/projects/staton/teaching/epp622/e_coli_L9end.tar.gz .
-tar xvzf e_coli.tar.gz
+tar xvzf e_coli_L9end.tar.gz
 ~~~
