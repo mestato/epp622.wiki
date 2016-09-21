@@ -27,7 +27,7 @@
    * samtools and bcftools have a particular syntax where flags can be combined. For example, in the samtools mpileup command, the `-uf GCF_000005845.2_ASM584v2_genomic.fna` is the same as `-u -f GCF_000005845.2_ASM584v2_genomic.fna`. 
    * the flags for the subcommands may be different. For example, for `samtools view` the -b flag refers to an output format, but in `samtools mpileup`, it refers to input files. 
 
-   Based on these two pieces of information, what is the meaning of the samtools and bcftools flags in the above command? There are 4 total flags to explain. (4 points)
+   Based on these above information, what is the meaning of the samtools and bcftools flags in the above command? There are 4 total flags to explain. (4 points)
 
 
 
