@@ -13,8 +13,7 @@ somereads_1.trimmed.paired.fastq \
 somereads_2.trimmed.paired.fastq \
 > mappedreads.sam
 ~~~
-  What do each of the 3 flags mean? (3 points)
-
+   What do each of the 3 flags mean? (3 points)
 
 4. In class we used the following command to identify variants from the filtered vcf file:
 ~~~
