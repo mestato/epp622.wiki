@@ -138,20 +138,39 @@ Get the software
 module load bcftools
 ~~~
 
-You first need to call samtools to produce the mpileup format, then pipe that to bcftools to do the actual variant calling. We'll create some more symbolic links to make the command easier to understand/type.
+You first need to call samtools to produce the mpileup format, then pipe that to bcftools to do the actual variant calling. First, we'll create some more symbolic links to make the command easier to understand/type.
 ~~~
 ln -s ../4_bwa/DRR021342.bam
 ln -s ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
+~~~
+
+If you were feeling patient, you **could** run the following command from the prompt (but it takes 20-30 minutes to run):
+~~~
 samtools mpileup \
---max-depth 100 \
 -uf GCF_000005845.2_ASM584v2_genomic.fna DRR021342.bam \
 | \
 bcftools call -mv --threads 2 > DRR021342HM.raw.vcf
 ~~~
 
-In this case we have limited the total depth to 100 reads, which means many reads will be ignored. This is to save time. If you are not in a rush, you can leave this flag out.
+**Instead**, we can also submit a job to newton, then log out and come back later.  Here is the job file:
+~~~
+#$ -N samtools
+#$ -cwd
+#$ -S /bin/bash
+#$ -q short*
+#$ -l mem=3G
 
-There could still be low quality SNPs in this file, lets do some basic filtering
+module load samtools
+module load bcftools
+
+samtools mpileup \
+-uf GCF_000005845.2_ASM584v2_genomic.fna DRR021342.bam \
+| \
+bcftools call -mv > DRR021342.raw.vcf
+~~~
+This a standard command for calling variants - we create an mpileup file with samtools and immediately pipe it to bcftools for variant identification.
+
+There could still be low quality variants in this file, lets do some basic filtering
 ~~~
 bcftools filter -s LowQual -e '%QUAL<20 || DP>100' DRR021342.raw.vcf > DRR021342.flt.vcf
 ~~~
