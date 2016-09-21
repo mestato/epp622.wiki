@@ -32,7 +32,7 @@
 
 
 ### EC (3 points)
-Provide the command line to convert the filtered vcf file from class to a bcf file. and calculate the md5sum. To make sure we are all starting from the exact same file, the command
+Provide the command line to convert the filtered vcf file from class to a bcf file. To make sure we are all starting from the exact same file, the command
 ~~~
 md5sum DRR021342.flt.vcf
 ~~~
