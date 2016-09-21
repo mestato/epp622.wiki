@@ -143,10 +143,13 @@ You first need to call samtools to produce the mpileup format, then pipe that to
 ln -s ../4_bwa/DRR021342.bam
 ln -s ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 samtools mpileup \
+--max-depth 100 \
 -uf GCF_000005845.2_ASM584v2_genomic.fna DRR021342.bam \
 | \
-bcftools call -mv > DRR021342.raw.vcf
+bcftools call -mv --threads 2 > DRR021342HM.raw.vcf
 ~~~
+
+In this case we have limited the total depth to 100 reads, which means many reads will be ignored. This is to save time. If you are not in a rush, you can leave this flag out.
 
 There could still be low quality SNPs in this file, lets do some basic filtering
 ~~~
