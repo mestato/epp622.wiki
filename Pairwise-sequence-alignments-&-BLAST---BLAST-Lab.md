@@ -22,3 +22,5 @@
 
 ##Readings
 Camacho et al. 2010 [BLAST+: architecture and applications](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-10-421)
+
+[Alternate link if the other one is broken](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803857/)
