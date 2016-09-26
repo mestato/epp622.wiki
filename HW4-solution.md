@@ -22,7 +22,7 @@ Sequences producing significant alignments:                          (Bits)  Val
 
 3.
 
-* `N50 = 20`
+* __`N50 = 20`__
 
 * python script to calculate N50: `calcN50.py`
 * Usage: `python ./calcN50.py "[1, 1, 3, 5, 10, 20, 26]"`
@@ -46,6 +46,8 @@ for N50 in contigs:
 ```
 
 4.
+* __`assert add_two_numbers(1,2) == 3`__ 
+
 
 * python script: `add_two_numbers.py`
 * usage example: `python ./add_two_numbers.py 1 4`
@@ -72,6 +74,11 @@ print add_two_numbers(int(sys.argv[1]), int(sys.argv[2]))
 from __future__ import division
 ```
 
+7.
+
+```
+return round(at_content, 2)
+```
 
 8.
 
