@@ -106,3 +106,12 @@ for RE in res:
   i = dna.find(RE)
   print(RE + ": " + str(i))
 ```
+
+## 9. EC-B
+
+```
+def get_re_indices(DNA, RE):
+  for RE in res:
+    i = DNA.find(RE)
+    print(RE + ": " + str(i))
+```
