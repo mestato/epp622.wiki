@@ -13,6 +13,13 @@ makeblastdb -in human.1.protein.faa -dbtype prot
 blastp -query NM_001191303.fa -db human.1.protein.faa -out NM_001191303_vs_human_blast_results.txt
 ```
 
+```
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+  gi|7706635|ref|NP_057274.1| cornulin [Homo sapiens]                 580     0.0
+```
+
 3.
 
 * `N50 = 20`
