@@ -1,10 +1,10 @@
-1. 
+## 1. 
 
 ```
 -word_size
 ```
 
-2.
+## 2.
 
 ```
 ## make database
@@ -20,7 +20,7 @@ Sequences producing significant alignments:                          (Bits)  Val
   gi|7706635|ref|NP_057274.1| cornulin [Homo sapiens]                 580     0.0
 ```
 
-3.
+## 3.
 
 * __`N50 = 20`__
 
@@ -45,7 +45,7 @@ for N50 in contigs:
                 break
 ```
 
-4.
+## 4.
 
 * __`assert add_two_numbers(1,2) == 3`__ 
 
@@ -63,25 +63,25 @@ assert add_two_numbers(1,2) == 3
 print add_two_numbers(int(sys.argv[1]), int(sys.argv[2]))
 ```
 
-5. Anwser
+## 5.
 
 * python 2 version: `0`
 * python 3 version: `0.533333333333`
 
 
-6. Answer
+## 6. Answer
 
 ```
 from __future__ import division
 ```
 
-7.
+## 7.
 
 ```
 return round(at_content, 2)
 ```
 
-8.
+## 8.
 
 ```
 from __future__ import division
@@ -94,7 +94,7 @@ DNA = "atgGCGGTCAACGTTTTTTCCG"
 print(convert_dna_to_rna(DNA))
 ```
 
-9. EC_A
+## 9. EC_A
 
 ```
 from __future__ import division
