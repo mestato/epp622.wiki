@@ -1,4 +1,5 @@
 1. 
+
 ```
 -word_size
 ```
@@ -13,6 +14,7 @@ blastp -query NM_001191303.fa -db human.1.protein.faa -out NM_001191303_vs_human
 ```
 
 3.
+
 * `N50 = 20`
 
 * python script to calculate N50: `calcN50.py`
@@ -52,11 +54,16 @@ print add_two_numbers(int(sys.argv[1]), int(sys.argv[2]))
 ```
 
 5.
+
 * python 2 version: `0`
 * python 3 version: `0.533333333333`
 
 
-6. `from __future__ import division`
+6. 
+
+```
+from __future__ import division
+```
 
 
 8.
