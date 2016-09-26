@@ -1,4 +1,7 @@
-1. `-word_size`
+1. 
+```
+-word_size
+```
 
 2.
 
