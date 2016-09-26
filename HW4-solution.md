@@ -46,6 +46,7 @@ for N50 in contigs:
 ```
 
 4.
+
 * __`assert add_two_numbers(1,2) == 3`__ 
 
 
@@ -62,13 +63,13 @@ assert add_two_numbers(1,2) == 3
 print add_two_numbers(int(sys.argv[1]), int(sys.argv[2]))
 ```
 
-5.
+5. Anwser
 
 * python 2 version: `0`
 * python 3 version: `0.533333333333`
 
 
-6. 
+6. Answer
 
 ```
 from __future__ import division
