@@ -1,0 +1,57 @@
+## Set up
+
+Get back to your variant calling folder and make sure your variant calling from last week worked.
+~~~
+cd e_coli/analysis/
+cd e_coli/analysis/5_samtools
+wc -l *raw.vcf
+~~
+This should yield ~242 lines. You should also use head and tail to check that it looks like a vcf formatted file.
+
+## Filtering variant calls
+There could still be low quality variants in this file, lets do some basic filtering
+~~~
+module load bcftools
+bcftools filter -s LowQual -e '%QUAL<20 || DP>100' DRR021342.raw.vcf > DRR021342.flt.vcf
+~~~
+
+How many SNPs were removed by this command?
+
+## SNPEff
+
+We have to manually install the software in our home directories - its installed on newton, but we can't add a new reference genome due to permission issues. These install instructions are taken from [these SnpEff installation directions](http://snpeff.sourceforge.net/download.html)
+~~~
+cd ~
+mkdir software
+cd software
+wget http://sourceforge.net/projects/snpeff/files/snpEff_latest_core.zip
+unzip snpEff_latest_core.zip
+~~~
+
+~~~
+cd ~/e_coli/analysis
+mkdir 6_snpEff
+cd 6_snpEff
+~~~
+
+To find a database (over 20,000 represented)
+~~~
+java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i Escherichia_coli
+~~~
+This produces a lot files - a lot of E coli strains have been sequenced. Lets search by our particular reference
+~~~
+java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i  GCA_000005845
+~~~
+
+
+Fix genome sequence name
+~~~
+sed 's/NC_000913.3/Chromosome/' DRR021342.flt.vcf  > DRR021342.flt.renamed.vcf
+~~~
+
+Lets run snpEff with our genome and filtered vcf file. This will output a new vcf file with the functional annotations.
+~~~
+java -Xmx4g -jar ~/software/snpEff/snpEff.jar GCA_000005845.2.29 ../5_samtools/DRR021342.flt.vcf > DRR021342.flt.ann.vcf
+~~~
+
+Extensive [SnpEff documentation](http://snpeff.sourceforge.net/SnpEff_manual.html#trouble)
