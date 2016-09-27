@@ -31,22 +31,34 @@ conda install skewer -y
 ```
 
 ## Data preparation (from *Arabidopsis thaliana*)
+
+### Set up data directory
+
+```{php}
+cd ~ 
+mkdir RNASeq_lab_I
+cd RNASeq_lab_I && mkdir 0_raw_data
+```
+
 ### Reference genome
 
 ```{php}
-ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thaliana/dna/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa.gz
+cd ~/RNASeq_lab_I/0_raw_data
+wget ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thaliana/dna/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa.gz
 ```
 
 ### Reference transcriptome
 
 ```{php}
-ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thaliana/cdna/Arabidopsis_thaliana.TAIR10.28.cdna.all.fa.gz
+cd ~/RNASeq_lab_I/0_raw_data
+wget ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thaliana/cdna/Arabidopsis_thaliana.TAIR10.28.cdna.all.fa.gz
 ```
 
 ### Genome annotation
 
 ```{php}
-ftp://ftp.ensemblgenomes.org/pub/release-28/plants/gtf/arabidopsis_thaliana/Arabidopsis_thaliana.TAIR10.28.gtf.gz
+cd ~/RNASeq_lab_I/0_raw_data
+wget ftp://ftp.ensemblgenomes.org/pub/release-28/plants/gtf/arabidopsis_thaliana/Arabidopsis_thaliana.TAIR10.28.gtf.gz
 ```
 
 ### Raw reads
