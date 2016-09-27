@@ -56,6 +56,8 @@ This produces a lot files - a lot of E coli strains have been sequenced. Lets se
 java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i  GCA_000005845
 ~~~
 
+You could now use this info to install the database, but we aren't connected to the internet. So lets copy the database into the correct location.
+
 It turns out our genome sequence name and the name from the SNPeff database are different. So we can use the handy sed command to fix the genome sequence name. 
 ~~~
 cp ../5_samtools/DRR021342.flt.vcf .
