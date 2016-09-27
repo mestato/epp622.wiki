@@ -107,7 +107,7 @@ You should see:
  # N's per 100 kbp          27.06
 ~~~
 
-The QUAST manual is located [http://quast.bioinf.spbau.ru/manual.html here].
+Check out the [QUAST manual](http://quast.bioinf.spbau.ru/manual.html)
 
 ##Compare our assembly to the real reference
 
