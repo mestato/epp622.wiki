@@ -62,7 +62,7 @@ wget ftp://ftp.ensemblgenomes.org/pub/release-28/plants/gtf/arabidopsis_thaliana
 gunzip *gz ## uncompress all .gz files in your current directory
 ```
 
-### Raw reads
+### Raw reads ([Experimental info](https://raw.githubusercontent.com/mestato/epp622/master/RNA_labs_data/experimental_info.csv))
 
 ```{php}
 cd ~/RNASeq_lab_I/0_raw_data
@@ -70,8 +70,3 @@ cp /data/home/mchen33/EPP622_2016_fall/rnaseq_labs_data.tar.gz
 tar -xvzf rnaseq_labs_data.tar.gz 
 ```
 
-* Experimental information
-
-```{php}
-https://raw.githubusercontent.com/mestato/epp622/master/RNA_labs_data/experimental_info.csv
-```
