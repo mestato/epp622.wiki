@@ -16,18 +16,21 @@ module load bcftools
 bcftools filter -s LowQual -e '%QUAL<20 || DP>500' DRR021342.raw.vcf > DRR021342.flt.vcf
 ~~~
 
-[BCFtools manua](http://www.htslib.org/doc/bcftools.html#filter) has much more explanation about the filtering command. In this case, we are removing anything with a quality value below 20 or a depth greater than 100.
+[BCFtools manua](http://www.htslib.org/doc/bcftools.html#filter) has much more explanation about the filtering command and various ways to filter.
 
 How many SNPs were removed by this command?
 ~~~
 wc -l *vcf
 ~~~
-Wait! There are actually MORE lines in our filtered vcf. What happened?
-* the header was updated with new lines to reflect the filtering
+There are actually MORE lines in our filtered vcf. What happened? The header was updated with new lines to reflect the filtering. Also, SNPs are not removed - instead bcftools changes in the information in the filter column from "PASS" to "LowQual".
+
+~~~
+grep 'LowQual' DRR021342.flt.vcf
+~~~
 
 ## SNPEff
 
-We have to manually install the software in our home directories - its installed on newton, but we can't add a new reference genome due to permission issues. These install instructions are taken from [these SnpEff installation directions](http://snpeff.sourceforge.net/download.html)
+We have to manually install the software in our home directories - its installed on newton, but we can't add a new reference genome due to permission issues. These install instructions are taken from [these SnpEff installation directions](http://snpeff.sourceforge.net/download.html). Fortunately, it doesn't require to much work - just download and decompress.
 ~~~
 cd ~
 mkdir software
@@ -46,14 +49,15 @@ To find a database (over 20,000 represented)
 ~~~
 java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i Escherichia_coli
 ~~~
+
 This produces a lot files - a lot of E coli strains have been sequenced. Lets search by our particular reference
 ~~~
 java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i  GCA_000005845
 ~~~
 
-
-Fix genome sequence name
+It turns out our genome sequence name and the name from the SNPeff database are different. So we can use the handy sed command to fix the genome sequence name. 
 ~~~
+cp ../5_samtools/DRR021342.flt.vcf .
 sed 's/NC_000913.3/Chromosome/' DRR021342.flt.vcf  > DRR021342.flt.renamed.vcf
 ~~~
 
