@@ -59,10 +59,13 @@ wget ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thalia
 ```{php}
 cd ~/RNASeq_lab_I/0_raw_data
 wget ftp://ftp.ensemblgenomes.org/pub/release-28/plants/gtf/arabidopsis_thaliana/Arabidopsis_thaliana.TAIR10.28.gtf.gz
+gunzip *gz ## uncompress all .gz files in your current directory
 ```
 
 ### Raw reads
 
 ```{php}
-
+cd ~/RNASeq_lab_I/0_raw_data
+cp /data/home/mchen33/EPP622_2016_fall/rnaseq_labs_data.tar.gz
+tar -xvzf rnaseq_labs_data.tar.gz 
 ```
