@@ -73,6 +73,6 @@ Lets run snpEff with our genome and filtered vcf file. This will output a new vc
 ~~~
 java -Xmx4g -jar ~/software/snpEff/snpEff.jar GCA_000005845.2.29 ../5_samtools/DRR021342.flt.vcf > DRR021342.flt.ann.vcf
 ~~~
-This produces an html file that you can transfer to your local computer to check out.
+This produces an html file that you can transfer to your local computer to check out. It also adds the ANN flags to the vcf file.
 
 Extensive [SnpEff documentation](http://snpeff.sourceforge.net/SnpEff_manual.html)
