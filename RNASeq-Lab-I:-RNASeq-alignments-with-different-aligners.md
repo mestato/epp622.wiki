@@ -23,5 +23,9 @@ conda config --add channels bioconda ## add the bioconda channel: a repository o
 ### Install bioinformatic tools
 
 ```{php}
-conda install star hisat2 rampmap samtools skewer -y
+conda install star -y
+conda install hisat2 -y
+conda install rampmap -y
+conda install samtools -y
+conda install skewer -y
 ```
