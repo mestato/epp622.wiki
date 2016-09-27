@@ -19,3 +19,9 @@ conda ## you should expect to see the help document for conda if you have instal
 
 conda config --add channels bioconda ## add the bioconda channel: a repository of ~1500 bioinformatic packages.
 ```
+
+### Install bioinformatic tools
+
+```{php}
+conda install star hisat2 rampmap samtools skewer -y
+```
