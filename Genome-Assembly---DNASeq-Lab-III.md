@@ -5,7 +5,7 @@
 ## Materials
 
 * Assembly Slides
-* Assembly Practical
+* [[Assembly Practical]]
 * [[Finish up variant calling]]
 
 ## Readings
