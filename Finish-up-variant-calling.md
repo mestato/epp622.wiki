@@ -31,7 +31,7 @@ grep 'LowQual' DRR021342.flt.vcf
 
 ## SNPEff
 
-**Unfortunately, at this point you will just have to watch instead of doing this yourself. I found this issue where we can't install databases on the public snpEff instance due to permission denied. So I thought 'no problem, we'll do a local install'. but that doesn't work because it requires the use of the /tmp directory on the head node. Which turns into a problem if we all try to install the same files in that location. Long story short: if you need a reference genome added to this software, let me know and I can show you the work around locally**
+**Unfortunately, at this point you will just have to watch instead of doing this yourself. There is an issue where we can't install databases on the public snpEff instance due to permissions, and I havne't had a chance to ask the newton admin to fix. So then I thought 'no problem, we'll do a local install'. But that doesn't work because it requires the use of the /tmp directory on the head node. Which turns into a problem if we all try to install the same files in that location. Long story short: if you need a reference genome added to this software, let me know and I can show you the work around locally. Second long story short: welcome to the world of bioinformatics. Truthfully, you'll spend 80% of your time banging your head against a wall trying to get software to work.**
 
 We have to manually install the software in our home directories - its installed on newton, but we can't add a new reference genome due to permission issues. These install instructions are taken from [these SnpEff installation directions](http://snpeff.sourceforge.net/download.html). Fortunately, it doesn't require to much work - just download and decompress.
 ~~~
