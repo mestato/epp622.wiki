@@ -71,7 +71,10 @@ sed 's/NC_000913.3/Chromosome/' DRR021342.flt.vcf  > DRR021342.flt.renamed.vcf
 
 Lets run snpEff with our genome and filtered vcf file. This will output a new vcf file with the functional annotations.
 ~~~
-java -Xmx4g -jar ~/software/snpEff/snpEff.jar GCA_000005845.2.29 ../5_samtools/DRR021342.flt.vcf > DRR021342.flt.ann.vcf
+java -Xmx4g -jar ~/software/snpEff/snpEff.jar \
+GCA_000005845.2.29 \
+DRR021342.flt.renamed.vcf \
+> DRR021342.flt.ann.vcf
 ~~~
 This produces an html file that you can transfer to your local computer to check out. It also adds the ANN flags to the vcf file.
 
