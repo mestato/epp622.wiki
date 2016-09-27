@@ -16,4 +16,6 @@ bash Anaconda2-4.1.1-Linux-x86_64.sh ## accept or confirm all prompts during ins
 
 ## re-logon to newton to activate anaconda
 conda ## you should expect to see the help document for conda if you have installed anaconda successfully
+
+conda config --add channels bioconda ## add the bioconda channel: a repository of ~1500 bioinformatic packages.
 ```
