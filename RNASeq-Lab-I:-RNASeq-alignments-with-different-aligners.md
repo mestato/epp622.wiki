@@ -1,13 +1,13 @@
 ## Software installation
 
-  ### Set your python version to 2.7
+### Set your python version to 2.7
 
   ```{php}
   module load python/2.7.11
   python -V ## this should output 'Python 2.7.11'
   ```
 
-  ### Install anaconda
+### Install anaconda
 
   ```{php}
   cd ~
