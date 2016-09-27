@@ -1,6 +1,11 @@
 
 ## Set up
 
+Try to get 6Gb of RAM on newton today
+~~~
+qrsh -l mem=6G
+~~~
+
 Get back to your variant calling folder and make sure your variant calling from last week worked.
 ~~~
 cd e_coli/analysis/
