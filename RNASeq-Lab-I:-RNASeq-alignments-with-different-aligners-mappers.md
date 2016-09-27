@@ -70,7 +70,7 @@ cp /data/home/mchen33/EPP622_2016_fall/rnaseq_labs_data.tar.gz
 tar -xvzf rnaseq_labs_data.tar.gz 
 ```
 
-```{csv}
+```{tab}
 experiment_accession_ID,run_accession_ID,treatments
 DRX014494,DRR016125,wildtype plants under mock conditions
 DRX014495,DRR016126,wildtype plants under ABA conditions
