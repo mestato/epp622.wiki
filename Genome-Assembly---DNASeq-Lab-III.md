@@ -5,17 +5,25 @@ Get back to your variant calling folder and make sure your variant calling from 
 cd e_coli/analysis/
 cd e_coli/analysis/5_samtools
 wc -l *raw.vcf
-~~
+~~~
+
 This should yield ~242 lines. You should also use head and tail to check that it looks like a vcf formatted file.
 
 ## Filtering variant calls
-There could still be low quality variants in this file, lets do some basic filtering
+There could still be low quality variants in this file, lets do some basic filtering. We have almost 1 billion bases, yielding an average depth of coverage of 214X. Lets filter SNPs with more than 500X coverage and a quality value of less than 20.
 ~~~
 module load bcftools
-bcftools filter -s LowQual -e '%QUAL<20 || DP>100' DRR021342.raw.vcf > DRR021342.flt.vcf
+bcftools filter -s LowQual -e '%QUAL<20 || DP>500' DRR021342.raw.vcf > DRR021342.flt.vcf
 ~~~
 
+[BCFtools manua](http://www.htslib.org/doc/bcftools.html#filter) has much more explanation about the filtering command. In this case, we are removing anything with a quality value below 20 or a depth greater than 100.
+
 How many SNPs were removed by this command?
+~~~
+wc -l *vcf
+~~~
+Wait! There are actually MORE lines in our filtered vcf. What happened?
+* the header was updated with new lines to reflect the filtering
 
 ## SNPEff
 
