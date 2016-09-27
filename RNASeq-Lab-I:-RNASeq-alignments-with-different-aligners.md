@@ -2,15 +2,15 @@
 
 ### Set your python version to 2.7
 
-  ```{php}
-  module load python/2.7.11
-  python -V ## this should output 'Python 2.7.11'
-  ```
+```{php}
+module load python/2.7.11
+python -V ## this should output 'Python 2.7.11'
+```
 
 ### Install anaconda
 
-  ```{php}
-  cd ~
-  wget https://repo.continuum.io/archive/Anaconda2-4.1.1-Linux-x86_64.sh
-  bash Anaconda2-4.1.1-Linux-x86_64.sh ## accept or confirm all prompts during installation
-  ```
+```{php}
+cd ~
+wget https://repo.continuum.io/archive/Anaconda2-4.1.1-Linux-x86_64.sh
+bash Anaconda2-4.1.1-Linux-x86_64.sh ## accept or confirm all prompts during installation
+```
