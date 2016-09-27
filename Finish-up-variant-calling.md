@@ -58,9 +58,12 @@ This produces a lot files - a lot of E coli strains have been sequenced. Lets se
 java -jar /data/apps/snpeff/4.2/snpEff.jar databases | grep -i  GCA_000005845
 ~~~
 
-You could now use this info to install the database, but we aren't connected to the internet. So lets copy the database into the correct location.
+You can now use this info to install the database. But you'll have to open a new session on the head node, so that you are connected to the internet.
+~~~
+java -jar /data/apps/snpeff/4.2/snpEff.jar download -v GCA_000005845.2.29
+~~~
 
-It turns out our genome sequence name and the name from the SNPeff database are different. So we can use the handy sed command to fix the genome sequence name. 
+It turns out our genome sequence name and the name from the SNPeff database are different. So we can use the handy sed command to fix the genome sequence name. _(This is another debug step that took me a long time to figure out! You're welcome. But seriously, running your own analysis is going to take waaaaayyyyy longer than these nice labs where I figured out how to make it work. Please consider this further encouragement to start on your project early :)_
 ~~~
 cp ../5_samtools/DRR021342.flt.vcf .
 sed 's/NC_000913.3/Chromosome/' DRR021342.flt.vcf  > DRR021342.flt.renamed.vcf
