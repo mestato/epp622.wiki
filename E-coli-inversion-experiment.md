@@ -109,7 +109,7 @@ You should see:
 
 The QUAST manual is located [http://quast.bioinf.spbau.ru/manual.html here].
 
-==Compare our assembly to the real reference==
+##Compare our assembly to the real reference
 
 
 We can use QUAST to see how well we did versus the real reference. 
