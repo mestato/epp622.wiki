@@ -13,4 +13,7 @@ python -V ## this should output 'Python 2.7.11'
 cd ~
 wget https://repo.continuum.io/archive/Anaconda2-4.1.1-Linux-x86_64.sh
 bash Anaconda2-4.1.1-Linux-x86_64.sh ## accept or confirm all prompts during installation
+
+## re-logon to newton to activate anaconda
+conda ## you should expect to see the help document for conda if you have installed anaconda successfully
 ```
