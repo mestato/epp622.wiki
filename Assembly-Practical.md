@@ -14,7 +14,8 @@ Now we will write a submission script. Assemblies need more RAM than most bioinf
 #$ -l mem=10G
 
 module load abyss
-abyss-pe k=48 name=DRR021342 in='DRR021342_1.trimmed.paired.fastq DRR021342_2.trimmed.paired.fastq'
+abyss-pe k=48 name=DRR021342 \
+in='DRR021342_1.trimmed.paired.fastq DRR021342_2.trimmed.paired.fastq'
 ~~~
 
 ## Generate basic stats
