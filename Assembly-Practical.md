@@ -38,15 +38,22 @@ cd ../../analysis/7_abyss/
 
 
 ## Quality analysis
+
+I forgot to get this installed on Newton as well. We can all use an installation in my directory for now.
+
 Make a new directory to hold QUAST
 ~~~
-  mkdir 7_quast
-  cd 7_quast
+  cd ..
+  mkdir 8_quast
+  cd 8_quast
 ~~~
 
 Run QUAST:
 ~~~
-  /lustre/projects/rnaseq_ws/apps/quast-3.0/quast.py ../6_assembly/output_dir/scaffolds.fasta -o assembly_report
+/lustre/projects/staton/software/quast-4.3/quast.py \
+-o report \
+--threads 1 \
+../7_abyss/k48/DRR021342-scaffolds.fa 
 ~~~
 
 and then look at the report:
@@ -54,27 +61,8 @@ and then look at the report:
   less assembly_report/report.txt
 ~~~
 
-You should see:
-~~~
-  All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
-
-  Assembly                   scaffolds
- # contigs (>= 0 bp)        267
- # contigs (>= 1000 bp)     222
- Total length (>= 0 bp)     4485831
- Total length (>= 1000 bp)  4472802
- # contigs                  234
-  Largest contig             99460
- Total length               4481899
- GC (%)                     50.77
- N50                        33818
- N75                        17667
- L50                        41
- L75                        87
- # N's per 100 kbp          27.06
-~~~
-
-Check out the [QUAST manual](http://quast.bioinf.spbau.ru/manual.html)
+Check out the [QUAST manual](http://quast.bioinf.spbau.ru/manual.html). There are lots of options. There are also html files you can transfer to your computer to examine.
 
 ##Compare our assembly to the real reference
 
+Quast will also compare our assembly to the real ref.
