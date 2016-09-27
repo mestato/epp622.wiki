@@ -29,3 +29,28 @@ conda install rampmap -y
 conda install samtools -y
 conda install skewer -y
 ```
+
+## Data preparation (from *Arabidopsis thaliana*)
+### Reference genome
+
+```{php}
+ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thaliana/dna/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa.gz
+```
+
+### Reference transcriptome
+
+```{php}
+ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thaliana/cdna/Arabidopsis_thaliana.TAIR10.28.cdna.all.fa.gz
+```
+
+### Genome annotation
+
+```{php}
+ftp://ftp.ensemblgenomes.org/pub/release-28/plants/gtf/arabidopsis_thaliana/Arabidopsis_thaliana.TAIR10.28.gtf.gz
+```
+
+### Raw reads
+
+```{php}
+
+```
