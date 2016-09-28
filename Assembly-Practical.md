@@ -8,7 +8,7 @@ ln -s ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq
 ln -s ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq
 ~~~
 
-Now we will write a submission script. Assemblies need more RAM than most bioinformatic tasks, so its almost always necessary to submit to newton and include a large RAM request. In general, smaller k = less RAM and less good assembly.
+Now we will write a submission script. Assemblies need more RAM than most bioinformatic tasks, so its almost always necessary to submit to newton and include a large RAM request. In general, smaller k needs less RAM but yields a less good assembly. **Don't forget to change the k value to the one you signed up for!**
 ~~~
 #$ -N abyss
 #$ -cwd
