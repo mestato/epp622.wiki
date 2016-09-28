@@ -74,6 +74,22 @@ tar -xvzf rnaseq_labs_data.tar.gz
 
 ### STAR
 
+1. Index reference genome
+
+```{php}
+cd ~/RNASeq_lab_I
+make alignment_STAR && cd alignment_STAR
+mkdir genomeDir
+star --runMode genomeGenerate     \
+    --genomeDir ./genomeDir       \
+    --genomeFastaFiles ../0_raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa  \
+    --runThreadN 4      \
+    --sjdbGTFfile ../0_raw_data/Arabidopsis_thaliana.TAIR10.28.gtf   \
+    --sjdbOverhang 101
+```
+
+2. Align the reads
+
 ### HISAT2
 
 ### RapMap 
