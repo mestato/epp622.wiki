@@ -1,9 +1,8 @@
 
 ## Set up
-
-Try to get 6Gb of RAM on newton today
+Log into newton
 ~~~
-qrsh -l mem=6G
+qrsh 
 ~~~
 
 Get back to your variant calling folder and make sure your variant calling from last week worked.
