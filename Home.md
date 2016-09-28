@@ -7,7 +7,7 @@ The purpose of this site is to provide a resource for students and instructors p
 [Syllabus Version 2](https://github.com/mestato/epp622/blob/master/EPP622-2016syllabusv2.pdf)
 
 [[Final project details]]
-  [[Final presentation schedule]]
+* [[Final presentation schedule]]
 
 ###Surveys
 [Getting to know you](https://docs.google.com/forms/d/e/1FAIpQLSe-nlUOcgEHpTHq7pS5GQwe3NpX7Jn_2sMgPe5VIJLX2t7JlQ/viewform)
