@@ -40,3 +40,10 @@ We can also get the annotation for the reference.
 * Visit the Broad's website and [download IGV](http://software.broadinstitute.org/software/igv/download)
 * Unzip by double clicking.
 * Launch the app by double clicking on it (IGV_2.3.82.app)
+
+## Check out high impact variants such as 
+mutS    b2733   AAC75775    
+
+ppiA    b3363   AAC76388
+
+rpoS    b2741   AAC75783
