@@ -14,7 +14,9 @@ We're going to try an experiment. Go to [this spreadsheet](https://docs.google.c
 
 ## Assembly
 ~~~
+cd e_coli/analysis
 mkdir 7_abyss
+cd 7_abyss
 ln -s ../2_trimmomatic/DRR021342_1.trimmed.paired.fastq
 ln -s ../2_trimmomatic/DRR021342_2.trimmed.paired.fastq
 ~~~
