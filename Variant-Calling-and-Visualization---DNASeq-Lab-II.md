@@ -1,4 +1,8 @@
 ## Goals
+* To understand different types of variants that can be detected with NGS
+* To explore variant calling software - usual workflow, difficulties, statistics, file formats
+* To practice calling variants with samtools
+
 ## Materials
 * [Slides](https://github.com/mestato/epp622/blob/master/Lesson10-Variants.pdf)
 * Lab - [[DNA Seq II]] - Variant Calling and IGV Visualization
