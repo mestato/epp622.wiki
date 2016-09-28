@@ -51,7 +51,7 @@ Run QUAST:
 /lustre/projects/staton/software/quast-4.3/quast.py \
 -o report \
 --threads 1 \
-../7_abyss/k48/DRR021342-scaffolds.fa 
+../7_abyss/DRR021342-scaffolds.fa 
 ~~~
 
 and then look at the report:
