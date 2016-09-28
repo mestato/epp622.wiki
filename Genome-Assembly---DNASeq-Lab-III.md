@@ -17,9 +17,8 @@
 
 
 ## Materials
-
-* [Assembly Slides](https://github.com/mestato/epp622/blob/master/Lesson11-Assembly.pdf)
 * [[Assembly Practical]]
+* [Assembly Slides](https://github.com/mestato/epp622/blob/master/Lesson11-Assembly.pdf)
 * [[Finish up variant calling]]
 
 ## Readings
