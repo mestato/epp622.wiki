@@ -1,3 +1,6 @@
+## Choose your own adventure!
+We're going to try an experiment. Go to [this spreadsheet](https://docs.google.com/spreadsheets/d/1XDd2kr1z__ODX-0hYW20Xq7b2RjQ5ODIN72b9xyuGyk/edit?usp=sharing) and sign up for a k-mer value. Keep track of what you signed up for.
+
 ## Assembly
 ~~~
 mkdir 7_abyss
