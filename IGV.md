@@ -9,7 +9,8 @@ samtools faidx GCF_000005845.2_ASM584v2_genomic.fna
 
 Lets grab the annotation file as well
 ~~~
-cp /lustre/projects/staton/teaching/epp622/GCF_000005845.2.gff .
+cp /lustre/projects/staton/teaching/epp622/GCF_000005845.2.genes.gff .
+cp /lustre/projects/staton/teaching/epp622/GCF_000005845.2.repeats.gff .
 ~~~
 
 ## Transfer files
@@ -19,7 +20,8 @@ The reference genome, its index and its annotation:
 ~~~
 ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna.fai 
-~/e_coli/raw_data/GCF_000005845.2.gff .
+~/e_coli/raw_data/GCF_000005845.2.genes.gff .
+~/e_coli/raw_data/GCF_000005845.2.repeats.gff .
 ~~~
 
 The bam alignment file and its index:
