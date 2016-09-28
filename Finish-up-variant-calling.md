@@ -75,6 +75,8 @@ _(This is another debug step that took me a long time to figure out! You're welc
 cp ../5_samtools/DRR021342.flt.vcf .
 sed 's/NC_000913.3/Chromosome/' DRR021342.flt.vcf  > DRR021342.flt.renamed.vcf
 ~~~
+If you are trying to do this in the future, a good recommendation is to start with the same genome from Ensembl as the one that is in the snpEff database. That should avoid this step of renaming the vcf file reference sequences.
+
 
 Lets run snpEff with our genome and filtered vcf file. This will output a new vcf file with the functional annotations.
 ~~~
