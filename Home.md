@@ -28,7 +28,7 @@ The purpose of this site is to provide a resource for students and instructors p
 10. Wednesday, September 21st -  [[Variant Calling and Visualization / DNASeq Lab II]] ([__HW5 assigned__](https://github.com/mestato/epp622/wiki/HW5); **HW4 due**; [HW3 solution](https://github.com/mestato/epp622/wiki/HW3-solution))
 11. Monday, September 26th - **Test 1** (all material through 9/19 covered)
 12. Wednesday, September 28th - [[Genome Assembly / DNASeq Lab III]] (Readings assigned)
-13. Monday, October 3rd -   [[Genome Annotation /  Biopython Lab]] (HW6 assigned; **HW5 due**)
+13. Monday, October 3rd -   [[IGV /  Biopython Lab]] (HW6 assigned; **HW5 due**)
 14. Wednesday, October 5th -  RNAseq Intro / RNASeq Lab I (Readings assigned)
 15. Monday, October 10th -   Differential Expression Statistics / RNASeq Lab II (HW7 assigned; **HW6 due**)
 16. Wednesday, October 12th -  Transcriptome Assembly / RNASeq Lab III (Readings assigned)
