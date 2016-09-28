@@ -7,13 +7,19 @@ module load samtools
 samtools faidx GCF_000005845.2_ASM584v2_genomic.fna
 ~~~
 
+Lets grab the annotation file as well
+~~~
+cp /lustre/projects/staton/teaching/epp622/GCF_000005845.2.gff .
+~~~
+
 ## Transfer files
 
 You'll need lots of files for this lesson, transferred to your local laptop. Its best to put them all in one place.
-The reference genome and its index:
+The reference genome, its index and its annotation:
 ~~~
 ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 ~/e_coli/raw_data/GCF_000005845.2_ASM584v2_genomic.fna.fai 
+~/e_coli/raw_data/GCF_000005845.2.gff .
 ~~~
 
 The bam alignment file and its index:
