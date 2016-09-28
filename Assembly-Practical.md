@@ -1,3 +1,14 @@
+## Set up
+Start by logging into newton and getting an interactive session.
+~~~
+qrsh 
+~~~
+
+At the end of the last class period, we finished trimming the read files. 
+
+_**If you weren't here on Monday or you aren't sure your files are correctly trimmed, here are [[instructions to get the materials|Lesson11CatchUp]]. This will give you a clean copy of the directory from the end of the previous class.**_
+
+
 ## Choose your own adventure!
 We're going to try an experiment. Go to [this spreadsheet](https://docs.google.com/spreadsheets/d/1XDd2kr1z__ODX-0hYW20Xq7b2RjQ5ODIN72b9xyuGyk/edit?usp=sharing) and sign up for a k-mer value. Keep track of what you signed up for.
 
