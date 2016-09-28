@@ -1,11 +1,18 @@
 ### Monday, November 21st, 1:25-3:20 (8 slots)
 1:25 Pack, Frankie
+
 1:40 Kevorkian, Richard
+
 1:55 Sanders, Jacob
+
 2:10 Grant, Alannie-Grace
+
 2:25 Varanasi, Siva
+
 2:40 Soltani, Nourolah
+
 2:55 McSween, Grace
+
 3:10 Cooper, Sarah
 
 ### Wednesday, November 23rd, 1:25-3:20 (8 slots)
