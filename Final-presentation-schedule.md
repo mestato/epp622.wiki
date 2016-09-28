@@ -17,19 +17,32 @@
 
 ### Wednesday, November 23rd, 1:25-3:20 (8 slots)
 1:25 Dickey, Greyson/Greg
+
 1:40 Garcia, David
+
 1:55 McCray, Tyra
+
 2:10 Pivar, Rob
+
 2:25 Cheng, Qunkang
+
 2:40 Rich, Julie
+
 2:55 Velez, Jessica
 
 ### Monday, November 28th, 1:25 - 3:20 (8 slots)
 1:25 Liu, Fang
+
 1:40 Allen, Cidney
+
 1:55 Collins, Samantha
+
 2:10 Field, Sterling
+
 2:25 Hauther, Kathleen
+
 2:40 Emmons, Alexandra
+
 2:55 Borstein, Samuel
+
 3:10 Liang, Xiaolong
