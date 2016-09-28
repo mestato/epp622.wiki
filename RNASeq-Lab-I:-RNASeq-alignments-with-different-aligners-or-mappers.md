@@ -80,6 +80,7 @@ tar -xvzf rnaseq_labs_data.tar.gz
 cd ~/RNASeq_lab_I
 make alignment_STAR && cd alignment_STAR
 mkdir genomeDir
+
 star --runMode genomeGenerate     \
     --genomeDir ./genomeDir       \
     --genomeFastaFiles ../0_raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa  \
