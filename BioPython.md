@@ -40,6 +40,8 @@ nt_record = SeqRecord(Seq("ATTCGAATTGCGGAATGCCCGGG",
 print(nt_record)
 ~~~
 
+Note I chose to specify the ambiguous DNA code, which uses the R, W, S, etc ambiguous nucleotides. You can also use [unambiguous or specify the extended IUPAC codes, which have even more information](http://biopython.org/DIST/docs/api/Bio.Alphabet.IUPAC-module.html).
+
 Here is a script to create and print a seq record for an aa sequence with some more detailed information:
 
 ~~~
