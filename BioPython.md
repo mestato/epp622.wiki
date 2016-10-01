@@ -27,10 +27,29 @@ Some other optional things to include:
 * database cross references (maybe its represented in NCBI or SwissProt?)
 * annotation such as references
 
-All of this is handled by the SeqRecord object in Biopython.
+All of this is handled by the SeqRecord object in Biopython. Here is a script to create and print a minimal seq record for a nucleotide sequence:
 
 ~~~
 from Bio.Seq import Seq
-my_seq = Seq("AGTACACTGGT")
-print my_seq
+from Bio.SeqRecord import SeqRecord
+from Bio.Alphabet import IUPAC
+
+nt_record = SeqRecord(Seq("ATTCGAATTGCGGAATGCCCGGG",
+                   IUPAC.ambiguous_dna),
+                   id="contig52")
+print(nt_record)
+~~~
+
+Here is a script to create and print a seq record for an aa sequence with some more detailed information:
+
+~~~
+from Bio.Seq import Seq
+from Bio.SeqRecord import SeqRecord
+from Bio.Alphabet import IUPAC
+
+aa_record = SeqRecord(Seq("MKQHKAMIVALIVICITAVVAALVTRKDLCEVHIRTGQTEVAVF",
+                   IUPAC.protein),
+                   id="YP_025292.1", name="HokC",
+                   description="toxic membrane protein, small")
+print(aa_record)
 ~~~
