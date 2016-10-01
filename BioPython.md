@@ -42,6 +42,19 @@ print(nt_record)
 
 Note I chose to specify the ambiguous DNA code, which uses the R, W, S, etc ambiguous nucleotides. You can also use [unambiguous or specify the extended IUPAC codes, which have even more information](http://biopython.org/DIST/docs/api/Bio.Alphabet.IUPAC-module.html).
 
+Instead of printing the whole record, you can print just parts:
+~~~
+from Bio.Seq import Seq
+from Bio.SeqRecord import SeqRecord
+from Bio.Alphabet import IUPAC
+
+nt_record = SeqRecord(Seq("ATTCGAATTGCGGAATGCCCGGG",
+                   IUPAC.ambiguous_dna),
+                   id="contig52")
+print("ID is :" + nt_record.id)
+print("Seq is :" + nt_record.seq)
+~~~
+
 Here is a script to create and print a seq record for an aa sequence with some more detailed information:
 
 ~~~
@@ -54,4 +67,15 @@ aa_record = SeqRecord(Seq("MKQHKAMIVALIVICITAVVAALVTRKDLCEVHIRTGQTEVAVF",
                    id="YP_025292.1", name="HokC",
                    description="toxic membrane protein, small")
 print(aa_record)
+~~~
+
+## Reading files of sequences
+One of the biggest advantages of Biopython is the ability to read in many file formats and print reads into new formats. Lets start by reading a fasta file. 
+~~~
+cp /lustre/projects/staton/teaching/epp622/HG2G.fasta .
+~~~
+
+We need another biopython package for this - SeqIO. IO stands for input/output.
+
+~~~
 ~~~
