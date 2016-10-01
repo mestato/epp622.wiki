@@ -78,4 +78,12 @@ cp /lustre/projects/staton/teaching/epp622/HG2G.fasta .
 We need another biopython package for this - SeqIO. IO stands for input/output.
 
 ~~~
+from Bio import SeqIO
+file_ = open("HG2G.fasta")
+for seq_record in SeqIO.parse(handle, "fasta") :
+    print(seq_record.id)
+    print(repr(seq_record.seq))
+    print(len(seq_record))
+    print("----------")
+handle.close()
 ~~~
