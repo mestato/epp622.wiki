@@ -1,4 +1,3 @@
-## Biopython
 Biopython is a set of tools written in python for computational molecular biology. The [biopython web site](http://www.biopython.org) provides an online resource for modules, scripts, and web links for developers of Python-based software for life science research.
 
 This tutorial is based largely on the much larger and more comprehensive [Biopython Tutorial and Cookbook](http://www.csc.kth.se/utbildning/kth/kurser/DD2397/appbio09/docs/BioPython.pdf)
