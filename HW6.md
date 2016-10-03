@@ -9,6 +9,8 @@ This is one big project, with multiple parts for points. Start early - the assem
 
 3. What command line did you use to run abyss? (2 points)
 
+
+###Extra Credit (biopython)
 EC. (1 point)
 Write a biopython script to convert a fastq file named ninjaDog.fastq to a fasta file named ninjaDog.fasta.
 
