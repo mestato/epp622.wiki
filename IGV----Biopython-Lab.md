@@ -19,4 +19,4 @@
 [[BioPython]]
 
 ## HW
-[[HW6]]
+[[HW6]] - Due Monday, October 10th
