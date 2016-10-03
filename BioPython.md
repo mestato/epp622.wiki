@@ -2,7 +2,7 @@ Biopython is a set of tools written in python for computational molecular biolog
 
 This tutorial is based largely on the much larger and more comprehensive [Biopython Tutorial and Cookbook](http://www.csc.kth.se/utbildning/kth/kurser/DD2397/appbio09/docs/BioPython.pdf)
 
-Its isntalled on newton, currently only works with python 2 (have asked to have fixed):
+Its installed on newton, currently only works with python 2 (have asked to have fixed):
 ~~~
 module load biopython
 ~~~
@@ -79,11 +79,117 @@ We need another biopython package for this - SeqIO. IO stands for input/output.
 
 ~~~
 from Bio import SeqIO
-file_ = open("HG2G.fasta")
-for seq_record in SeqIO.parse(handle, "fasta") :
+fasta_file = open("HG2G.fasta")
+for seq_record in SeqIO.parse(fasta_file, "fasta") :
     print(seq_record.id)
     print(repr(seq_record.seq))
     print(len(seq_record))
     print("----------")
-handle.close()
+fasta_file.close()
 ~~~
+
+## More sequence manipulations
+
+Extract subseqs. Python already lets us do that with regular strings, so we need to get the sequence part of the object, convert it to a string, then we can use the normal range operation.
+
+~~~
+from Bio import SeqIO
+fasta_file = open("HG2G.fasta")
+for seq_record in SeqIO.parse(fasta_file, "fasta") :
+       	orig_seq = str(seq_record.seq)
+       	subseq = orig_seq[0:5]
+       	print(seq_record.id)
+       	print(subseq)
+       	print("----------")
+fasta_file.close()
+~~~
+
+We can get GC content with another package
+~~~
+from Bio import SeqIO
+from Bio.SeqUtils import GC
+
+fasta_file = open("HG2G.fasta")
+for seq_record in SeqIO.parse(fasta_file, "fasta") :
+    gc_content = GC(seq_record.seq)
+    print(seq_record.id)
+    print(str(gc_content) + "%")
+fasta_file.close()
+~~~
+
+Reverse complement (only legit for nucleotide seqs)
+~~~
+from Bio import SeqIO
+
+fasta_file = open("HG2G.fasta")
+for seq_record in SeqIO.parse(fasta_file, "fasta") :
+    rc = seq_record.seq.reverse_complement()
+    print(seq_record.id)
+    print(seq_record.seq)
+    print(rc)
+fasta_file.close()
+~~~
+
+If you have a nucleotide seq, you can translate it:
+~~~
+from Bio import SeqIO
+
+fasta_file = open("HG2G.fasta")
+for seq_record in SeqIO.parse(fasta_file, "fasta") :
+    prot = seq_record.seq.translate()
+    print(seq_record.id)
+    print(prot)
+fasta_file.close()
+~~~
+
+
+## Convert file formats
+
+Lets get a genbank formatted file to practice on.
+~~~
+cp /lustre/projects/staton/teaching/epp622/example.gbk .
+~~~
+
+The code to convert this to fasta:
+~~~
+from Bio import SeqIO
+in_handle = open("example.gbk", "r")
+out_handle = open("example.fasta", "w")
+SeqIO.write(SeqIO.parse(in_handle, "genbank"), out_handle, "fasta")
+in_handle.close()
+out_handle.close()
+~~~
+
+
+## More complex example
+What if you wanted to read in a fasta file, reverse complement it and then write the new seqs to a fasta file? We can do that.
+
+~~~
+from Bio.SeqRecord import SeqRecord
+from Bio import SeqIO
+
+## Take a SeqRecord object and create a new SeqRecord 
+## object with the same information, but reverse complement 
+## the sequence.
+
+def make_rc_record(record) :
+       	rc_rec = SeqRecord(seq = record.seq.reverse_complement(), \
+       		id = "rc_" + record.id, \
+       		name = "rc_" + record.name, \
+       		description = "reverse complement")
+       	return rc_rec
+
+##-------------
+
+in_handle = open("HG2G.fasta", "r")
+out_handle = open("HG2G.RC.fasta", "w")
+
+for seq_record in SeqIO.parse(in_handle, "fasta") :
+       	seq_record_rc = make_rc_record(seq_record)
+       	SeqIO.write(seq_record_rc, out_handle, "fasta")
+in_handle.close()
+out_handle.close()
+~~~
+
+## Final thoughts
+The full power of python (and BioPython) requires some more in depth learning. You need to understand python data structures such as lists and dictionaries. With those tools you can expand to doing much more, such as select a few records from a fasta file based on a list of their names.
