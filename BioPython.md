@@ -43,7 +43,7 @@ print(nt_record)
 Note I chose to specify the ambiguous DNA code, which uses the R, W, S, etc ambiguous nucleotides. You can also use [unambiguous or specify the extended IUPAC codes, which have even more information](http://biopython.org/DIST/docs/api/Bio.Alphabet.IUPAC-module.html).
 
 Instead of printing the whole record, you can print just parts:
-~~~
+~~~{python}
 from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 from Bio.Alphabet import IUPAC
@@ -57,7 +57,7 @@ print("Seq is :" + nt_record.seq)
 
 Here is a script to create and print a seq record for an aa sequence with some more detailed information:
 
-~~~
+~~~{python}
 from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 from Bio.Alphabet import IUPAC
@@ -77,7 +77,7 @@ cp /lustre/projects/staton/teaching/epp622/HG2G.fasta .
 
 We need another biopython package for this - SeqIO. IO stands for input/output.
 
-~~~
+~~~{python}
 from Bio import SeqIO
 fasta_file = open("HG2G.fasta")
 for seq_record in SeqIO.parse(fasta_file, "fasta") :
@@ -92,7 +92,7 @@ fasta_file.close()
 
 Extract subseqs. Python already lets us do that with regular strings, so we need to get the sequence part of the object, convert it to a string, then we can use the normal range operation.
 
-~~~
+~~~{python}
 from Bio import SeqIO
 fasta_file = open("HG2G.fasta")
 for seq_record in SeqIO.parse(fasta_file, "fasta") :
@@ -105,7 +105,7 @@ fasta_file.close()
 ~~~
 
 We can get GC content with another package
-~~~
+~~~{python}
 from Bio import SeqIO
 from Bio.SeqUtils import GC
 
@@ -118,7 +118,7 @@ fasta_file.close()
 ~~~
 
 Reverse complement (only legit for nucleotide seqs)
-~~~
+~~~{python}
 from Bio import SeqIO
 
 fasta_file = open("HG2G.fasta")
@@ -131,7 +131,7 @@ fasta_file.close()
 ~~~
 
 If you have a nucleotide seq, you can translate it:
-~~~
+~~~{python}
 from Bio import SeqIO
 
 fasta_file = open("HG2G.fasta")
@@ -151,7 +151,7 @@ cp /lustre/projects/staton/teaching/epp622/example.gbk .
 ~~~
 
 The code to convert this to fasta:
-~~~
+~~~{python}
 from Bio import SeqIO
 in_handle = open("example.gbk", "r")
 out_handle = open("example.fasta", "w")
@@ -164,7 +164,7 @@ out_handle.close()
 ## More complex example
 What if you wanted to read in a fasta file, reverse complement it and then write the new seqs to a fasta file? We can do that.
 
-~~~
+~~~{python}
 from Bio.SeqRecord import SeqRecord
 from Bio import SeqIO
 
