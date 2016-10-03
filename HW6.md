@@ -1,6 +1,6 @@
 ##HW6
 
-**Monday, October 10th**
+**Due Monday, October 10th**
 
 This is one big project, with multiple parts for points. Start early - the assembly may take some time to complete.
 
