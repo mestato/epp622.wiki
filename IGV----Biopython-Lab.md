@@ -19,3 +19,4 @@
 [[BioPython]]
 
 ## HW
+[[HW6]]
