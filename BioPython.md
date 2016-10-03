@@ -2,9 +2,9 @@ Biopython is a set of tools written in python for computational molecular biolog
 
 This tutorial is based largely on the much larger and more comprehensive [Biopython Tutorial and Cookbook](http://www.csc.kth.se/utbildning/kth/kurser/DD2397/appbio09/docs/BioPython.pdf)
 
-Its installed on newton, currently only works with python 2 (have asked to have fixed):
+Its installed on newton, and you can us it by loading python 3:
 ~~~
-module load biopython
+module load python/3.5.1
 ~~~
 
 ### Background: IUPAC codes
