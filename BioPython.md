@@ -29,7 +29,7 @@ Some other optional things to include:
 
 All of this is handled by the SeqRecord object in Biopython. Here is a script to create and print a minimal seq record for a nucleotide sequence:
 
-~~~
+~~~{python}
 from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 from Bio.Alphabet import IUPAC
