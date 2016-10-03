@@ -10,6 +10,8 @@
 * Copy left license vs permissive license vs public domain
 
 ## Materials
+[K-mer experiment](https://docs.google.com/spreadsheets/d/1XDd2kr1z__ODX-0hYW20Xq7b2RjQ5ODIN72b9xyuGyk/edit?usp=sharing) - How'd we do? What k-mer is the best?
+
 [Slides](https://github.com/mestato/epp622/blob/master/Lesson13-OpenSource.pdf)
 
 [[IGV]]
