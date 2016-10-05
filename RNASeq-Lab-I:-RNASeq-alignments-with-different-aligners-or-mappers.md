@@ -25,7 +25,7 @@ conda config --add channels bioconda ## add the bioconda channel: a repository o
 ```{php}
 conda install star -y
 conda install hisat2 -y
-conda install rampmap -y
+conda install rapmap -y
 conda install samtools -y
 ```
 
