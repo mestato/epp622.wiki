@@ -312,7 +312,11 @@ awk '{print $2}' DRR016125.sam | egrep '^[0-9]' | sort -n | uniq
 * __singletons__: one of the paired reads is mapped.
 
 
-#### Important stats include: *__`properly paired`__*, *__`with itself and mate mapped`__*, *__`secondary`__*.
+#### Important stats include: 
+
+  + *__`properly paired`__*
+  + *__`with itself and mate mapped`__*
+  + *__`secondary`__*
 
 ```{php}
 cd /data/home/mchen33/RNASeq_lab_I
