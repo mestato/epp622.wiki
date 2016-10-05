@@ -99,7 +99,7 @@ qrsh
     STAR --runMode genomeGenerate     \
         --genomeDir ./genomeDir       \
         --genomeFastaFiles ../0_raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa  \
-        --runThreadN 4      \
+        --runThreadN 2      \
         --sjdbGTFfile ../0_raw_data/Arabidopsis_thaliana.TAIR10.28.gtf   \
         --sjdbOverhang 101
     ```
@@ -131,7 +131,7 @@ qrsh
                   --readFilesIn ../0_raw_data/DRR0161${i}_1.1percent.fastq ../0_raw_data/DRR0161${i}_2.1percent.fastq      \
                   --outFileNamePrefix ./alignment_output/DRR0161${i}_  \
                   --outSAMtype BAM SortedByCoordinate     \
-                  --runThreadN 4
+                  --runThreadN 2
         done
         ```
         
@@ -150,7 +150,7 @@ qrsh
     mkdir alignment_hisat2 && cd alignment_hisat2  ## create a directory for hisat2 alignment
     mkdir genomeDir  ## again, we create a directory for the genome indices
     
-    hisat2-build -p 4 \
+    hisat2-build -p 2 \
                  ../0_raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa \
                  ./genomeDir/Athal_index
     ```
@@ -171,7 +171,7 @@ qrsh
                 -1 ../0_raw_data/DRR0161${i}_1.1percent.fastq   \
                 -2 ../0_raw_data/DRR0161${i}_2.1percent.fastq   \
                 -S ./alignment_output/DRR0161${i}.sam             \
-                -p 4
+                -p 2
     done
     ```
     
@@ -224,7 +224,7 @@ qrsh
                -i ./transcriptomeDir    \
                -1 ../0_raw_data/DRR0161${i}_1.1percent.fastq    \
                -2 ../0_raw_data/DRR0161${i}_2.1percent.fastq    \
-               -t 4     \
+               -t 2     \
                -o ./alignment_output/DRR0161${i}.sam    
     done
     ```
