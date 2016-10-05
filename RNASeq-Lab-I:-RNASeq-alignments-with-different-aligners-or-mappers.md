@@ -72,6 +72,13 @@ mv ~/RNASeq_lab_I/0_raw_data/0_raw_reads/* ~/RNASeq_lab_I/0_raw_data/      ## mo
 rmdir ~/RNASeq_lab_I/0_raw_data/0_raw_reads/      ## remove the empty directory '~/RNASeq_lab_I/0_raw_data/0_raw_data
 ```
 
+### Get scripts
+
+```{php}
+cd ~/RNASeq_lab_I
+
+```
+
 ## RNASeq alignment/mapping: *STAR*, *HISAT2* and *RapMap*
 
 ```{php}
@@ -82,7 +89,7 @@ qrsh
 ### STAR
 
 1. __Index reference genome__
-
+    
     ```{php}
     cd ~/RNASeq_lab_I
     mkdir alignment_STAR && cd alignment_STAR
