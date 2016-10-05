@@ -279,6 +279,7 @@ done
 
 ### Comparison of flagstat results
 
+* __QC-passed reads__: platform/aligner specific flag.
 * __secondary__: the same read may have multiple alignments. One of these alignments is considered primary. Others are secondary.
 * __supplementary__: parts of a reads mapped to different regions (chimeric alignment). One of these aligned regions is representative, others are supplementary.
 * __duplicates__: PCR duplicates. Read the same sequence multiple times.
