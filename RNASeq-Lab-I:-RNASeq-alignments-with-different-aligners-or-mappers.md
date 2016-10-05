@@ -284,6 +284,7 @@ done
 * Extract unique values from the flag field and decode the flag code [https://broadinstitute.github.io/picard/explain-flags.html](https://broadinstitute.github.io/picard/explain-flags.html)
 
 ```{php}
+cd ~/RNASeq_lab_I/alignment_hisat2/alignment_output/
 awk '{print $2}' DRR016125.sam | egrep '^[0-9]' | sort -n | uniq
 ```
 
