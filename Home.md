@@ -29,7 +29,7 @@ The purpose of this site is to provide a resource for students and instructors p
 11. Monday, September 26th - **Test 1** (all material through 9/19 covered)
 12. Wednesday, September 28th - [[Genome Assembly / DNASeq Lab III]] (Readings assigned)
 13. Monday, October 3rd -   [[IGV /  Biopython Lab]] (HW6 assigned; **HW5 due**)
-14. Wednesday, October 5th -  [RNASeq Lab I: RNASeq alignments](https://github.com/mestato/epp622/wiki/RNASeq-Lab-I:-RNASeq-alignments-with-different-aligners-or-mappers) (Readings assigned)
+14. Wednesday, October 5th -  [[RNASeq Lab I: RNASeq alignments]] (Readings assigned)
 15. Monday, October 10th -   Differential Expression Statistics / RNASeq Lab II (HW7 assigned; **HW6 due**)
 16. Wednesday, October 12th -  Transcriptome Assembly / RNASeq Lab III (Readings assigned)
 17. Monday, October 17th -   Work on Project (Project Proposal Due)
