@@ -61,7 +61,11 @@ wget ftp://ftp.ensemblgenomes.org/pub/release-28/plants/gtf/arabidopsis_thaliana
 gunzip *gz ## uncompress all .gz files in your current directory
 ```
 
-### Raw reads ([Experimental info](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv))
+### Raw reads 
+
+Data info:
+  * RAN sequences from 4 phenotypes of A. thaliana under 4 different stress treatment. [https://www.ebi.ac.uk/ena/data/view/PRJDB2508](https://www.ebi.ac.uk/ena/data/view/PRJDB2508)
+  * Phenotype and Stress Info: [https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv)
 
 ```{python}
 cd ~/RNASeq_lab_I/0_raw_data
