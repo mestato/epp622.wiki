@@ -316,6 +316,7 @@ qrsh
 
 ## BAM files comparisons using `samtools flagstat` tool
 
+
 ### STAR
 
 ```{php}
