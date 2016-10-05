@@ -76,7 +76,8 @@ rmdir ~/RNASeq_lab_I/0_raw_data/0_raw_reads/      ## remove the empty directory 
 
 ```{php}
 cd ~/RNASeq_lab_I
-
+wget https://github.com/mestato/epp622/raw/master/RNA_labs_data/RNASeq_lab_I_scripts.zip
+unzip RNASeq_lab_I_scripts.zip
 ```
 
 ## RNASeq alignment/mapping: *STAR*, *HISAT2* and *RapMap*
