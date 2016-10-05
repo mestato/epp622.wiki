@@ -67,16 +67,16 @@ Data info:
   * RAN sequences from 4 phenotypes of A. thaliana under 4 different stress treatment. [https://www.ebi.ac.uk/ena/data/view/PRJDB2508](https://www.ebi.ac.uk/ena/data/view/PRJDB2508)
   * Phenotype and Stress Info: [https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv)
 
-```{python}
-cd ~/RNASeq_lab_I/0_raw_data
-cp /data/home/mchen33/EPP622_2016_fall/rnaseq_labs_data.tar.gz ./
-tar -xvzf rnaseq_labs_data.tar.gz 
-mv ~/RNASeq_lab_I/0_raw_data/0_raw_reads/* ~/RNASeq_lab_I/0_raw_data/      ## move the reads files to '~/RNASeq_lab_I/0_raw_data/0_raw_data'
-rmdir ~/RNASeq_lab_I/0_raw_data/0_raw_reads/      ## remove the empty directory '~/RNASeq_lab_I/0_raw_data/0_raw_data
-```
+    ```{python}
+    cd ~/RNASeq_lab_I/0_raw_data
+    cp /data/home/mchen33/EPP622_2016_fall/rnaseq_labs_data.tar.gz ./
+    tar -xvzf rnaseq_labs_data.tar.gz 
+    mv ~/RNASeq_lab_I/0_raw_data/0_raw_reads/* ~/RNASeq_lab_I/0_raw_data/  ## move the reads files to '~/RNASeq_lab_I/0_raw_data/0_raw_data'
+    rmdir ~/RNASeq_lab_I/0_raw_data/0_raw_reads/      ## remove the empty directory '~/RNASeq_lab_I/0_raw_data/0_raw_data
+    ```
 
 ### Get scripts
-
+    
 ```{php}
 cd ~/RNASeq_lab_I
 wget https://github.com/mestato/epp622/raw/master/RNA_labs_data/RNASeq_lab_I_scripts.zip
@@ -124,10 +124,10 @@ qrsh
 
     + Submit index job:
 
-    ```{php}
-    cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
-    qsub STAR_index.qsh
-    ```
+        ```{php}
+        cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+        qsub STAR_index.qsh
+        ```
 
 2. __Align the reads__
 
@@ -155,10 +155,10 @@ qrsh
 
     + Submit alignment job:
 
-    ```{php}
-    cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
-    qsub STAR_alignment.qsh
-    ```
+        ```{php}
+        cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+        qsub STAR_alignment.qsh
+        ```
 
 ### HISAT2
 
@@ -180,11 +180,11 @@ qrsh
 
 
     + Submit index job:
-
-    ```{php}
-    cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
-    qsub hisat2_index.qsh
-    ```
+  
+      ```{php}
+      cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+      qsub hisat2_index.qsh
+      ```
 
 2. __Align the reads__
     
@@ -211,10 +211,10 @@ qrsh
 
     + Submit alignment job:
 
-    ```{php}
-    cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
-    qsub hisat2_alignment.qsh
-    ```
+      ```{php}
+      cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+      qsub hisat2_alignment.qsh
+      ```
 
 3. __Generate sorted bam files__
 
@@ -231,11 +231,12 @@ qrsh
         ```
 
     + Submit sorting-bam job:
-
-    ```{php}
-    cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
-    qsub hisat2_sorted_bam.qsh
-
+  
+      ```{php}
+      cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+      qsub hisat2_sorted_bam.qsh
+      ```
+  
 
 ### RapMap: *align reads to the transcriptome instead of the genome* 
 
