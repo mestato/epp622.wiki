@@ -279,6 +279,12 @@ done
 
 ### Comparison of flagstat results
 
+* secondary: the same read may have multiple alignments. One of these alignments is considered primary. Others are secondary.
+* supplementary: parts of a reads mapped to different regions (chimeric alignment). 
+* duplicates: PCR duplicates. Read the same sequence multiple times.
+* with itself and mate mapped: both paired reads are mapped.
+* singletons: one of the paired reads is mapped.
+
 ```{php}
 cd /data/home/mchen33/RNASeq_lab_I
 
