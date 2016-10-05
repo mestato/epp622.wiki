@@ -74,6 +74,11 @@ rmdir ~/RNASeq_lab_I/0_raw_data/0_raw_reads/      ## remove the empty directory 
 
 ## RNASeq alignment/mapping: *STAR*, *HISAT2* and *RapMap*
 
+```{php}
+## Let's get an interactive session for our work.
+qrsh
+```
+
 ### STAR
 
 1. __Index reference genome__
