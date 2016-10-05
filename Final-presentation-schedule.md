@@ -7,7 +7,7 @@
 
 2:10 Grant, Alannie-Grace
 
-2:25 Varanasi, Siva
+2:25 Velez, Jessica
 
 2:40 Soltani, Nourolah
 
@@ -28,7 +28,7 @@
 
 2:40 Rich, Julie
 
-2:55 Velez, Jessica
+2:55 Varanasi, Siva
 
 ### Monday, November 28th, 1:25 - 3:20 (8 slots)
 1:25 Liu, Fang
