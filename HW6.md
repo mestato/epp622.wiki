@@ -1,8 +1,9 @@
 ##HW6
 **UPDATE**
+
 The reads have changed from the (not working) SRA SRR030257 to SRR4342154. New due date of Wednesday, October 12th.
 
-**Due Monday, October 10th**
+**Due Wednesday, October 12th**
 
 This is one big project, with multiple parts for points. Start early - the assembly may take some time to complete.
 
