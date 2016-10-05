@@ -92,8 +92,15 @@ qrsh
 
 ### STAR
 
+Submit index job first:
+
+```{php}
+cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+qsub STAR_index.qsh
+```
+
 1. __Index reference genome__
-    
+
     ```{php}
     cd ~/RNASeq_lab_I
     mkdir alignment_STAR && cd alignment_STAR
@@ -119,6 +126,13 @@ qrsh
         * Read 1: `head -2 ../0_raw_data/DRR016140_1.1percent.fastq | awk "{print length}" | tail -2`
         * Read 2: `head -2 ../0_raw_data/DRR016140_2.1percent.fastq | awk "{print length}" | tail -2`
     
+
+Submit alignment job first:
+
+```{php}
+cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+qsub STAR_alignment.qsh
+```
 
 2. __Align the reads__
 
@@ -146,6 +160,13 @@ qrsh
 
 ### HISAT2
 
+Submit index job first:
+
+```{php}
+cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+qsub hisat2_index.qsh
+```
+
 1. __Index reference genome__
 
     ```{php}
@@ -161,6 +182,15 @@ qrsh
     * `-p`: specifies the number of threads to use
     * `../0_raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa`: path to the reference genome
     * `./genomeDir/Athal_index`: the base of indices files that will be generated.
+
+
+
+Submit alignment job first:
+
+```{php}
+cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+qsub hisat2_alignment.qsh
+```
 
 2. __Align the reads__
     
@@ -183,6 +213,14 @@ qrsh
     * `-2`: specifies the second paired reads file
     * `-S`: output to a SAM file. Default is stdout.
     * `-p`: the number of threads to use.
+
+
+Submit sorting-bam job first:
+
+```{php}
+cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+qsub hisat2_sorted_bam.qsh
+```
 
 3. __Generate sorted bam files__
 
@@ -215,6 +253,14 @@ qrsh
     * `-t`: specifies the path to the reference transcriptome file
     * `i`: specifies the location where the index should be written
 
+
+Submit index job:
+
+```{php}
+cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+qsub rapmap_index.qsh
+```
+
 2. __Align the reads__
     
     ```{php}
@@ -237,7 +283,14 @@ qrsh
     * `-2`: specifies the second set of reads from a paired library.
     * `-t`: number of threads to use.
     * `-o`: path to the file where the output should be written.
-    
+   
+Submit alignment job:
+
+```{php}
+cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+qsub rapmap_alignment.qsh
+```
+
 3. __Generate sorted bam files__
 
     * __RapMap__ does not generate sorted bam file automatically. We will need to use __samtools__ to convert the sam files to sorted bam fles.
@@ -253,6 +306,12 @@ qrsh
         done
         ```
 
+Submit sorting-bam job:
+
+```{php}
+cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+qsub rapmap_sorted_bam.qsh
+```
 
 ## BAM files comparisons using `samtools flagstat` tool
 
