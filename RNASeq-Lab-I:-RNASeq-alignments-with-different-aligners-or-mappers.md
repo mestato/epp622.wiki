@@ -27,7 +27,6 @@ conda install star -y
 conda install hisat2 -y
 conda install rampmap -y
 conda install samtools -y
-conda install skewer -y
 ```
 
 ## Data preparation (from *Arabidopsis thaliana*)
