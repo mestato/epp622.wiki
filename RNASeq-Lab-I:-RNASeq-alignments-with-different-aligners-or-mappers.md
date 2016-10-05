@@ -92,12 +92,7 @@ qrsh
 
 ### STAR
 
-Submit index job first:
 
-```{php}
-cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
-qsub STAR_index.qsh
-```
 
 1. __Index reference genome__
 
@@ -127,12 +122,12 @@ qsub STAR_index.qsh
         * Read 2: `head -2 ../0_raw_data/DRR016140_2.1percent.fastq | awk "{print length}" | tail -2`
     
 
-Submit alignment job first:
+    + Submit index job:
 
-```{php}
-cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
-qsub STAR_alignment.qsh
-```
+    ```{php}
+    cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+    qsub STAR_index.qsh
+    ```
 
 2. __Align the reads__
 
@@ -157,6 +152,13 @@ qsub STAR_alignment.qsh
         * `--outFileNamePrefix`: your output file name prefix. 
         * `--outSAMtype`: your output file type. Here we want the generated bam file to be sorted by coordination.
         * `--runThreadN`: the number of threads to be used.
+
+    + Submit alignment job:
+
+    ```{php}
+    cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
+    qsub STAR_alignment.qsh
+    ```
 
 ### HISAT2
 
