@@ -118,9 +118,17 @@ qrsh
     
     + Command line to get the read length
         
-        * Read 1: `head -2 ../0_raw_data/DRR016140_1.1percent.fastq | awk "{print length}" | tail -2`
-        * Read 2: `head -2 ../0_raw_data/DRR016140_2.1percent.fastq | awk "{print length}" | tail -2`
-    
+        * Read 1: 
+        
+           ```
+           head -2 ../0_raw_data/DRR016140_1.1percent.fastq | awk "{print length}" | tail -2
+           ```
+           
+        * Read 2: 
+        
+          ```
+          head -2 ../0_raw_data/DRR016140_2.1percent.fastq | awk "{print length}" | tail -2
+          ```
 
     + Submit index job:
 
