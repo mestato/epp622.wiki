@@ -279,6 +279,14 @@ done
 
 ### Comparison of flagstat results
 
+#### flagstat: stats from the flag field of a sam file.
+
+* Extract unique values from the flag field and decode the flag code [https://broadinstitute.github.io/picard/explain-flags.html](https://broadinstitute.github.io/picard/explain-flags.html)
+
+```{php}
+awk '{print $2}' DRR016125.sam | egrep '^[0-9]' | sort -n | uniq
+```
+
 * __QC-passed reads__: platform/aligner specific flag.
 * __secondary__: the same read may have multiple alignments. One of these alignments is considered primary. Others are secondary.
 * __supplementary__: parts of a reads mapped to different regions (chimeric alignment). One of these aligned regions is representative, others are supplementary.
