@@ -319,7 +319,7 @@ awk '{print $2}' DRR016125.sam | egrep '^[0-9]' | sort -n | uniq
   + *__`secondary`__*
 
 ```{php}
-cd /data/home/mchen33/RNASeq_lab_I
+cd ~/RNASeq_lab_I
 
 cat alignment_STAR/flagstat_output/DRR016125_flagstat.txt
 cat alignment_hisat2/flagstat_output/DRR016125_flagstat.txt
