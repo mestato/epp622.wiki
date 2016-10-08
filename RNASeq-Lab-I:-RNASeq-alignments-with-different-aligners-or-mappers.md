@@ -176,12 +176,6 @@ qrsh
     * `./genomeDir/Athal_index`: the base of indices files that will be generated.
 
 
-    + Submit index job:
-  
-      ```{php}
-      cd ~/RNASeq_lab_I/RNASeq_lab_I_scripts
-      qsub hisat2_index.qsh
-      ```
 
 2. __Align the reads__
     
