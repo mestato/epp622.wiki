@@ -8,9 +8,11 @@
 * Gene vs transcript level quantification - relative merits and drawbacks
 
 ## Materials
-[Slides for Experimental Design](https://github.com/mestato/epp622/blob/master/Lesson15-ExperimentalDesign.pdf)
-[Slides for Quantification and Statistics](https://github.com/mestato/epp622/blob/master/Lesson15-DEG.pdf)
+*[Slides for Experimental Design](https://github.com/mestato/epp622/blob/master/Lesson15-ExperimentalDesign.pdf)
+*[Slides for Quantification and Statistics](https://github.com/mestato/epp622/blob/master/Lesson15-DEG.pdf)
 
+## Reading
+Schurch et al., 2016 [How many biological replicates are needed in an RNA-seq experiment and which differential expression tool should you use?](http://rnajournal.cshlp.org/content/22/6/839.full)
 
 
 
