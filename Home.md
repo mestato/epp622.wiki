@@ -33,7 +33,7 @@ The purpose of this site is to provide a resource for students and instructors p
 15. Monday, October 10th -   [[Differential Expression Statistics / RNASeq Lab II]] (Readings assigned)
 16. Wednesday, October 12th -  [[Transcriptome Assembly / RNASeq Lab III]] (HW7 assigned; **HW6 due**)
 17. Monday, October 17th -   Work on Project (Project Proposal Due)
-18. Wednesday, October 19th -  HMMs and Gene Networks / RNASeq Lab IV (Readings assigned)
+18. Wednesday, October 19th -  [[Functional Annotation with HMMs / RNASeq Lab IV]] (Readings assigned)
 19. Monday, October 24th -   Metagenomics and 16S Amplicon Sequencing / 16S Lab I (**HW7 due**)
 20. Wednesday, October 26th - Version Control with Github / 16S Lab II (Readings assigned)
 21. Monday, October 31st - Work on Project
