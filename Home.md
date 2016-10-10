@@ -30,7 +30,7 @@ The purpose of this site is to provide a resource for students and instructors p
 12. Wednesday, September 28th - [[Genome Assembly / DNASeq Lab III]] (Readings assigned)
 13. Monday, October 3rd -   [[IGV /  Biopython Lab]] (HW6 assigned; **HW5 due**)
 14. Wednesday, October 5th -  [[RNASeq Lab I: RNASeq alignments]] (Readings assigned)
-15. Monday, October 10th -   Differential Expression Statistics / RNASeq Lab II (Readings assigned)
+15. Monday, October 10th -   [[Differential Expression Statistics / RNASeq Lab II]] (Readings assigned)
 16. Wednesday, October 12th -  Transcriptome Assembly / RNASeq Lab III (HW7 assigned; **HW6 due**)
 17. Monday, October 17th -   Work on Project (Project Proposal Due)
 18. Wednesday, October 19th -  HMMs and Gene Networks / RNASeq Lab IV (Readings assigned)
