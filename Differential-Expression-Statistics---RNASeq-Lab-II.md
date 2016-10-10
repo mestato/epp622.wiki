@@ -10,6 +10,7 @@
 ## Materials
 * [Slides for Experimental Design](https://github.com/mestato/epp622/blob/master/Lesson15-ExperimentalDesign.pdf)
 * [Slides for Quantification and Statistics](https://github.com/mestato/epp622/blob/master/Lesson15-DEG.pdf)
+* [Slides - Software Pipeline Routes Through Differential Gene Expression Analysis](https://github.com/mestato/epp622/blob/master/RoutesThroughDESeqAnalysis.pdf)
 * [Lab](https://github.com/mestato/epp622/blob/master/RNASeq_lab_II-DESeq_analysis.md)
  
 ## Reading
