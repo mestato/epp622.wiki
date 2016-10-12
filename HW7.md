@@ -55,3 +55,20 @@ dds = DESeqDataSetFromMatrix(countData = countData,
 dds = DESeq(dds, test="LRT", reduced = REDUCED MODEL)
 ```
 
+------
+
+### Extra Credit (5 points)
+
+Write a command line to get the top 10 highly expressed genes from the count file `DRR016125_STAR_ct` (you may need the commands: `awk`, `sort`, and `tail`).
+
+
+
+Run this command line to get the count data: 
+    + `wget `
+
+
+Try the command line below. The output might give you more hints.
+
+```{php}
+awk '{print $1"\t"$2"\t"$1}' DRR016125_STAR_ct | head
+```
