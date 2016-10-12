@@ -64,7 +64,8 @@ Write a command line to get the top 10 highly expressed genes from the count fil
 
 
 Run this command line to get the count data: 
-    + `wget `
+
+    + `wget https://github.com/mestato/epp622/raw/master/RNA_labs_data/DRR016125_STAR_ct`
 
 
 Try the command line below. The output might give you more hints.
