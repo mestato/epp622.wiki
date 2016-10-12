@@ -1,6 +1,7 @@
 ## Concepts to Know
 * How transcriptome assembly differs from genome assembly
 * What are some problems with de novo assemblies of transcriptomes
+* What is error correcting, how does it use k-mers?
 * Ways to utilize a related species with a genome to "guide" assembly
 * What are some uses of transcriptome assemblies?
 * How to assess the quality of a transcriptome (at least 3 methods)
