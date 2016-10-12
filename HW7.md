@@ -1,6 +1,6 @@
 ### Problem 1
 
-Which one of the three aligner/mapper (STAR, hisat2 and RapMap) we used for RNASeq mapping can only align reads to transcriptome? (1 point) Which one tends to generate more multiple alignments (See the [flagstat results](https://github.com/mestato/epp622/wiki/RNASeq-Lab-I:-RNASeq-alignments-with-different-aligners-or-mappers#important-stats-include)).
+Which one of the three aligner/mapper (STAR, hisat2 and RapMap) we used for RNASeq mapping can only align reads to transcriptome? (1 point) Which one tends to generate more __*multiple alignments*__ than the other two? (See the [flagstat results](https://github.com/mestato/epp622/wiki/RNASeq-Lab-I:-RNASeq-alignments-with-different-aligners-or-mappers#important-stats-include)).
 
 ### Problem 2
 
