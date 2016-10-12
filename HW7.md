@@ -4,7 +4,7 @@ Which one of the three aligner/mapper (STAR, hisat2 and RapMap) we used for RNAS
 
 ### Problem 2
 
-
+Why is the negative binomial distribution preferred over the poisson distribution for modeling the count data from RNA expression experiments? (2 points)
 
 In our lab, we tested the effect of two factors (phenotype and stress) on expression levels. Each factor has 4 different levels([See experimental information: https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv)). Below is the result from a Wald test. 
 
@@ -41,7 +41,7 @@ For the expression level of gene __ATMG01390__, which statement below is true? (
 
 ### Problem 5
 
-If you want to test the __*interaction effect*__ between phenotype and stress with the Likelihood Ratio Test, what is your full model and what is your reduced model?
+If you want to test the __*interaction effect*__ between phenotype and stress with the Likelihood Ratio Test, what is your full model and what is your reduced model? (2 points)
 
 Replace __FULL MODEL__ and __REDUCED MODEL__ in the script below with your answers.
 
