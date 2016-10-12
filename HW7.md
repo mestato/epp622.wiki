@@ -6,7 +6,7 @@ Which one tends to generate __*higher number of multiple alignments*__ than the 
 
 ### Problem 2
 
-Why is the negative binomial distribution preferred over the poisson distribution for modeling the count data from RNA expression experiments? (1 points)
+Coming soon... (1 points)
 
 
 ------
