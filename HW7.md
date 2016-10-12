@@ -73,3 +73,18 @@ Try the command line below. The output might give you more hints.
 ```{php}
 awk '{print $1"\t"$2"\t"$1}' DRR016125_STAR_ct | head
 ```
+
+Your output should look like this:
+
+```{php}
+26	AT2G11240
+34	AT2G34410
+45	AT5G64572
+68	AT3G16130
+71	AT1G51402
+73	AT5G01595
+101	AT5G19150
+102	AT3G22121
+174	AT1G72600
+195	AT5G02370
+```
