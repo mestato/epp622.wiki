@@ -6,7 +6,7 @@ Which one tends to generate __*higher number of multiple alignments*__ than the 
 
 ### Problem 2
 
-Why is the negative binomial distribution preferred over the poisson distribution for modeling the count data from RNA expression experiments? (2 points)
+Why is the negative binomial distribution preferred over the poisson distribution for modeling the count data from RNA expression experiments? (1 points)
 
 
 ------
@@ -34,7 +34,9 @@ ATMG01390 235.3293034      0.8171322 0.2399232   3.4058071 0.0006596878 0.006175
 
 ### Problem 3
 
-Which two levels from which factor are we comparing (1 point)? Which level is considered as the control (untreated) group in the test?  
+Which two levels from which factor are we comparing (1 point)? 
+
+Which level is considered as the control (untreated) group in the test?  (1 point)
 
 ### Problem 4
 
