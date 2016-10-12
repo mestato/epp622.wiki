@@ -8,6 +8,7 @@
 
 ## Materials
 * [Slides](https://github.com/mestato/epp622/blob/master/Lesson16-TranscriptomeAssembly.pdf)
+* [Lab](https://github.com/mestato/epp622/blob/master/Transcriptome_assembly.md)
 
 ## HW7
 [HW7](https://github.com/mestato/epp622/wiki/HW7) - Due Monday, October 24th 
