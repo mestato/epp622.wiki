@@ -6,8 +6,12 @@ Which one tends to generate __*higher number of multiple alignments*__ than the 
 
 ### Problem 2
 
-Coming soon... (1 points)
+Get *DESeq2* package installed and loaded into your computer. Run the following commands in R and take the output as your answer. (1 points)
 
+```{R}
+search()
+sessionInfo()
+```
 
 ------
 
