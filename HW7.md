@@ -4,7 +4,7 @@
 
 
 
-In our lab, we tested the effect of two factors (phenotype and stress) on expression levels. Each factor has 4 different levels([https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv)). Below is the result from a Wald test. 
+In our lab, we tested the effect of two factors (phenotype and stress) on expression levels. Each factor has 4 different levels([See experimental information: https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv)). Below is the result from a Wald test. 
 
 ```{php}
 log2 fold change (MAP): stress saline vs ABA 
@@ -27,8 +27,26 @@ ATMG01390 235.3293034      0.8171322 0.2399232   3.4058071 0.0006596878 0.006175
 
 ### Problem 3
 
-Which two 
+Which two levels from which factor are we comparing (1 point)? Which level is considered as the control (untreated) group in the test?  
+
 ### Problem 4
 
+For the expression level of gene __ATMG01390__, which statement below is true? (2 points)
+
+A. gene __ATMG01390__ has higher expression under saline stress than under ABA stress
+B. gene __ATMG01390__ has higher expression under ABA stress than under saline stress
+C. No significant difference between this two type of stresses.
+
 ### Problem 5
+
+If you want to test the __*interaction effect*__ between phenotype and stress with the Likelihood Ratio Test, what is your full model and what is your reduced model?
+
+Replace __FULL MODEL__ and __REDUCED MODEL__ in the script below with your answers.
+
+```{php}
+dds = DESeqDataSetFromMatrix(countData = countData,
+                             colData = colData,
+                             design = FULL MODEL)
+dds = DESeq(dds, test="LRT", reduced = REDUCED MODEL)
+```
 
