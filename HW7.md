@@ -33,9 +33,9 @@ Which two levels from which factor are we comparing (1 point)? Which level is co
 
 For the expression level of gene __ATMG01390__, which statement below is true? (2 points)
 
-A. gene __ATMG01390__ has higher expression under saline stress than under ABA stress
-B. gene __ATMG01390__ has higher expression under ABA stress than under saline stress
-C. No significant difference between this two type of stresses.
+* A. gene __ATMG01390__ has higher expression under saline stress than under ABA stress
+* B. gene __ATMG01390__ has higher expression under ABA stress than under saline stress
+* C. No significant difference between this two type of stresses.
 
 ### Problem 5
 
