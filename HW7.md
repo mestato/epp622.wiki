@@ -37,7 +37,7 @@ For the expression level of gene __ATMG01390__, which statement below is true? (
 
 * A. gene __ATMG01390__ has higher expression under saline stress than under ABA stress
 * B. gene __ATMG01390__ has higher expression under ABA stress than under saline stress
-* C. No significant difference between this two types of stress.
+* C. No significant difference in expression level between this two types of stress.
 
 ### Problem 5
 
