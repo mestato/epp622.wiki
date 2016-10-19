@@ -93,3 +93,4 @@ More commands...
 unique.seqs(fasta=stability.trim.contigs.good.fasta)
 count.seqs(name=stability.trim.contigs.good.names, group=stability.contigs.good.groups)
 summary.seqs(count=stability.trim.contigs.good.count_table)
+pcr.seqs(fasta=silva.bacteria.fasta, start=11894, end=25319, keepdots=F, processors=8, inputdir=~/mouse16s/raw_data/silva.bacteria)
