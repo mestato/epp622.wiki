@@ -14,7 +14,8 @@
 
 ## Materials
 * [Slides](https://github.com/mestato/epp622/blob/master/Lesson17-FunctionalAnnotation.pdf)
-* [Lab](https://github.com/mestato/epp622/blob/master/ORF-finding-and-annotation.md)
+* [Lab - assembly](https://github.com/mestato/epp622/blob/master/Transcriptome_assembly.md)
+* [Lab - ORF finding](https://github.com/mestato/epp622/blob/master/ORF-finding-and-annotation.md)
 
 ## Readings
 [Gene Ontology: tool for the unification of biology.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037419/) The Gene Ontology Consortium, 2000, Nature Genetics.
