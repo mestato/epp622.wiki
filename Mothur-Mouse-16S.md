@@ -80,10 +80,11 @@ summary.seqs(fasta=stability.trim.contigs.fasta)
 ~~~
 
 ## Continuing on 
-The rest of the MiSeq SOP works pretty well, and its worth going through command by command to understand how the software works. (And once you have working protocol, you can embed it in a script and run all at once.)
+The [rest of the MiSeq SOP](http://www.mothur.org/wiki/MiSeq_SOP) works pretty well, and its worth going through command by command to understand how the software works. (And once you have working protocol, you can embed it in a script and run all at once.)
 
-Note the pcr.seqs command is different from the notes - we need to specify that the silva database is in a different location. This is feasible for any command by either resetting the global directories (set.dir), which we've already seen OR by specifying a new input directory for that command with the flag inputdir. This also changes the global "remembered" input file.
+Note that some of the commands (for example pcr.seqs) are different from the wiki commands. This is because we are being organized and keeping raw files separate from analysis files. So, for example for the pcr command, we need to specify that the silva database is in a different location. This is feasible for any command by either resetting the global directories (set.dir), which we've already seen OR for some, by specifying a new input directory for that command with the flag inputdir. This also changes the global "remembered" input file.
 
+Here are commands that worked for me:
 ~~~
 screen.seqs(fasta=stability.trim.contigs.fasta, group=stability.contigs.groups, maxambig=0, maxlength=275)
 
@@ -159,3 +160,13 @@ dist.shared(shared=stability.an.shared, calc=thetayc-jclass, subsample=2241)
 
 heatmap.sim(phylip=stability.an.thetayc.0.03.lt.ave.dist)
 ~~~
+
+Image files from bet analysis:
+
+[stability.an.0.03.subsample.0.03.heatmap.bin.svg(https://github.com/mestato/epp622/blob/master/stability.an.0.03.subsample.0.03.heatmap.bin.svg)
+
+[stability.an.0.03.subsample.0.03.sharedsobs.F3D0-F3D1-F3D2-F3D3.svg](https://github.com/mestato/epp622/blob/master/stability.an.0.03.subsample.0.03.sharedsobs.F3D0-F3D1-F3D2-F3D3.svg)
+
+[stability.an.jclass.0.03.lt.ave.heatmap.sim.svg](https://github.com/mestato/epp622/blob/master/stability.an.jclass.0.03.lt.ave.heatmap.sim.svg)
+
+[stability.an.thetayc.0.03.lt.ave.heatmap.sim.svg](https://github.com/mestato/epp622/blob/master/stability.an.thetayc.0.03.lt.ave.heatmap.sim.svg)
