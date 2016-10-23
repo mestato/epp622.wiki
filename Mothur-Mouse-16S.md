@@ -21,7 +21,7 @@ wget http://www.mothur.org/w/images/5/59/Trainset9_032012.pds.zip
 
 Now we can get an interactive session on newton with qrsh. Get back to data dir.
 ~~~
-qrsh
+qrsh -l mem=6G
 cd mouse16s/raw_data
 unzip Silva.bacteria.zip
 unzip Trainset9_032012.pds.zip
@@ -31,12 +31,6 @@ cd MiSeq_SOP
 ls
 ~~~
 We have samples from Female 3 on days 0-9 and 141-150. (Excluding day 4)
-
-## Mothur software
-~~~
-cd ../analysis
-module load mothur
-~~~
 
 For this dataset, the authors have provided a file named "stability.file" - you will need to generate this for your own data. Its tab-delimited format is library name, then name of read 1 file, then name of read2 file. For our example:
 ~~~
@@ -48,13 +42,10 @@ F3D144  F3D144_S210_L001_R1_001.fastq   F3D144_S210_L001_R2_001.fastq
 ...
 ~~~
 
-However, we want to keep our analysis in a different directory than the raw_data directory, so lets copy that file and alter it to have the full paths to our raw data.
-
+## Mothur software
 ~~~
-cp ../raw_data/MiSeq_SOP/stability.files .
-head stability.files
-sed -i 's#\sF#\t~/mouse16s/raw_data/MiSeq_SOP#g' stability.files
-head stability.files
+cd ~/mouse16s/analysis
+module load mothur
 ~~~
 
 Now we can launch mothur
@@ -78,27 +69,93 @@ Get some summary information
 summary.seqs(fasta=stability.trim.contigs.fasta)
 ~~~
 
-More commands...
+You'll notice we get a few errors before it completes. It looks for the file in the input directory (where the raw data is), but this file was created in the output directory. Next it tries the output directory and finds it, then completes the command successfully. We can fix this error by resetting the directories again:
+~~~
+set.dir(input=~/mouse16s/analysis, output=~/mouse16s/analysis)
+~~~
+
+And if we rerun the summary.seqs command, it works without an error.
+~~~
+summary.seqs(fasta=stability.trim.contigs.fasta)
+~~~
+
+## Continuing on 
+The rest of the MiSeq SOP works pretty well, and its worth going through command by command to understand how the software works. (And once you have working protocol, you can embed it in a script and run all at once.)
+
+Note the pcr.seqs command is different from the notes - we need to specify that the silva database is in a different location. This is feasible for any command by either resetting the global directories (set.dir), which we've already seen OR by specifying a new input directory for that command with the flag inputdir. This also changes the global "remembered" input file.
+
 ~~~
 screen.seqs(fasta=stability.trim.contigs.fasta, group=stability.contigs.groups, maxambig=0, maxlength=275)
-~~~
 
-Mothur is keeping track of your current session. Find out what it currently knows about this session:
-~~~
-get.current()
-~~~
-
-More commands...
-~~~
 unique.seqs(fasta=stability.trim.contigs.good.fasta)
+
 count.seqs(name=stability.trim.contigs.good.names, group=stability.contigs.good.groups)
-summary.seqs(count=stability.trim.contigs.good.count_table)
-pcr.seqs(fasta=silva.bacteria.fasta, start=11894, end=25319, keepdots=F, processors=8, inputdir=~/mouse16s/raw_data/silva.bacteria)
+
+## remember to specify dir to get silva db
+pcr.seqs(fasta=silva.bacteria.fasta, start=11894, end=25319, keepdots=F, inputdir=~/mouse16s/raw_data/silva.bacteria)
+
+## reset directory back to analysis dir
+set.dir(input=~/mouse16s/analysis, output=~/mouse16s/analysis)
+
 system(mv silva.bacteria.pcr.fasta silva.v4.fasta)
-summary.seqs(fasta=silva.v4.fasta)
+
 align.seqs(fasta=stability.trim.contigs.good.unique.fasta, reference=silva.v4.fasta)
+
 summary.seqs(fasta=stability.trim.contigs.good.unique.align, count=stability.trim.contigs.good.count_table)
+
 screen.seqs(fasta=stability.trim.contigs.good.unique.align, count=stability.trim.contigs.good.count_table, summary=stability.trim.contigs.good.unique.summary, start=1968, end=11550, maxhomop=8)
-summary.seqs(fasta=current, count=current)
+
 filter.seqs(fasta=stability.trim.contigs.good.unique.good.align, vertical=T, trump=.)
+
 unique.seqs(fasta=stability.trim.contigs.good.unique.good.filter.fasta, count=stability.trim.contigs.good.good.count_table)
+pre.cluster(fasta=stability.trim.contigs.good.unique.good.filter.unique.fasta, count=stability.trim.contigs.good.unique.good.filter.count_table, diffs=2)
+
+remove.seqs(fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.fasta, accnos=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.accnos)
+
+classify.seqs(fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.fasta, count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.count_table, reference=trainset9_032012.pds.fasta, taxonomy=trainset9_032012.pds.tax, cutoff=80)
+
+chimera.uchime(fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.fasta, count=stability.trim.contigs.good.unique.good.filter.unique.precluster.count_table, dereplicate=t)
+
+remove.seqs(fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.fasta, accnos=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.accnos)
+
+classify.seqs(fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.fasta, count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.count_table, reference=~/mouse16s/raw_data/trainset9_032012.pds.fasta, taxonomy=~/mouse16s/raw_data/trainset9_032012.pds.tax, cutoff=80)
+
+remove.lineage(fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.fasta, count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.count_table, taxonomy=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pds.wang.taxonomy, taxon=Chloroplast-Mitochondria-unknown-Archaea-Eukaryota)
+
+get.groups(count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.pick.count_table, fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.fasta, groups=Mock)
+
+## skipping mock community analysis
+
+remove.groups(count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.pick.count_table, fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.fasta, taxonomy=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pds.wang.pick.taxonomy, groups=Mock)
+
+dist.seqs(fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.pick.fasta, cutoff=0.20)
+
+cluster(column=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.pick.dist, count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.pick.pick.count_table)
+
+cluster.split(fasta=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.pick.fasta, count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.pick.pick.count_table, taxonomy=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pds.wang.pick.pick.taxonomy, splitmethod=classify, taxlevel=4, cutoff=0.15)
+
+make.shared(list=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.pick.an.unique_list.list, count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.pick.pick.count_table, label=0.03)
+
+classify.otu(list=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.pick.an.unique_list.list, count=stability.trim.contigs.good.unique.good.filter.unique.precluster.denovo.uchime.pick.pick.pick.count_table, taxonomy=stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pds.wang.pick.pick.taxonomy, label=0.03)
+
+## Analysis
+system(mv stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.pick.an.unique_list.shared stability.an.shared)
+
+system(mv stability.trim.contigs.good.unique.good.filter.unique.precluster.pick.pick.pick.an.unique_list.0.03.cons.taxonomy stability.an.cons.taxonomy)
+
+count.groups(shared=stability.an.shared)
+
+sub.sample(shared=stability.an.shared, size=2241)
+
+## Alpha diversity
+rarefaction.single(shared=stability.an.shared, calc=sobs, freq=100)
+
+summary.single(shared=stability.an.shared, calc=nseqs-coverage-sobs-invsimpson, subsample=2441)
+
+## Beta diversity
+heatmap.bin(shared=stability.an.0.03.subsample.shared, scale=log2, numotu=50) 
+
+dist.shared(shared=stability.an.shared, calc=thetayc-jclass, subsample=2241)
+
+heatmap.sim(phylip=stability.an.thetayc.0.03.lt.ave.dist)
+~~~
