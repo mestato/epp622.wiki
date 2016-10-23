@@ -162,7 +162,6 @@ heatmap.sim(phylip=stability.an.thetayc.0.03.lt.ave.dist)
 ~~~
 
 Image files from bet analysis:
-![](https://github.com/mestato/epp622/blob/master/stability.an.0.03.subsample.0.03.heatmap.bin.svg)
 
 [stability.an.0.03.subsample.0.03.heatmap.bin.svg](https://github.com/mestato/epp622/blob/master/stability.an.0.03.subsample.0.03.heatmap.bin.svg)
 
