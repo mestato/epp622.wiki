@@ -6,9 +6,9 @@ Log onto newton and load git. (Stay on the head node, we'll need internet)
 module load git
 ~~~
 
-Go to github and and click on the green button "Clone or download" for your new repo. Copy the text. Back on newton
+Go to github and and click on the green button "Clone or download", then select "Use SSH". Copy the text. Back on newton
 ~~~
-git clone https://github.com/mestato/hello-world.git
+git clone git@github.com:mestato/hello-world.git
 ~~~
 
 You now have a hello-world folder
@@ -53,8 +53,44 @@ git commit -a -m "Updated readme to describe project"
 git status
 ~~~
 
-This is great - we've committed our changes locally. However, we want to push those changes upstream to the remote github repo as well. We can do this with
+This is great - we've committed our changes locally. However, we want to push those changes upstream to the remote github repo as well. We can explore our remote repo set up with the remote command
 
 ~~~
-git push 
+git remote -v
+~~~
+
+By default, our original repo that we cloned from is called "origin". We can push our new branch to the origin with
+
+~~~
+git push origin testing
+~~~
+
+You can now view your new branch online.
+
+Lets say we are done making changes to our new branch and want to merge it back into master. We can do this with merge. First we need to get back on the master branch with checkout.
+~~~
+git checkout master
+git branch
+~~~
+
+Now we merge
+~~~
+git merge testing
+~~~
+
+Check that the README has changed and that the status is ok.
+~~~
+cat README.md
+git status
+~~~
+
+Push the changes up to the master branch
+~~~
+git push origin master
+~~~
+
+Delete testing branch locally and remotely - we don't need it anymore
+~~~
+git branch -d testing
+git push origin --delete testing
 ~~~
