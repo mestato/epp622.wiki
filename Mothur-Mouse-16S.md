@@ -18,7 +18,7 @@ wget http://www.mothur.org/w/images/d/d6/MiSeqSOPData.zip
 wget http://www.mothur.org/w/images/9/98/Silva.bacteria.zip
 wget http://www.mothur.org/w/images/5/59/Trainset9_032012.pds.zip
 ~~~
-You can also copy these three files from /lustre/projects/staton/teaching/epp622/mous6s/
+You can also copy these three files from ````/lustre/projects/staton/teaching/epp622/mouse16s````
 
 Now we can get an interactive session on newton with qrsh. Get back to data dir.
 ~~~
