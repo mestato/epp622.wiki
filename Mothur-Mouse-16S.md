@@ -58,6 +58,15 @@ Lets tell mothur where out input files are and where we would like output files 
 set.dir(input=~/mouse16s/raw_data/MiSeq_SOP, output=~/mouse16s/analysis)
 ~~~
 
+We can also practice the system and help commands
+~~~
+system(ls)
+help()
+set.dir(help)
+cluster(help)
+get.current()
+~~~
+
 ## Reducing sequencing and PCR errors
 Combine reads across samples
 ~~~
