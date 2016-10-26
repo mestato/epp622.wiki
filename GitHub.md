@@ -6,9 +6,9 @@ Log onto newton and load git. (Stay on the head node, we'll need internet)
 module load git
 ~~~
 
-Go to github and and click on the green button "Clone or download", then select "Use SSH". Copy the text. Back on newton
+Go to github and and click on the green button "Clone or download", then select "Use HTTPS". Copy the text. Back on newton
 ~~~
-git clone git@github.com:mestato/hello-world.git
+git clone <copied text>
 ~~~
 
 You should go ahead and configure your git to know who you are. Fill in your github information (not John Doe ;):
@@ -106,3 +106,5 @@ To change your default editor
 ~~~
 git config --global core.editor nano
 ~~~
+
+To not have to type in password everytime, you need to clone with SSH and [set up an SSH key](https://help.github.com/articles/generating-an-ssh-key/)
