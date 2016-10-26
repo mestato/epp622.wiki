@@ -100,3 +100,9 @@ Delete testing branch locally and remotely - we don't need it anymore
 git branch -d testing
 git push origin --delete testing
 ~~~
+
+## Notes
+To change your default editor
+~~~
+git config --global core.editor nano
+~~~
