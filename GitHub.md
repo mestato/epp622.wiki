@@ -11,6 +11,12 @@ Go to github and and click on the green button "Clone or download", then select 
 git clone git@github.com:mestato/hello-world.git
 ~~~
 
+You should go ahead and configure your git to know who you are. Fill in your github information (not John Doe ;):
+~~~
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+~~~
+
 You now have a hello-world folder
 ~~~
 ls
