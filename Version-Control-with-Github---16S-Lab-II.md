@@ -14,7 +14,8 @@
 ## Materials
 * [Slides-MetagenomicsII](https://github.com/mestato/epp622/blob/master/Lesson19_MetagenomicsII.pdf)
 * [Slides-GitAndGitHub](https://github.com/mestato/epp622/blob/master/Lesson19_GitHub.pdf)
-* [GitHub Lab](https://github.com/mestato/epp622/wiki/GitHub)
+* [GitHub Hello World](https://guides.github.com/activities/hello-world/)
+* [Newton GitHub Lab](https://github.com/mestato/epp622/wiki/GitHub)
 
 ## Reading
 Sharpton 2016. [An Introduction to the Analysis of Shotgun Metagenomic Data](http://journal.frontiersin.org/article/10.3389/fpls.2014.00209/full)
