@@ -46,3 +46,5 @@
 2:55 Borstein, Samuel
 
 3:10 Liang, Xiaolong
+
+3:25 Rice, Hollis
