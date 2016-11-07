@@ -1,4 +1,4 @@
-### Monday, November 21st, 1:25-3:20 (8 slots)
+### Monday, November 21st, 1:25-3:20 
 1:25 Pack, Frankie
 
 1:40 Kevorkian, Richard
@@ -15,7 +15,7 @@
 
 3:10 Cooper, Sarah
 
-### Wednesday, November 23rd, 1:25-3:20 (8 slots)
+### Wednesday, November 23rd, 1:25-3:20 
 1:25 Dickey, Greyson/Greg
 
 1:40 Garcia, David
@@ -30,7 +30,9 @@
 
 2:55 Varanasi, Siva
 
-### Monday, November 28th, 1:25 - 3:20 (8 slots)
+3:10 Rice, Hollis
+
+### Monday, November 28th, 1:25 - 3:20
 1:25 Liu, Fang
 
 1:40 Allen, Cidney
@@ -47,4 +49,3 @@
 
 3:10 Liang, Xiaolong
 
-3:25 Rice, Hollis
