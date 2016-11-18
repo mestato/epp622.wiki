@@ -30,7 +30,7 @@
 
 2:55 Varanasi, Siva
 
-3:10 Rice, Hollis
+
 
 ### Monday, November 28th, 1:25 - 3:20
 1:25 Liu, Fang
@@ -49,3 +49,4 @@
 
 3:10 Liang, Xiaolong
 
+3:25 Rice, Hollis
