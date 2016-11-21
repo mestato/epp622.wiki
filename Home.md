@@ -8,6 +8,7 @@ The purpose of this site is to provide a resource for students and instructors p
 
 [[Final project details]]
 * [[Final presentation schedule]]
+* [Peer Grading for Monday Nov 21](https://goo.gl/forms/O1sluF4TyUDTwLMo1)
 
 ###Surveys
 [Getting to know you](https://docs.google.com/forms/d/e/1FAIpQLSe-nlUOcgEHpTHq7pS5GQwe3NpX7Jn_2sMgPe5VIJLX2t7JlQ/viewform)
