@@ -58,3 +58,5 @@ The purpose of this site is to provide a resource for students and instructors p
    * [Sept 15th 2pm, Greve 520, register online](https://workshop.utk.edu/workshopinfo.php?workshop=52)
 
 ###HW Solutions
+
+[2016 Course wiki page]
