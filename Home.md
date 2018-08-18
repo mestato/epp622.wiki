@@ -5,9 +5,7 @@ The purpose of this site is to provide a resource for students and instructors p
 [Syllabus Version 1](https://github.com/mestato/epp622/blob/master/2018/EPP622-2018syllabusv1.pdf)
 
 
-[Getting to know you](https://docs.google.com/forms/d/e/1FAIpQLSc9mdxQiSWxAqDaagFiIfQKS7w4u1OgTZCqpE0QgEWWPpyRSA/viewform?usp=sf_link)
-
-## Lessons
+## Course Materials
 1. Wednesday, August 22nd
    * Go over syllabus
    * [Student Survey](https://docs.google.com/forms/d/e/1FAIpQLSc9mdxQiSWxAqDaagFiIfQKS7w4u1OgTZCqpE0QgEWWPpyRSA/viewform?usp=sf_link)
