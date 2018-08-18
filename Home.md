@@ -6,7 +6,17 @@ The purpose of this site is to provide a resource for students and instructors p
 
 
 ## Course Materials
-1. Wednesday, August 22nd - [[Introduction/Shell I]]
+1. Wednesday, August 22nd - Introduction/Shell I
+   * Attendance
+   * Go over syllabus
+   * Take [Student Survey](https://docs.google.com/forms/d/e/1FAIpQLSc9mdxQiSWxAqDaagFiIfQKS7w4u1OgTZCqpE0QgEWWPpyRSA/viewform?usp=sf_link)
+   * [Request an ACF account](https://portal.nics.tennessee.edu/dd_accounts/user_choice/)
+   * [[Get a shell up and running on your laptop]]
+   * [Slides]
+   * Readings:
+      * [So you want to be a computational biologist? By Nick Loman & Mick Watson](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
+      * [A Quick Guide for Developing Effective Bioinformatics Programming Skills by Joel Dudley and Atul Butte](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000589)
+
 
 ## Books
 You don't have to buy a book for this course, but these are great resources.
