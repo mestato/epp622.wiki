@@ -59,4 +59,4 @@ The purpose of this site is to provide a resource for students and instructors p
 
 ###HW Solutions
 
-[2016 Course wiki page]
+[[2016 Course wiki page]]
