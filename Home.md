@@ -13,7 +13,7 @@ The purpose of this site is to provide a resource for students and instructors p
    * [[Introduction to Linux/ Shell Lab I]] 
    * Books suggestion: [Practical Computing for Biologists by Haddock and Dunn](http://practicalcomputing.org/)
      
-###Extra Credit Opportunities
+## Extra Credit Opportunities
 Attendance at OIT or ACF training for a topic related to the course. Get the instructor to email me that you attended. 5 points added to a test grade. See [OIT Schedule of Training](https://oit.utk.edu/Training/Pages/default.aspx) 
 
 * (R Basics, Thursday, 09/06/18 9:00am - 12:00pm)[https://workshop.utk.edu/workshopinfo.php?workshop=420]
@@ -22,6 +22,5 @@ Attendance at OIT or ACF training for a topic related to the course. Get the ins
 
 For other trainings, send them to the instructor for approval and to be added to the list.
 
-###HW Solutions
 
 [[2016 Course wiki page]]
