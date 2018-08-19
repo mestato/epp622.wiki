@@ -9,6 +9,7 @@ The purpose of this site is to provide a resource for students and instructors p
 1. Wednesday, August 22nd - Introduction/Shell I
    * Attendance
    * Go over syllabus
+   * Final class period - can we do it on Wed Dec 5th?
    * Take [Student Survey](https://docs.google.com/forms/d/e/1FAIpQLSc9mdxQiSWxAqDaagFiIfQKS7w4u1OgTZCqpE0QgEWWPpyRSA/viewform?usp=sf_link)
    * [Request an ACF account](https://portal.nics.tennessee.edu/dd_accounts/user_choice/)
    * [[Get a shell up and running on your laptop]]
