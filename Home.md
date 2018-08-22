@@ -14,7 +14,7 @@ The purpose of this site is to provide a resource for students and instructors p
    * [Request an ACF account](https://portal.nics.tennessee.edu/dd_accounts/user_choice/) - project ACF-UTK0085
    * Get a shell up and running on your laptop
      * Apples have a [built in terminal](https://support.apple.com/guide/terminal/welcome/mac)
-     * Windows 10 user? ~Try [Linux subsystem for windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10) ~
+     * Windows 10 user? ~Try [Linux subsystem for windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10)~
        * Note: those were bad instructions, I don't think you need to actually install Linux. try opening the Powershell program and using that directly to ssh
      * Some other version of windows? Try [mobaxterm](https://mobaxterm.mobatek.net/)
    * to test if it worked, open a terminal and try
