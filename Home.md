@@ -16,6 +16,9 @@ The purpose of this site is to provide a resource for students and instructors p
      * Apples have a [built in terminal](https://support.apple.com/guide/terminal/welcome/mac)
      * Windows 10 user? Try [Linux subsystem for windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10) 
      * Some other version of windows? Try [mobaxterm](https://mobaxterm.mobatek.net/)
+   * to test if it worked, open a terminal and try
+     * `ssh yourusername@duo.acf.tennessee.edu`
+     * `exit` to exit
    * [Slides](https://github.com/mestato/epp622/blob/master/2018/Lession1-BioinformaticsAndUnix.pdf)
    * Readings:
       * [So you want to be a computational biologist? By Nick Loman & Mick Watson](http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html)
