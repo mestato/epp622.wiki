@@ -10,6 +10,9 @@ Class Items
  * [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/)
  * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/)
  * [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/)
+* Commands we will use to get some sample data
+ * `wget http://swcarpentry.github.io/shell-novice/data/data-shell.zip`
+ * `unzip data-shell.zip`
 
 ## More Ways to Learn Linux
 
