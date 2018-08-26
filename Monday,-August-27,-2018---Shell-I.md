@@ -5,7 +5,7 @@ Class Items
   * `ssh yourusername@duo.acf.tennessee.edu`
   * Type username and password. It won't actually show your typing for the password (no dots) but its listening. just type and hit enter.
   * Accept Duo push
-* Unix Filesystems 
+* Unix Filesystems - check out paths on our own laptops
 * Lessons 1-3 of [Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
  * [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/)
  * [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/)
