@@ -8,6 +8,7 @@ The purpose of this site is to provide a resource for students and instructors p
 ## Course Materials
 1. [[Wednesday, August 22nd, 2018 - Introduction/ACF Registration]]
 2. [[Monday, August 27, 2018 - Shell I]]
+3. [[Wednesday, August 19, 2018 - Shell II]]
 
 ## Books
 You don't have to buy a book for this course, but these are great resources.
