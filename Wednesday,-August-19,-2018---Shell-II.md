@@ -10,7 +10,7 @@ Commands
 * wc
 * touch
 
-Concepts
+Other CLI Concepts and Tools
 * flags
 * parameters
 * ..
