@@ -1,4 +1,5 @@
 Class Items
+* EC
 * [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson2-ComputerArchitectureAndHPCs.pdf)
 * Log into the ACF
   * Open your terminal of choice (Terminal on mac; mobaxterm, powershell for windows)
