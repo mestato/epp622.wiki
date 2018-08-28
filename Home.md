@@ -12,12 +12,15 @@ The purpose of this site is to provide a resource for students and instructors p
 
 ## Quick Reference
 Log in to ACF:
+
 `ssh yourusername@duo.acf.tennessee.edu`
 
 Qsub to the Debug Queue:
+
 `qsub -I  -A ACF-UTK0085 -l nodes=1,walltime=1:00:00`
 
 Class directory on ACF:
+
 `/lustre/haven/courses/EPP622-2018Fa`
 
 ## Books
