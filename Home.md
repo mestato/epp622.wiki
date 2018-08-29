@@ -10,7 +10,12 @@ The purpose of this site is to provide a resource for students and instructors p
 ## Course Materials
 1. [[Wednesday, August 22nd, 2018 - Introduction/ACF Registration]]
 2. [[Monday, August 27, 2018 - Shell I]]
-3. [[Wednesday, August 19, 2018 - Shell II]]
+3. [[Wednesday, August 29, 2018 - Shell II]]
+4. Wednesday, September 5, 2018 - Shell IV
+5. Monday, September 10, 2018 - BLAST
+6. Wednesday, September 12, 2018 - Shell V
+7. Monday, September 17, 2018 - Shell Test **
+
 
 ## Quick Reference
 Log in to ACF:
