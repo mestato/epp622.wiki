@@ -19,9 +19,11 @@ Other CLI Concepts and Tools
 * \>
 
 ## New Material
+* Mondays - probable room change - keep an eye on your email
+* Meeting on Dec 11
 * Red and Green Stickies
 * [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson3-ProjectDirectories.pdf)
-* Lessons from SWC (a bit out of order, I skipped a bit last time)
+* Continuing Lessons from SWC 
   * [Working with Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/index.html)
   * [Pipes and Filters](http://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
 * Permissions practice
