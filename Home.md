@@ -37,5 +37,9 @@ Attendance at OIT or ACF training for a topic related to the course. Get the ins
 
 For other trainings, send them to the instructor for approval and to be added to the list.
 
+## Final Presentations
+* Wednesday November 28th, 2:30-4:30
+* Monday December 3rd, 2:30-4:30
+* Tuesday December 11th, 2:45-4:45
 
 [[2016 Course wiki page]]
