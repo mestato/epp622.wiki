@@ -48,8 +48,8 @@ Know all commands from software carpentry lessons 1-3, a bit from 4. My primary 
 ## New Stuff
 * Still no news on Monday classroom, lets assume PBB 113 :(  - I'll bring extension cords.
 * HW1 due! We'll cover permissions today for sure so everyone can get an excellent grade.
-* [Slides]
-* Permissions
+* [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson4-DBs.pdf) - Databases, especially the SRA
+* [Permissions](https://github.com/mestato/epp622/blob/master/2018/Lesson4-permissions.pdf)
 * SWC - Loops! 
 * HW2
 * Reading:
