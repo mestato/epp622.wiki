@@ -1,4 +1,5 @@
 ## Review from Wednesday
+
 Commands
 * head
 * tail
@@ -19,7 +20,9 @@ Other CLI Concepts and Tools
 * >>
 * |
 
+
 ## So What Will Be on This Shell Test Exactly?
+
 Examples:
 * Log into the ACF (1 point)
 * create a directory called xyz (1 point)
