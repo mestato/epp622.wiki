@@ -18,7 +18,7 @@ Other CLI Concepts and Tools
 * filenames should only have letters, numbers, dashes and underscores (no fancy other symbols and NO SPACES)
 * recursive
 * \>\>
-* |
+* | (pipe)
 
 
 ## So What Will Be on This Shell Test Exactly?
@@ -36,7 +36,7 @@ Examples:
 
 If at any point you get lost, I'll get you back on track and you can still continue to get more points. So don't panic if things go a little sideways in the middle of this, just keep going and don't panic. You are going to do fine!
 
-Know all commands from software carpentry lessons 1-3. My primary interest is in testing if you get
+Know all commands from software carpentry lessons 1-3, a bit from 4. My primary interest is in testing if you get
 * full versus relative file paths
 * how to figure out where you are in the file system and navigate to other places (pwd, cd)
 * how to create folders (mkdir)
@@ -44,4 +44,13 @@ Know all commands from software carpentry lessons 1-3. My primary interest is in
 * how to copy, remove, rename and move files and folders (cp, cp -r, rm, mv)
 * how to learn about other commands (man)
 * I'm not going to ask about wc, uniq, sort or pipes
+
+## New Stuff
+* Still no news on Monday classroom, lets assume PBB 113 :( :( :( - I'll bring extension cords.
+* HW1 due! We'll cover permissions today for sure so everyone can get an excellent grade.
+* Slides
+* Permissions
+* SWC - Loops! 
+* HW2
+
 
