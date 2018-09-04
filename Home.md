@@ -11,9 +11,9 @@ The purpose of this site is to provide a resource for students and instructors p
 1. [[Wednesday, August 22nd, 2018 - Introduction/ACF Registration]]
 2. [[Monday, August 27, 2018 - Shell I]]
 3. [[Wednesday, August 29, 2018 - Shell II]]
-4. Wednesday, September 5, 2018 - Shell IV
+4. [[Wednesday, September 5, 2018 - Shell IV]]
 5. Monday, September 10, 2018 - BLAST
-6. Wednesday, September 12, 2018 - Shell V
+6. Wednesday, September 12, 2018 - Shell V - ACF Down, will post class recording
 7. Monday, September 17, 2018 - Shell Test **
 
 
