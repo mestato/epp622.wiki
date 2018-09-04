@@ -52,5 +52,7 @@ Know all commands from software carpentry lessons 1-3, a bit from 4. My primary 
 * Permissions
 * SWC - Loops! 
 * HW2
+* Reading:
+  * [Ten Simple Rules for Digital Data Storage by Hart et al](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005097)
 
 
