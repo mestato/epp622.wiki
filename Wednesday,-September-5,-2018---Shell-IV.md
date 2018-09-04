@@ -46,9 +46,9 @@ Know all commands from software carpentry lessons 1-3, a bit from 4. My primary 
 * I'm not going to ask about wc, uniq, sort or pipes
 
 ## New Stuff
-* Still no news on Monday classroom, lets assume PBB 113 :( :( :( - I'll bring extension cords.
+* Still no news on Monday classroom, lets assume PBB 113 :(  - I'll bring extension cords.
 * HW1 due! We'll cover permissions today for sure so everyone can get an excellent grade.
-* Slides
+* [Slides]
 * Permissions
 * SWC - Loops! 
 * HW2
