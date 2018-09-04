@@ -17,7 +17,7 @@ Other CLI Concepts and Tools
 * CTRL-C (or ^C) will kill a hung process
 * filenames should only have letters, numbers, dashes and underscores (no fancy other symbols and NO SPACES)
 * recursive
-* >>
+* \>\>
 * |
 
 
