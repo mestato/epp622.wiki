@@ -52,7 +52,7 @@ Know all commands from software carpentry lessons 1-3, a bit from 4. My primary 
 * [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson4-DBs.pdf) - Databases, especially the SRA
 * [Permissions](https://github.com/mestato/epp622/blob/master/2018/Lesson4-permissions.pdf)
 * [SWC - Loops!](http://swcarpentry.github.io/shell-novice/05-loop/index.html)
-* HW2
+* HW2 posted to Canvas, due in a week
 * Reading:
   * [Ten Simple Rules for Digital Data Storage by Hart et al](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005097)
 
