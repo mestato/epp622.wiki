@@ -5,6 +5,7 @@ Commands
 * tail
 * mkdir
 * rm
+* rm -r
 * cp
 * cp -r
 * mv (two uses!)
