@@ -1,5 +1,7 @@
 BLAST
 ====
+BLAST is one of the most common bioinformatic tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick overview of web BLAST here](http://www.bradfordcondon.com/2017/05/03/remoteBlast/). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). You can scale up your BLAST runs significantly on an HPC.  
+
 
 ## Log in and get a directory set up
 
@@ -99,6 +101,13 @@ blastn -version
 blastp -help
 ~~~
 
+BLAST has a number of possible programs to run depending on whether you have nucleotide or protein sequences:
+* nucleotide query and nucleotide db - blastn
+* nucleotide query and nucleotide db - tblastx (includes six frame translation of query and db sequences)
+* nucleotide query and protein db - blastx (includes six frame translation of query sequences)
+* protein query and nucleotide db - tblastn (includes six frame translation of db sequences)
+* protein query and protein db - blastp
+
 ## Running BLAST - Protein vs Protein on the command line
 
 The database files are both gzipped, so lets unzip them
@@ -119,6 +128,10 @@ How many sequences are in each one?
 	grep -c '^>' cow.1.protein.faa
 	grep -c '^>' human.1.protein.faa 
 ~~~
+---	
+> Grep?
+> Grep is short had for "globally search a regular expression and print". So what exactly is a regular expression? Well, its a formal language to define search patterns. In this case, we are asking to search for lines that begin with (the ^ symbol) a greater than sign. Regular expressions (also known as regex) are extremely powerful, and if you are going to be doing a lot of file manipulation and data science, worth learning more about!
+---
 
 This grep command uses the c flag, which reports a count of lines with match to the pattern. In this case, the pattern is a regular expression, meaning match only lines that begin with a >.
 
@@ -221,37 +234,7 @@ Lets run the blast again, but this time lets not have the comment lines, and let
 	-max_target_seqs 1
 ~~~	
 
-
-##Protein vs Protein - submitting a job to Newton with threads
-
-Lets write a script to submit a large BLAST job on newton. Since it is large and we don't want to wait for it to finish, we can write a newton submission script
-
-	nano newton_threaded_blast.qsh
-
-Inside this file put:
-~~~
-#$ -N blast
-#$ -q medium*
-#$ -cwd
-#$ -pe threads 8
-#$ -S /bin/bash
-module switch intel-compilers/2016u3
-module load blast
-blastp \
--query cow.medium.faa \
--db human.1.protein.faa \
--out cow_vs_human_blast_results.THREADED.tab \
--evalue 1e-5 \
--outfmt "6 std stitle" \
--num_threads 8
-~~~	
-
-Now run:
-
-~~~
-	qsub newton_threaded_blast.qsh
-~~~
-
-Note - this is limited by the number of cores per node. Check out the [newton technical details page](https://newton.utk.edu/doc/Documentation/Systems/). You can't request more threads than there are cores in a single machine.
-	
-As soon as we learn some biopython, we can split the query file into multiple segments and run this as a parallel job instead of a threaded job! That's coming up soon.
+This is still very inefficient compared to what we can do. Lets imagine needing to BLAST 50,000 sequences against a database of 500,000 proteins (a surprisingly common task!). By the end of the semester, our goal is to be able to:
+* Write a short python script to split the 50,000 input sequences into a set of 100 files (each containing 500 sequences)
+* Write an ACF submission script that will submit 100 jobs (one for each input file) to the cluster to run in parallel
+* Get the results back in a few short hours!
