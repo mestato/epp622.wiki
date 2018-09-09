@@ -14,7 +14,7 @@ The purpose of this site is to provide a resource for students and instructors p
 4. [[Wednesday, September 5, 2018 - Shell IV]]
 5. [[Monday, September 10, 2018 - BLAST]]
 6. Wednesday, September 12, 2018 - Shell V - ACF Down, will post class recording
-7. Monday, September 17, 2018 - Shell Test **
+7. [[Monday, September 17, 2018 - Shell Test]] - see assigned times
 
 
 ## Quick Reference
