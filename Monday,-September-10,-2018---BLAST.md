@@ -22,6 +22,7 @@
   * will post lecture recording
   * go through final linux lesson on your own:
     * [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
-* [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson5-BLAST.pdf)
+* [Slides about sequence alignment and BLAST](https://github.com/mestato/epp622/blob/master/2018/Lesson5-BLAST.pdf)
 * [[BLAST-practical]]
+* [Slides about Fasta format](https://github.com/mestato/epp622/blob/master/2018/Lesson5-BLAST.pdf)
 
