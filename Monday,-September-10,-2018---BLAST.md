@@ -18,6 +18,7 @@
 ## Class items
 
 * extra credit
+* shell test schedule posted
 * no class on Wednesday -  but there's still material!
   * will post lecture recording
   * go through final linux lesson on your own:
