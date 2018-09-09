@@ -30,6 +30,10 @@ Class directory on ACF:
 
 `/lustre/haven/courses/EPP622-2018Fa`
 
+Your folder in the class directory on ACF:
+
+`/lustre/haven/courses/EPP622-2018Fa/yourusername`
+
 ## Books
 You don't have to buy a book for this course, but these are great resources.
 * [Practical Computing for Biologists by Haddock and Dunn](http://practicalcomputing.org/)
