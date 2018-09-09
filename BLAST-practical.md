@@ -37,8 +37,14 @@ Okay, now before you download data, get into your own folder.
          cd yourusername
 ~~~
 
-Get Data
-========
+## Get Data
+
+Make a directory to hold our blast lesson. Make sure you are in your own folder in our shared project folder.
+
+~~~
+	mkdir blast_examples
+	cd blast_examples
+~~~
 
 wget doesn't work on compute nodes. So anytime you need to download data, you will have to do it on the login node. Lets start by downloading some data.
 
@@ -48,40 +54,52 @@ Grab some cow and human RefSeq proteins:
 	wget ftp://ftp.ncbi.nih.gov/refseq/H_sapiens/mRNA_Prot/human.1.protein.faa.gz
 ~~~
 	
-This is only part of the human and cow protein files.
-
-Now we can get an interactive session on newton.
+This is only part of the human and cow protein files. check out how big they are:
 
 ~~~
-	qrsh
-	hostname
+         ls -lh
 ~~~
-## Interactive session and load session
 
-BLAST is available through the module system:
+Now we can get an interactive session on a compute node.
+
+~~~
+	qsub -I -A ACF-UTK0085 -l nodes=1,walltime=1:00:00
+~~~
+
+Change back to the directory with your blast files
+
+~~~
+        cd /lustre/haven/courses/EPP622-2018Fa/yourusername
+~~~
+
+## Interactive session and load software
+
+BLAST is available through [the module system](http://modules.sourceforge.net/). This is a way for a computer system to manage many software packages and make them available to users. Lets see what software is available on the ACF:
+
+~~~
+module avail
+~~~
+
+We know we want blast, so we can ask if it is available directly
+
+~~~
+module avail blast
+~~~
+
+Unfortunately its not the most current version, but it'll do. To use this software, we need to "load" it. This sets up your compute environment to use the software and means you can run it without specifying the path.
 
 ~~~
 module load blast
 ~~~
 
-If this fails you may need to try `module switch intel-compilers/2016u3` first, then load the blast software again.
-
-You can check that you now have all the blast programs you might need (blastp, blastx, etc). Lets download the data we need for this lesson. 
+One easy way to see if a program is working is to look for the version or the help pages. 
 
 ~~~
 blastn -version
 blastp -help
 ~~~
 
-Make a directory to hold our blast lesson
-
-~~~
-	cd ~
-	mkdir blast_examples
-	cd blast_examples
-~~~
-
-##Protein vs Protein on the command line
+## Running BLAST - Protein vs Protein on the command line
 
 The database files are both gzipped, so lets unzip them
 ~~~
