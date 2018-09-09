@@ -1,15 +1,47 @@
 BLAST
 ====
 
-## Log in and get data
-Log into newton but DO NOT get an interactive session (yet).
+## Log in and get a directory set up
+Log into ACF login node
 ~~~
-	ssh userid@newlogin.newton.utk.edu
-~~~	
+	ssh yourusername@duo.acf.tennessee.edu
+~~~
 
-wget doesn't work on interactive sessions. Lets start by downloading some data.
+Change into our class project directory
 
-Grab some data to play with. Grab some cow and human RefSeq proteins:
+~~~
+        cd /lustre/haven/courses/EPP622-2018Fa	
+~~~
+
+Create your own personal folder
+
+~~~
+        mkdir yourusername
+~~~
+
+Look at the permissions
+~~~
+        ls -l
+~~~
+
+By default, others should not be able to write over anything in your folder. However, anyone will be able to see your work. If you want to change that, lets alter the permissions.
+~~~
+         chmod go-rwx yourusername
+~~~
+
+Seeing an "S"? What the heck is that? Explanation [here](https://unix.stackexchange.com/questions/27250/uppercase-s-in-permissions-of-a-folder).
+
+Okay, now before you download data, get into your own folder. 
+~~~ 
+         cd yourusername
+~~~
+
+Get Data
+========
+
+wget doesn't work on compute nodes. So anytime you need to download data, you will have to do it on the login node. Lets start by downloading some data.
+
+Grab some cow and human RefSeq proteins:
 ~~~
 	wget ftp://ftp.ncbi.nih.gov/refseq/B_taurus/mRNA_Prot/cow.1.protein.faa.gz
 	wget ftp://ftp.ncbi.nih.gov/refseq/H_sapiens/mRNA_Prot/human.1.protein.faa.gz
