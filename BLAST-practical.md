@@ -229,7 +229,7 @@ Lets run the blast again, but this time lets not have the comment lines, and let
 	-query cow.medium.faa \
 	-db human.1.protein.faa \
 	-out cow_vs_human_blast_results.tab \
-	-evalue 1e-5 \
+	-evalue .1 \
 	-outfmt "6 std stitle" \
 	-max_target_seqs 1
 ~~~	
