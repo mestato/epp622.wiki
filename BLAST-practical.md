@@ -65,7 +65,7 @@ This is only part of the human and cow protein files. check out how big they are
 Now we can get an interactive session on a compute node.
 
 ~~~
-	qsub -I -A ACF-UTK0085 -l nodes=1,walltime=1:00:00
+	qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1
 ~~~
 
 Change back to the directory with your blast files
