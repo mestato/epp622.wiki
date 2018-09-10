@@ -25,7 +25,7 @@ Log in to ACF:
 
 Qsub to the Debug Queue:
 
-`qsub -I  -A ACF-UTK0085 -l nodes=1,walltime=1:00:00`
+`qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1`
 
 Class directory on ACF:
 
