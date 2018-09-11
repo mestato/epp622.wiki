@@ -1,6 +1,7 @@
 The ACF is down all day, so no in person meeting. However, there is still plenty of material that you need to go through on your own:
 
-* [Slides] - Overview of high throughput sequencing
+* [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson6_HTS.pdf) - Overview of high throughput sequencing
+* [Video of presentation](https://youtu.be/4RBgUrc5CsQ)
 * Learn how sequencing works
   * [Illumina](https://www.youtube.com/watch?v=womKfikWlxM)
   * [PacBio](https://www.youtube.com/watch?v=v8p4ph2MAvI)
