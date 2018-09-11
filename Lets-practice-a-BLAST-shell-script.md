@@ -1,4 +1,4 @@
-Lets log into the ACF and get an interactive session, then return to our own home directory in the class project directory (/lustre/haven/courses/EPP622-2018Fa/yourusername).
+Lets log into the ACF and get an interactive session using the qsub command, then return to our own home directory in the class project directory (/lustre/haven/courses/EPP622-2018Fa/yourusername).
 
 1. Make a new directory called "script_practice". 
 2. Change into that directory
