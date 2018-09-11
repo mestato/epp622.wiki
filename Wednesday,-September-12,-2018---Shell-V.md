@@ -8,4 +8,4 @@ The ACF is down all day, so no in person meeting. However, there is still plenty
   * [Oxford Nanopore](https://nanoporetech.com/applications/dna-nanopore-sequencing)
 * go through the Software Carpentry linux lesson on shell scripts on your own:
     * [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
-* [Lets practice a BLAST shell script]
+* [[Lets practice a BLAST shell script]]
