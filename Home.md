@@ -14,7 +14,7 @@ The purpose of this site is to provide a resource for students and instructors p
 4. [[Wednesday, September 5, 2018 - Shell IV]]
    * [Video](https://youtu.be/CSCtML53KC4)
 5. [[Monday, September 10, 2018 - BLAST]]
-   * This video is essentially useless as the screen share quits about 10 minutes in. :( [Video](https://youtu.be/vX_DVBlQA20)
+   * This video is essentially useless as the screen share quits about 10 minutes in, and you can't see the slides or the terminal. :( [Video](https://youtu.be/vX_DVBlQA20)
 6. Wednesday, September 12, 2018 - Shell V - ACF Down, will post class recording
 7. [[Monday, September 17, 2018 - Shell Test]] - see assigned times
 
