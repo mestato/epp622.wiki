@@ -22,7 +22,7 @@ The purpose of this site is to provide a resource for students and instructors p
 10. [[Wednesday, September 26, 2018 - DNASeq III]]
 11. [[Monday, October 1, 2018 - DNASeq IV]]
 12. [[Wednesday, October 3, 2018 - Python I]]
-13. [[Monday, October 8, 2018 - TEST 1]]
+13. Monday, October 8, 2018 - TEST 1
 
 
 ## Quick Reference
