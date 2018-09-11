@@ -17,6 +17,12 @@ The purpose of this site is to provide a resource for students and instructors p
    * This video is essentially useless as the screen share quits about 10 minutes in, and you can't see the slides or the terminal. :( [Video](https://youtu.be/vX_DVBlQA20)
 6. Wednesday, September 12, 2018 - Shell V - ACF Down, will post class recording
 7. [[Monday, September 17, 2018 - Shell Test]] - see assigned times
+8. [[Wednesday, September 19, 2018 - DNASeq I]]
+9. [[Monday, September 24, 2018 - DNASeq II]]
+10. [[Wednesday, September 26, 2018 - DNASeq III]]
+11. [[Monday, October 1, 2018 - DNASeq IV]]
+12. [[Wednesday, October 3, 2018 - Python I]]
+13. [[Monday, October 8, 2018 - TEST 1]]
 
 
 ## Quick Reference
