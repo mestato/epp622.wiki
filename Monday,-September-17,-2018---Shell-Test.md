@@ -50,4 +50,22 @@ Know all commands from software carpentry lessons 1-3, a bit from 4. My primary 
 * how to create, edit and look at the contents of files (touch, nano, cat, head, tail, >, >>)
 * how to copy, remove, rename and move files and folders (cp, cp -r, rm, mv)
 * how to learn about other commands (man)
-* I'm not going to ask about wc, uniq, sort or pipes
+* I'm *not* going to ask about wc, uniq, sort or pipes
+
+## Practice Test
+
+1.	login
+2.	make a directory named test
+3.	copy the fruit folder into the test folder (note, the fruit folder has contents):
+
+`/lustre/haven/courses/EPP622-2018Fa/fruit`
+ 
+4.	change into the fruits folder 
+5.	list the contents 
+6.	create a file named apple.txt (there are two methods for this, either is fine)
+7.	print the contents of clementine.txt to the shell terminal
+8.	get the last ten lines of the peach.txt file and put into a new file called data.txt 
+9.	rename data.txt to peach2.txt
+10.	what is the absolute path to peach2.txt?
+11.	go back to your home directory
+12.	delete the whole test folder
