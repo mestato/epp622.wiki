@@ -9,3 +9,4 @@ The ACF is down all day, so no in person meeting. However, there is still plenty
 * go through the Software Carpentry linux lesson on shell scripts on your own:
     * [Shell Scripts](http://swcarpentry.github.io/shell-novice/06-script/index.html)
 * [[Lets practice a BLAST shell script]]
+  * [Video of the BLAST shell script lesson](https://youtu.be/i1-vVaYe130)
