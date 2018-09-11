@@ -23,6 +23,24 @@ The purpose of this site is to provide a resource for students and instructors p
 11. [[Monday, October 1, 2018 - DNASeq IV]]
 12. [[Wednesday, October 3, 2018 - Python I]]
 13. Monday, October 8, 2018 - TEST 1
+14. Wednesday, October 10, 2018 - Python II
+15. Monday, October 15, 2018 - Python III
+16. Wednesday, October 17, 2018 - Python IV
+17. Monday, October 22, 2018 - RNASeq I
+18. Wednesday, October 24, 2018 - RNASeq II
+19. Monday, October 29, 2018 - RNASeq III
+20. Wednesday, October 31, 2018 - Functional Annotation
+21. Monday, November 5, 2018 - Guest Lecture
+22. Wednesday, November 7, 2018 - Guest Lecture
+23. Monday, November 12, 2018 - Test 2
+24. Wednesday, November 14, 2018 - Work on Project
+25. Monday, November 19, 2018 - Work on Project
+26. Wednesday, November 21, 2018 - Work on Project - No in class meeting
+27. Monday, November 26, 2018 - Work on Project
+28. Wednesday, November 28, 2018 - Project Presentations
+29. Monday, December 3, 2018 - Project Presentations
+30. Wednesday, December 11, 2018 - Project Presentations
+
 
 
 ## Quick Reference
