@@ -70,6 +70,7 @@ Attendance at OIT or ACF training for a topic related to the course. Get the ins
 
 * [R Basics, Thursday, 09/06/18 9:00am - 12:00pm](https://workshop.utk.edu/workshopinfo.php?workshop=420)
 * [R for Machine Learning, Tuesday, 09/25/18, 9:00am - 11:00am](https://workshop.utk.edu/workshopinfo.php?workshop=264)
+* [UT BRC Workshop: Microbial Genomes Atlas (MiGA) Web-server and Metagenome-Annotated Genomes (MAGs), Thursday, 10/4/18, 1:00pm - 5:00pm](https://docs.google.com/forms/d/e/1FAIpQLSfEiBvjR6gv22AoWMnl3vYQQulT39vugjNSv5cqjalTaBH_Zw/viewform)
 * [Introduction to Python, Thursday, 11/15/18, 12:40pm - 2:40pm](https://workshop.utk.edu/workshopinfo.php?workshop=427)
 
 For other trainings, send them to the instructor for approval and to be added to the list.
