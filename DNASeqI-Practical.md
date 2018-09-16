@@ -99,7 +99,7 @@ Load the software
 module load trimmomatic
 ~~~
 
-Now lets run trimmomatic with a reasonable quality cut off of 10:
+Now lets run trimmomatic for both adapter removal and quality:
 ~~~
 java -jar /lustre/haven/courses/EPP622-2018Fa/software/Trimmomatic-0.38/trimmomatic-0.38.jar PE \
 ../../raw_data/DRR021342_1.fastq \
