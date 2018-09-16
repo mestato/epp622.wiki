@@ -124,3 +124,10 @@ SLIDINGWINDOW:4:15                 # trim bases if the average quality over a 4 
 MINLEN:36                          # discard reads if they are less than 36 bases
 ~~~
 
+## Before and After
+
+So what did Trimmomatic do? What are some ways you can tell?
+
+* count the sequences before and after
+* look at the file size before and after
+* rerun fastqc and look at the detailed report
