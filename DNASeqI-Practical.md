@@ -46,6 +46,7 @@ Get back to your directory (e_coli/raw_data) and examine the files.
   * For fasta, `grep -c '^>' <filename>`
   * For fastq, counting the number of lines and dividing by 4
  
+If this were actual data you didn't want to lose, how would you remove write permissions? Give it a try and then try to delete the data.
 
 ## Quality Examination
 We can use FASTQC to generate a report summarizing many quality statistics. First, lets keep our directory organized and set up a sensible structure.
