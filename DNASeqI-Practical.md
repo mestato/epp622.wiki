@@ -93,11 +93,7 @@ mkdir 2_trimmomatic
 cd 2_trimmomatic
 ~~~
 
-Load the software
-
-~~~
-module load trimmomatic
-~~~
+While the ACF system says it has Trimmomatic available as a module, I couldn't get it to work. So I put a copy for us to use in our class project directory. 
 
 Now lets run trimmomatic for both adapter removal and quality:
 ~~~
