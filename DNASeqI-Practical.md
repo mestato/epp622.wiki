@@ -32,41 +32,55 @@ Use qsub to get an interactive session.
 
 `qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1`
 
+Check that you are on a compute node.
 
-Lets examine the files.
-~~~
-wc -l DRR021342_1.fastq
-wc -l DRR021342_2.fastq
-head DRR021342_1.fastq
-tail DRR021342_1.fastq
-~~~
+`uname -a`
 
-## Get an interactive session
-Lets request 2 cores and 3Gb of RAM for each to speed things along
-~~~
-qrsh -pe threads 2 -l mem=4G
-~~~
+Get back to your directory (e_coli/raw_data) and examine the files.
+
+* Unzip the ones that end in .gz (the command is gunzip)
+* Look at the number of lines
+* Look at the (human readable) file size
+* Try out head and tail
+* For the sequence files, how do you figure out how many sequences are in each file?
+  * For fasta, `grep -c '^>' <filename>`
+  * For fastq, counting the number of lines and dividing by 4
+ 
 
 ## Quality Examination
-We can use FASTQC to generate a report summarizing many quality statistics.
+We can use FASTQC to generate a report summarizing many quality statistics. First, lets keep our directory organized and set up a sensible structure.
 ~~~
-cd e_coli
+cd ..
 mkdir analysis
 cd analysis
 mkdir 1_fastqc
 cd 1_fastqc
+~~~
+
+Load the software
+
+~~~
+module load fastqc
+~~~
+
+And run it
+
+~~~
 fastqc -t 2 -o . ../../raw_data/DRR021342_1.fastq
 fastqc -t 2 -o . ../../raw_data/DRR021342_2.fastq
 ~~~
 
 The -t flag specifies number of threads and the -o flag specifies where to put the output files.
 
-Copy the fastqc results to your computer to check the quality with either scp or FileZilla. Here's an example of an scp command, to be run from a terminal on your computer (not from newton!)
+Copy the fastqc results to your computer to check the quality with scp. Here's an example of an scp command, to be run from a terminal on your computer (not from the acf terminal).
+
 ~~~
-scp username@login.newton.utk.edu:~/e_coli/analysis/1_fastqc/*html .
+scp username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/username/e_coli/analysis/1_fastqc/*html .
 ~~~
 
 Open these files and see what kind of quality we have. Looks like we have a few quality issues, especially with R2.
+
+[More info about random hexamer priming not being so random](https://sequencing.qcfail.com/articles/positional-sequence-bias-in-random-primed-libraries/)
 
 ##Trimming
 
