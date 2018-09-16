@@ -1,6 +1,6 @@
 Log in to the ACF and go to your personal project folder in the class directory.
 
-## Set Up
+## Set Up and Get Data
 Start a project directory (inside your home directory)
 ~~~
 mkdir e_coli
@@ -26,7 +26,13 @@ wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM5
 wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM584v2/GCF_000005845.2_ASM584v2_protein.faa.gz
 ~~~
 
-Log in and unzip
+## Interactive session and examining files
+
+Use qsub to get an interactive session.
+
+`qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1`
+
+
 Lets examine the files.
 ~~~
 wc -l DRR021342_1.fastq
