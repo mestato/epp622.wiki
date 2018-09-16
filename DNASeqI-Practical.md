@@ -9,7 +9,7 @@ cd e_coli
 
 Load NCBI software
 ~~~
-module load SRAToolkit/2.9.0
+module load SRAToolkit
 ~~~
 
 Download data
