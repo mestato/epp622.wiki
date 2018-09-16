@@ -82,7 +82,7 @@ Open these files and see what kind of quality we have. Looks like we have a few 
 
 [More info about random hexamer priming not being so random](https://sequencing.qcfail.com/articles/positional-sequence-bias-in-random-primed-libraries/)
 
-##Trimming
+## Trimming
 
 New dir. Keep it clean and organized.
 
@@ -92,16 +92,22 @@ mkdir 2_trimmomatic
 cd 2_trimmomatic
 ~~~
 
+Load the software
+
+~~~
+module load trimmomatic
+~~~
+
 Now lets run trimmomatic with a reasonable quality cut off of 10:
 ~~~
-trimmomatic PE \
+java -jar /lustre/haven/courses/EPP622-2018Fa/software/Trimmomatic-0.38/trimmomatic-0.38.jar PE \
 ../../raw_data/DRR021342_1.fastq \
 ../../raw_data/DRR021342_2.fastq \
 DRR021342_1.trimmed.paired.fastq \
 DRR021342_1.trimmed.unpaired.fastq \
 DRR021342_2.trimmed.paired.fastq \
 DRR021342_2.trimmed.unpaired.fastq \
-ILLUMINACLIP:/data/apps/trimmomatic/0.36/adapters/TruSeq3-PE.fa:2:30:10 \
+ILLUMINACLIP:/lustre/haven/courses/EPP622-2018Fa/software/Trimmomatic-0.38/adapters/TruSeq3-PE.fa:2:30:10 \
 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 ~~~
 
