@@ -1,5 +1,6 @@
 ## 
 * Review
+  * IPhone security issues- Duo push to avoid
   * Tab complete
   * relative vs absolute paths
 * [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson8-DNASeq.pdf)
