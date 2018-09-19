@@ -1,5 +1,7 @@
 ## 
-* HW - Working together by talking is ok but no copying!
+* HW
+  * Working together by talking is ok but no copying!
+  * Disappearing grades - please delete all unsubmitted attempts or it will erase your previously submitted attempt!
 * Review
   * Iphone security issues- Duo push to avoid
   * Tab complete
