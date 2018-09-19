@@ -76,7 +76,7 @@ The -t flag specifies number of threads and the -o flag specifies where to put t
 Copy the fastqc results to your computer to check the quality with scp. Here's an example of an scp command, to be run from a terminal on your computer (not from the acf terminal).
 
 ~~~
-scp username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/username/e_coli/analysis/1_fastqc/*html .
+scp username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP622-2018Fa/username/e_coli/analysis/1_fastqc/*html .
 ~~~
 
 Open these files and see what kind of quality we have. Looks like we have a few quality issues, especially with R2.
