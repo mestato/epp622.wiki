@@ -1,4 +1,4 @@
-## 
+## Class work
 * HW
   * Working together by talking is ok but no copying!
   * The case of the disappearing grades - please delete all unsubmitted attempts or it will erase your previously submitted attempt!
