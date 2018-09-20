@@ -65,4 +65,10 @@ So what did Trimmomatic do? What are some ways you can tell?
 
 * count the sequences before and after
 * look at the file size before and after
-* rerun fastqc and look at the detailed report
+* rerun fastqc and look at the detailed report (this is your homework!)
+
+## Mapping
+
+## Samtools for easy visualization
+
+## Samtools for variant calling
