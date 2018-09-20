@@ -18,6 +18,7 @@ The purpose of this site is to provide a resource for students and instructors p
 6. [[Wednesday, September 12, 2018 - Shell V]] - No class meeting, ACF Down, see materials
 7. [[Monday, September 17, 2018 - Shell Test]] - see assigned times
 8. [[Wednesday, September 19, 2018 - DNASeq I]]
+   * [Video](https://youtu.be/oYZfUuzpcpM)
 9. [[Monday, September 24, 2018 - DNASeq II]]
 10. [[Wednesday, September 26, 2018 - DNASeq III]]
 11. [[Monday, October 1, 2018 - DNASeq IV]]
