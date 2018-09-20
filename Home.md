@@ -49,6 +49,8 @@ Log in to ACF:
 
 `ssh yourusername@duo.acf.tennessee.edu`
 
+[[Create a handy shortcut for logging in so you don't have to type as much]]
+
 Qsub to the Debug Queue:
 
 `qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1`
@@ -60,6 +62,7 @@ Class directory on ACF:
 Your folder in the class directory on ACF:
 
 `/lustre/haven/courses/EPP622-2018Fa/yourusername`
+
 
 ## Books
 You don't have to buy a book for this course, but these are great resources.
