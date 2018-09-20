@@ -30,6 +30,10 @@ mkdir 2_trimmomatic
 cd 2_trimmomatic
 ~~~
 
+Software links:
+* [Trimmmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+* [Manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
+
 While the ACF system says it has Trimmomatic available as a module, I couldn't get it to work. So I put a copy for us to use in our class project directory. 
 
 Now lets run trimmomatic for both adapter removal and quality:
