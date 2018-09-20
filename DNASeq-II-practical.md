@@ -71,4 +71,3 @@ So what did Trimmomatic do? What are some ways you can tell?
 
 ## Samtools for easy visualization
 
-## Samtools for variant calling
