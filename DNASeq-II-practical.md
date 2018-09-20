@@ -1,9 +1,11 @@
 
 
 ## Examine FASTQC files
-You should have fastqc files on your laptop to examine via a web browser. Open these files and see what kind of quality we have. Looks like we have a few quality issues, especially with R2.
+You should have fastqc files on your laptop to examine via a web browser. Open these files and see what kind of quality we have. Looks like we have pretty good quality.
 
-[More info about random hexamer priming not being so random](https://sequencing.qcfail.com/articles/positional-sequence-bias-in-random-primed-libraries/)
+* [FASTQC Homepage](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+* [Interpreting FASTQC results](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/)
+* [More info about random hexamer priming not being so random](https://sequencing.qcfail.com/articles/positional-sequence-bias-in-random-primed-libraries/)
 
 ## Trimming
 Log in to the ACF and use qsub to get an interactive session.
@@ -68,6 +70,7 @@ So what did Trimmomatic do? What are some ways you can tell?
 * rerun fastqc and look at the detailed report (this is your homework!)
 
 ## Mapping
+
 
 ## Samtools for easy visualization
 
