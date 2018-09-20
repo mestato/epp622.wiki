@@ -34,7 +34,7 @@ Software links:
 * [Trimmmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 * [Manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
 
-While the ACF system says it has Trimmomatic available as a module, I couldn't get it to work. So I put a copy for us to use in our class project directory. 
+While the ACF system says it has Trimmomatic available as a module, I couldn't get it to work. So I put a copy for us to use in our class project directory. We'll need to use the full path to call this program.
 
 Now lets run trimmomatic for both adapter removal and quality:
 ~~~
@@ -75,6 +75,28 @@ So what did Trimmomatic do? What are some ways you can tell?
 
 ## Mapping
 
+Create the 3_hisat2 directory under analysis and change into it.
+
+Software: [HISAT2](https://ccb.jhu.edu/software/hisat2/index.shtml)
+
+I installed this one in our course directory as well, so full paths again.
+
+Build the index
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/hisat2-2.1.0/hisat2-build \
+../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna \
+../../raw_data/GCF_000005845.2_ASM584v2_genomic
+~~~
+
+Do the mapping
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/hisat2-2.1.0/hisat2 \
+-x ../../raw_data/GCF_000005845.2_ASM584v2_genomic \
+-1 ../../raw_data/DRR021342_1.fastq \
+-2 ../../raw_data/DRR021342_2.fastq \
+-S DRR021342_hisat2alignments.sam \
+--summary-file DRR021342_hisat2alignments_stats.txt
+~~~
 
 ## Samtools for easy visualization
 
