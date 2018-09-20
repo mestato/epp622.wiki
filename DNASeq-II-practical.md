@@ -95,7 +95,8 @@ Do the mapping
 -1 ../../raw_data/DRR021342_1.fastq \
 -2 ../../raw_data/DRR021342_2.fastq \
 -S DRR021342_hisat2alignments.sam \
---summary-file DRR021342_hisat2alignments_stats.txt
+--summary-file DRR021342_hisat2alignments_stats.txt \
+-p 2
 ~~~
 
 ## Samtools for easy visualization
