@@ -100,5 +100,7 @@ Do the mapping
 -t
 ~~~
 
+Check out how well things mapped by looking at the stats file.
+
 ## Samtools for easy visualization
 
