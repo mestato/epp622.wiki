@@ -51,9 +51,14 @@ Log in to ACF:
 
 [[Create a handy shortcut for logging in so you don't have to type as much]]
 
-Qsub to the Debug Queue:
+Qsub to the Debug Queue if your last name begins with A-N:
 
 `qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1`
+
+Qsub to the Debug Queue if your last name begins with O-Z:
+
+`qsub -I -A ACF-UTK0011 -q debug -l walltime=1:00:00,nodes=1`
+
 
 Class directory on ACF:
 
