@@ -182,7 +182,10 @@ DRR021342_BWA_alignments_fixmate_lanesorted.bam \
 ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 ~~~
 
-In the viewer, press '?' for help and press 'g' to check the alignment start from a region in the format like '=10,000,000' (this latter instruction only works if you have a single reference sequence).
+Some instructions:
+* '?' for help 
+* 'g' then '=10,000' to go to a particular region (this latter instruction only works if you have a single reference sequence).
+* 'q' to quit
 
 Try to find a real variant in the viewer. For example, type g, then
 `=8690`
