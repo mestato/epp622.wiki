@@ -1,8 +1,30 @@
+## Fixing Read Problem
+
+After class was over I realized the fastq-dump gets misformatted files for this particular read set (it became obvious during read mapping, when BWA couldn't identify proper pairs). Instead of redoing the last lesson, I already redid it and you should copy the folder  e_coli_fixed.
+
+First change to your home directory in the class project directory
+
+~~~
+cd /lustre/haven/courses/EPP622-2018Fa/username
+~~~
+
+Next copy the new folder
+
+~~~
+cp -r /lustre/haven/courses/EPP622-2018Fa/mstaton1/e_coli_fixed .
+~~~
 
 
 ## Examine FASTQC files
-You should have fastqc files on your laptop to examine via a web browser. Open these files and see what kind of quality we have. Looks like we have pretty good quality.
 
+You should have fastqc files on your laptop to examine via a web browser, but unfortunately those were for the misformatted files. Here are links to the files that come from the correctly formatted reads. Open these files and see what kind of quality we have.
+
+* [DRR021342_1_fastqc.html](https://github.com/mestato/epp622/blob/master/2018/DRR021342_1_fastqc.html)
+* [DRR021342_2_fastqc.html](https://github.com/mestato/epp622/blob/master/2018/DRR021342_2_fastqc.html)
+
+You can recopy them to your laptop from the new e_coli_fixed directory if you want to try scp again.
+
+More information about FastQC:
 * [FASTQC Homepage](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 * [Interpreting FASTQC results](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/)
 * [More info about random hexamer priming not being so random](https://sequencing.qcfail.com/articles/positional-sequence-bias-in-random-primed-libraries/)
