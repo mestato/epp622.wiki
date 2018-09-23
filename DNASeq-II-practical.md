@@ -30,9 +30,13 @@ More information about FastQC:
 * [More info about random hexamer priming not being so random](https://sequencing.qcfail.com/articles/positional-sequence-bias-in-random-primed-libraries/)
 
 ## Trimming
-Log in to the ACF and use qsub to get an interactive session.
+Qsub to the Debug Queue if your last name begins with A-N:
 
 `qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1`
+
+Qsub to the Debug Queue if your last name begins with O-Z:
+
+`qsub -I -A ACF-UTK0011 -q debug -l walltime=1:00:00,nodes=1`
 
 Check that you are on a compute node.
 
@@ -44,10 +48,9 @@ Go to your personal project folder in the class directory. You should have an e_
 
 ## Trimming
 
-New dir. Keep it clean and organized.
+New dir. Keep it clean and organized. **Start from the analysis folder.**
 
 ~~~
-cd ..
 mkdir 2_trimmomatic
 cd 2_trimmomatic
 ~~~
@@ -93,7 +96,7 @@ So what did Trimmomatic do? What are some ways you can tell?
 
 * count the sequences before and after
 * look at the file size before and after
-* rerun fastqc and look at the detailed report (this is your homework!)
+* rerun fastQC and look at the detailed report (this is your homework!)
 
 ## Mapping
 
