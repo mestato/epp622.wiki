@@ -18,7 +18,7 @@ Check that you are on a compute node.
 
 Go to your personal project folder in the class directory. You should have an e_coli folder with the following structure.
 
-![](https://github.com/mestato/epp622/raw/master/2018/lesson9filesystem.jpg)
+![](https://github.com/mestato/epp622/blob/master/2018/Lesson9-%20filesystem.jpg)
 
 ## Trimming
 
