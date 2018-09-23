@@ -167,6 +167,14 @@ DRR021342_BWA_alignments_fixmate.bam
 
 # Visualize alignments with samtools
 
+Index the final bam file. (Indexing the bam file is needed for many types of software to operate on a bam file)
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
+index \
+DRR021342_BWA_alignments_fixmate_lanesorted.bam
+~~~
+
+And launch the visualization:
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
 tview \
