@@ -13,7 +13,7 @@ mkdir trinity_assembly
 Get raw RNAseq data
 
 ```
-cp -r /nics/c/home/nsoltan1/nsoltan1/class_BA/raw_reads/DRR021342* ./raw_data
+cp -r /nics/c/home/nsoltan1/nsoltan1/class_BA/raw_data/DRR021342* ./raw_data
 ```
 
 Create soft links within the analysis directory
@@ -97,57 +97,68 @@ Trinity \
 
 ### Results
 
-All the output files are placed into a directory named trinity_out_dir (you can change this in the parameters if you want)
+All the output files are placed into a directory named `trinity_out_dir`
 
 The assembled transcripts can be found in
 
-```{php}
+```
   ./trinity_out_dir/Trinity.fasta
 ```
 
 The trinity assembly will take hours to finish even with very small datasets. We are going to use the results I generated a few days ago.
 
-```{php}
-cp -r /data/home/mchen33/RNASeq_trinity_assembly/trinity_out_dir_copy ./  ## copy trinity results
+```
+cp -r /nics/c/home/nsoltan1/nsoltan1/class_BA/RNAseq_assembly/trinity_assembly/trinity_out_dir ./  ## This copies trinity results
 ```
 
 A quick one line command to check the number of seqeunces in the file
 
-```{php}
+```
 grep -c '^>' ./trinity_out_dir_copy/Trinity.fasta
 ```
 
-### Assessing quality of assembly with Transrate
+## Assessing quality of assembly with Transrate
 
-* Get software ready
+* Install software through anaconda
 
-  ```{php}
-  module load transrate 
+  First, previously activated anaconda environment `trinity-assembler` should be deactivated
+
+  ```
+  source deactivate trinity-assembler
+  ```
+
+  Then install Transrate
+
+  ```
+  cd ~/.conda/envs
+  conda create --name transrate-QA
+  source activate transrate-QA
+  conda install -c bioconda transrate-tools 
   ```
 
   
-* Run
+* Run the software
   
-  ```{php}
-  transrate --assembly trinity_out_dir_copy/Trinity.fasta \
-            --left DRR016125_1.1percent.fastq  \
-            --right DRR016125_2.1percent.fastq > transrate_output
+  ```
+  transrate --assembly trinity_out_dir/Trinity.fasta \
+            --left DRR021342_1.fastq  \
+            --right DRR021342_2.fastq > transrate_output
   ```
   
 * Results
 
-  ```{php}
-  cd transrate_results
+  ```
+  cd transrate_output
   cat assemblies.csv
   ```
   
 * Modify results to make it more readable
   + option 1: copy and paste it into excel or google sheet
   + option 2: write a script
-  ```{php}
+  ```
   head -1 assemblies.csv | awk 'BEGIN {FS=",";}{for(i=1;i<=NF;i+=1){print $i}}' > field_name.txt
   tail -1 assemblies.csv | awk 'BEGIN {FS=",";}{for(i=1;i<=NF;i+=1){print $i}}' > field_value.txt
   paste field_name.txt field_value.txt | column -s $'\t' -t
   ```
 
-* More transrate metrics description [http://hibberdlab.com/transrate/metrics.html](http://hibberdlab.com/transrate/metrics.html)
+* More transrate metrics description [http://hibberdlab.com/transrate/metrics.html]
