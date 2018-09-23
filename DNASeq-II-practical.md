@@ -118,26 +118,58 @@ bwa index ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 ~~~
 
 Do the mapping
+
 ~~~
 bwa mem -R '@RG\tID:DRR021342\tSM:SAMD00018479\tLB:library1' \
 -t 2 \
 ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna \
 ../../raw_data/DRR021342_1.fastq \
 ../../raw_data/DRR021342_2.fastq \
-> DRR021342_bwaalignments.sam 
+> DRR021342_BWA_alignments.sam 
 ~~~
 
-Clean up read pairing information and flags as recommended by workflow:
+Use head and tail to examine the sam file and see if it looks like we expect.
+
+
+Now that we have a sam file, we'll want to start using the software package samtools, which has tons of great functions. I installed the latest version in our class folder, so we'll need to use full paths.
+
+[Samtools Documentation](http://www.htslib.org/doc/samtools.html)
+
+Get some mapping statistics
 
 ~~~
-samtools fixmate -O bam <lane.sam> <lane_fixmate.bam>
+/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
+stats \
+DRR021342_BWA_alignments.sam \
+> DRR021342_BWA_alignments.stats
+~~~
+
+Clean up read pairing information and flags as recommended by the workflow. (This also goes ahead and converts to bam).
+
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
+fixmate \
+-O bam \
+DRR021342_BWA_alignments.sam \
+DRR021342_BWA_alignments_fixmate.bam
 ~~~
 
 To sort them from name order into coordinate order:
 
 ~~~
-samtools sort -O bam -o <lane_sorted.bam> -T </tmp/lane_temp> <lane_fixmate.sam>
+/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
+sort \
+-O bam \
+-o DRR021342_BWA_alignments_fixmate_lanesorted.bam \
+-T /tmp/DRR021342 \
+DRR021342_BWA_alignments_fixmate.bam
 ~~~
 
-## Samtools for easy visualization
+# Visualize alignments with samtools
 
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
+tview \
+DRR021342_BWA_alignments_fixmate_lanesorted.bam \
+../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
+~~~
