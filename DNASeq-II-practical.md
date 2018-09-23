@@ -184,5 +184,5 @@ DRR021342_BWA_alignments_fixmate_lanesorted.bam \
 
 In the viewer, press `?' for help and press `g' to check the alignment start from a region in the format like `=10,000,000' (this latter instruction only works if you have a single reference sequence).
 
-try to find a real variant in the viewer. For example, type g, then
+Try to find a real variant in the viewer. For example, type g, then
 `=8690`
