@@ -29,7 +29,7 @@ The purpose of this site is to provide a resource for students and instructors p
 16. Wednesday, October 17, 2018 - Python IV
 17. Monday, October 22, 2018 - RNASeq I
 18. Wednesday, October 24, 2018 - RNASeq II
-19. Monday, October 29, 2018 - RNASeq III
+19. [[Monday, October 29, 2018 - RNASeq III]]
 20. Wednesday, October 31, 2018 - Functional Annotation
 21. Monday, November 5, 2018 - Guest Lecture
 22. Wednesday, November 7, 2018 - Guest Lecture
