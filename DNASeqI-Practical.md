@@ -73,10 +73,10 @@ fastqc -t 2 -o . ../../raw_data/DRR021342_2.fastq
 
 The -t flag specifies number of threads and the -o flag specifies where to put the output files.
 
-Copy the fastqc results to your computer to check the quality with scp. Here's an example of an scp command, to be run from a terminal on your computer (not from the acf terminal).
+Copy the fastqc results to your computer to check the quality with scp. Here's an example of an scp command, to be run from a terminal on your computer (not from the acf terminal). Replace **both instances of username** with your own username.
 
 ~~~
-scp **username**@datamover1.nics.utk.edu:/lustre/haven/courses/EPP622-2018Fa/**username**/e_coli_fixed/analysis/1_fastqc/*html .
+scp username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP622-2018Fa/username/e_coli_fixed/analysis/1_fastqc/*html .
 ~~~
 
 Open these files and see what kind of quality we have. 
