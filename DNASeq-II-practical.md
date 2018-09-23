@@ -100,32 +100,44 @@ So what did Trimmomatic do? What are some ways you can tell?
 
 ## Mapping
 
-Create the 3_hisat2 directory under analysis and change into it.
+From mapping all the way through variant calling, we are going to follow [this recommended workflow from htslib](http://www.htslib.org/workflow/#mapping_to_variant).
 
-Software: [HISAT2](https://ccb.jhu.edu/software/hisat2/index.shtml)
+Create the 3_bwa directory under analysis and change into it.
 
-I installed this one in our course directory as well, so full paths again.
+Software: [BWA](http://bio-bwa.sourceforge.net/)
+
+This is available on the ACF (although a few versions back from the most recent).
+
+~~~
+module load bwa
+~~~
 
 Build the index
 ~~~
-/lustre/haven/courses/EPP622-2018Fa/software/hisat2-2.1.0/hisat2-build \
-../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna \
-../../raw_data/GCF_000005845.2_ASM584v2_genomic
+bwa index ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna 
 ~~~
 
 Do the mapping
 ~~~
-/lustre/haven/courses/EPP622-2018Fa/software/hisat2-2.1.0/hisat2 \
--x ../../raw_data/GCF_000005845.2_ASM584v2_genomic \
--1 ../../raw_data/DRR021342_1.fastq \
--2 ../../raw_data/DRR021342_2.fastq \
--S DRR021342_hisat2alignments.sam \
---summary-file DRR021342_hisat2alignments_stats.txt \
--p 2 \
--t
+bwa mem -R '@RG\tID:DRR021342\tSM:SAMD00018479\tLB:library1' \
+-t 2 \
+../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna \
+../../raw_data/DRR021342_1.fastq \
+../../raw_data/DRR021342_2.fastq \
+> DRR021342_bwaalignments.sam 
 ~~~
 
-Check out how well things mapped by looking at the stats file.
+Clean up read pairing information and flags as recommended by workflow:
+
+~~~
+samtools fixmate -O bam <lane.sam> <lane_fixmate.bam>
+~~~
+
+To sort them from name order into coordinate order:
+
+~~~
+samtools sort -O bam -o <lane_sorted.bam> -T </tmp/lane_temp> <lane_fixmate.sam>
+~~~
 
 ## Samtools for easy visualization
 
