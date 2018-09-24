@@ -51,13 +51,9 @@ Log in to ACF:
 
 [[Create a handy shortcut for logging in so you don't have to type as much]]
 
-Qsub to the Debug Queue if your last name begins with A-N:
+Qsub to the Debug Queue (the third version!):
 
-`qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1`
-
-Qsub to the Debug Queue if your last name begins with O-Z:
-
-`qsub -I -A ACF-UTK0011 -q debug -l walltime=1:00:00,nodes=1`
+`qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1,ppn=1`
 
 After qsub, if you have problems with line wrappings, try
 
