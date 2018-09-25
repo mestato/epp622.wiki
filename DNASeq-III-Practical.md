@@ -29,13 +29,14 @@ Try to find a real variant in the viewer. For example, type g, then
 
 # Improving alignments with GATK
 
-Continuing with [the HTSLIB mapping to variant workflow](http://www.htslib.org/workflow/#mapping_to_variant), now we'll start using GATK.
+Continuing with [the HTSLIB mapping to variant workflow](http://www.htslib.org/workflow/#mapping_to_variant), now we'll start using GATK and picard tools. We'll use them to improve the alignments (they have many other functions too!)
 
 * [GATK](https://software.broadinstitute.org/gatk/)
 * [GATK Quickstart](https://software.broadinstitute.org/gatk/documentation/quickstart.php)
 * [GATK Best Practices](https://software.broadinstitute.org/gatk/best-practices/)
+* [Picard Tools](https://broadinstitute.github.io/picard/)
 
-GATK has much better workflows for variant calling and you should use them! We just don't have enough lab time to get quite that detailed, but you should see enough of the process to be able to expand to the full recommended workflow if needed.
+**GATK has much better workflows for variant calling and you should use them!** The developers released GATK4 in January, 2018. Its quite a bit different than the old version, and I haven't yet learned to use it yet, so we're going to stick with our simplified GATK3, samtools and bcftools protocol. Also, we just don't have enough lab time to get into a super detailed variant calling protocol. But you should see enough of the process to be able to expand to the full recommended workflow if you are doing variant calling for your own research.
 
 GATK is going to help improve our alignments, so lets add it to the analysis folder name. You should start from your class project directory:
 
@@ -58,7 +59,7 @@ R=GCF_000005845.2_ASM584v2_genomic.fna \
 O=GCF_000005845.2_ASM584v2_genomic.dict
 ~~~
 
-In order to reduce the number of miscalls of INDELs in your data it is helpful to realign your raw gapped alignment with the Broad’s GATK Realigner.
+In order to reduce the number of miscalls of INDELs in your data it is helpful to realign your raw gapped alignment with the Broad’s GATK Realigner. First, we'll run [RealignerTargetCreator](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_indels_RealignerTargetCreator.php)
 
 ~~~
 java -Xmx2g \
@@ -69,6 +70,9 @@ java -Xmx2g \
 -o DRR021342.intervals
 ~~~
 
+Next, run [IndelRealigner](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_indels_IndelRealigner.php)
+
+This one takes a while (11 minutes):
 ~~~
 java -Xmx4g \
 -jar /lustre/haven/courses/EPP622-2018Fa/software/GenomeAnalysisTK-3.8-1-0-gf15c1c3ef/GenomeAnalysisTK.jar \
@@ -84,6 +88,8 @@ To fully follow the workflow, next you would want to do a number of additional s
 * Marking PCR and optical duplicates. 
 * realign indels AGAIN
 
+(Of course as per the statement at the beginning of the lesson, you'd better off to dig into the full set of best practices from GATK4!)
+
 We're going to skip those to save time, and move on. Finally lets re-index our new BAM using samtools:
 
 ~~~
@@ -91,5 +97,18 @@ We're going to skip those to save time, and move on. Finally lets re-index our n
 index \
 DRR021342_BWA_alignments_fixmate_lanesorted_realigned.bam
 ~~~
+
+# Clean up
+
+At this point, our directory is quite large. So how do we find out how much storage space a directory is taking up?
+
+~~~
+cd ..
+du -skh 3_bwa_and_gatk
+~~~
+
+We really don't need the intermediate sam or bam files for the rest of our work, so lets delete them. Remove all the sam and bam files other than DRR021342_BWA_alignments_fixmate_lanesorted_realigned.bam. (I removed DRR021342_BWA_alignments.sam, DRR021342_BWA_alignments_fixmate.bam, DRR021342_BWA_alignments_fixmate_lanesorted.bam, and DRR021342_BWA_alignments_fixmate_lanesorted.bam.bai)
+
+How much space did you free up? 
 
 # Call Variants
