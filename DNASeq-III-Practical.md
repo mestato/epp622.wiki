@@ -127,7 +127,7 @@ ln -s ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 
 To convert your BAM file into genomic positions we first use mpileup to produce a BCF file that contains all of the locations in the genome. We use this information to call genotypes and reduce our list of sites to those found to be variant by passing this file into bcftools call.
 
-You can do this using a pipe as shown here (this one takes a realllly long time):
+You can do this using a pipe as shown here (this one takes a realllly long time - I recommend logging out and getting a new qsub job so you have the full hour to wait):
 
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
