@@ -3,19 +3,22 @@ These are the instructions from [a page online](https://scotch.io/tutorials/how-
 In brief, for my Apple laptop, i do this:
 
 Open a terminal (on my own laptop, no logging into the acf or anything)
-Type
+
+Then type:
+
 `cd ~/.ssh`
 
 Create a file called config
+
 `nano config`
 
 Put this in the file:
+
 ~~~
 Host acf
     HostName duo.acf.tennessee.edu
-    User mstaton1
+    User yourusername
 ~~~
-(Obviously put your own username there)
 
 Change the permissions of the config file
 
