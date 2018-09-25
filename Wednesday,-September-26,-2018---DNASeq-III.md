@@ -3,6 +3,8 @@
 * [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson10-Variants.pdf)
 * [[DNASeq III Practical]]
 
+# More Resources
+
 * A good overview (if a bit old): [A beginners guide to SNP calling from high-throughput DNA-sequencing data](https://link.springer.com/article/10.1007%2Fs00439-012-1213-z)
 * Looking for some reading to help you choose software?
   * [Evaluating Variant Calling Tools for Non-Matched Next-Generation Sequencing Data](https://www.nature.com/articles/srep43169)
