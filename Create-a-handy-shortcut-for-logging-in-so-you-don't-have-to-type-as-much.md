@@ -23,3 +23,9 @@ Host acf
 Change the permissions of the config file
 
 `chmod 600 ~/.ssh/config`
+
+Now you should be able to log in by typing 
+
+`ssh acf`
+
+Yea!
