@@ -112,3 +112,29 @@ We really don't need the intermediate sam or bam files for the rest of our work,
 How much space did you free up? 
 
 # Call Variants
+
+Onto [bcftools](http://www.htslib.org/), another great software package, and the third member of the htslib/samtools/bcftools suite of programs. This one is used for reading/writing BCF2/VCF/gVCF files and calling/filtering/summarizing SNP and short indel sequence variants/
+
+Lets create a new directory and create symbolic links for our bam file, our bam index (the .bai file) and the reference.
+
+~~~
+cd ..
+mkdir 4_bcftools
+cd 4_bcftools
+ln -s ../3_bwa_and_gatk/DRR021342_BWA_alignments_fixmate_lanesorted_realigned.ba* .
+ln -s ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
+~~~
+
+To convert your BAM file into genomic positions we first use mpileup to produce a BCF file that contains all of the locations in the genome. We use this information to call genotypes and reduce our list of sites to those found to be variant by passing this file into bcftools call.
+
+You can do this using a pipe as shown here:
+
+/lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
+mpileup -Ou \
+-f GCF_000005845.2_ASM584v2_genomic.fna \
+DRR021342_BWA_alignments_fixmate_lanesorted_realigned.bam \
+ | \
+/lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
+call -vmO z \
+--ploidy-file ploidy.txt \
+-o DRR021342.vcf.gz
