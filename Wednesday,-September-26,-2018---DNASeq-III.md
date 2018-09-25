@@ -8,7 +8,7 @@ A good overview (if a bit old):
 
 Looking for some reading to help you choose software?
 
-*[Evaluating Variant Calling Tools for Non-Matched Next-Generation Sequencing Data](https://www.nature.com/articles/srep43169)
+* [Evaluating Variant Calling Tools for Non-Matched Next-Generation Sequencing Data](https://www.nature.com/articles/srep43169)
 * [Genome-Wide SNP Calling from Genotyping by Sequencing (GBS) Data: A Comparison of Seven Pipelines and Two Sequencing Technologies](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0161333)
 * [Systematic comparison of variant calling pipelines using gold standard personal exome variants](https://www.nature.com/articles/srep17875)
 
