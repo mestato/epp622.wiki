@@ -129,6 +129,7 @@ To convert your BAM file into genomic positions we first use mpileup to produce 
 
 You can do this using a pipe as shown here:
 
+~~~
 /lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
 mpileup -Ou \
 -f GCF_000005845.2_ASM584v2_genomic.fna \
@@ -138,3 +139,38 @@ DRR021342_BWA_alignments_fixmate_lanesorted_realigned.bam \
 call -vmO z \
 --ploidy-file ploidy.txt \
 -o DRR021342.vcf.gz
+~~~
+
+To prepare our VCF for querying we next index it using tabix:
+
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/htslib-1.9/bin/tabix -p vcf DRR021342.vcf.gz
+~~~
+
+Additionally you may find it helpful to prepare graphs and statistics to assist you in filtering your variants:
+
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
+stats \
+-F GCF_000005845.2_ASM584v2_genomic.fna \
+-s - DRR021342.vcf.gz \
+> DRR021342.vcfstats
+
+mkdir plots
+
+/lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/plot-vcfstats \
+-p plots/ \
+DRR021342.vcfstats
+~~~
+
+Finally you will probably need to filter your data using commands such as:
+
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
+filter \
+-O z \
+-o DRR021342.filtered.vcf.gz \
+-s LOWQUAL \
+-i'%QUAL>10' \
+DRR021342.vcf.gz
+~~~
