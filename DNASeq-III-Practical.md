@@ -1,3 +1,13 @@
+# Log into ACR and qsub
+
+Will it work today? Who knows, lets find out!
+
+# Filesystem
+
+This is the directory structure we left off with last time, make sure your folder structure looks like this:
+
+![](https://github.com/mestato/epp622/blob/master/2018/Lesson10-filesystem.jpg?raw=true)
+
 # Visualize alignments with samtools
 
 We'll be using the reference genome a lot in this lesson. Lets create a symbolic link. 
