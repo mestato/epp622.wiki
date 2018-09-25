@@ -141,13 +141,15 @@ call -vmO z \
 -o DRR021342.vcf.gz
 ~~~
 
-To prepare our VCF for querying we next index it using tabix:
+Oh boy, what the heck are all those flags? Well, guess what, figuring that out is your homework! (No really, learning to read these manuals and understand how to use flags is SUPER IMPORTANT).
+
+To prepare our VCF for querying we next index it using tabix. (Yes, there are many many ways to index files and every piece of software uses its own. Of course)
 
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/htslib-1.9/bin/tabix -p vcf DRR021342.vcf.gz
 ~~~
 
-Additionally you may find it helpful to prepare graphs and statistics to assist you in filtering your variants:
+Additionally you may find it helpful to prepare graphs and statistics to assist you in filtering your variants. Because who doesn't love graphs and statistics?
 
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
@@ -163,7 +165,7 @@ mkdir plots
 DRR021342.vcfstats
 ~~~
 
-Finally you will probably need to filter your data using commands such as:
+Finally you will probably need to filter your data, because it likely has a lot of things that aren't very reliable. You can use a command such as:
 
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
@@ -174,3 +176,7 @@ filter \
 -i'%QUAL>10' \
 DRR021342.vcf.gz
 ~~~
+
+How many variants were lost to the filtering? What if you change the quality cut off?
+
+Preferably you would fire up that samtools tview or anohter view and LOOK AT THE DATA. Does the filtering make sense?
