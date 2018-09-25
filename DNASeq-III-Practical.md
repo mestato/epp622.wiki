@@ -179,4 +179,4 @@ DRR021342.vcf.gz
 
 How many variants were lost to the filtering? What if you change the quality cut off?
 
-Preferably you would fire up that samtools tview or anohter view and LOOK AT THE DATA. Does the filtering make sense?
+Preferably you would fire up that samtools tview or another viewer and LOOK AT THE DATA. Does the filtering make sense?
