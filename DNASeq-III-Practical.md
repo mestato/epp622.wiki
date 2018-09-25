@@ -72,7 +72,7 @@ java -Xmx2g \
 
 Next, run [IndelRealigner](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_indels_IndelRealigner.php)
 
-This one takes a while (11 minutes):
+This one takes a while (11 minutes yesterday):
 ~~~
 java -Xmx4g \
 -jar /lustre/haven/courses/EPP622-2018Fa/software/GenomeAnalysisTK-3.8-1-0-gf15c1c3ef/GenomeAnalysisTK.jar \
@@ -127,7 +127,7 @@ ln -s ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 
 To convert your BAM file into genomic positions we first use mpileup to produce a BCF file that contains all of the locations in the genome. We use this information to call genotypes and reduce our list of sites to those found to be variant by passing this file into bcftools call.
 
-You can do this using a pipe as shown here:
+You can do this using a pipe as shown here (this one takes a realllly long time):
 
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
