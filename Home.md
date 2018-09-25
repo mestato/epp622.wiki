@@ -20,7 +20,7 @@ The purpose of this site is to provide a resource for students and instructors p
 8. [[Wednesday, September 19, 2018 - DNASeq I]]
    * [Video](https://youtu.be/oYZfUuzpcpM)
 9. [[Monday, September 24, 2018 - DNASeq II]]
-   * [Video]()
+   * [Video](https://youtu.be/kChHsxuTa48)
 10. [[Wednesday, September 26, 2018 - DNASeq III]]
 11. [[Monday, October 1, 2018 - DNASeq IV]]
 12. [[Wednesday, October 3, 2018 - Python I]]
