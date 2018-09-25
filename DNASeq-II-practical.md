@@ -154,38 +154,13 @@ DRR021342_BWA_alignments.sam \
 DRR021342_BWA_alignments_fixmate.bam
 ~~~
 
-To sort them from name order into coordinate order:
+Next, sort them from name order into coordinate order. 
 
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
 sort \
 -O bam \
 -o DRR021342_BWA_alignments_fixmate_lanesorted.bam \
--T /tmp/DRR021342 \
 DRR021342_BWA_alignments_fixmate.bam
 ~~~
 
-# Visualize alignments with samtools
-
-Index the final bam file. (Indexing the bam file is needed for many types of software to operate on a bam file)
-~~~
-/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
-index \
-DRR021342_BWA_alignments_fixmate_lanesorted.bam
-~~~
-
-And launch the visualization:
-~~~
-/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
-tview \
-DRR021342_BWA_alignments_fixmate_lanesorted.bam \
-../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
-~~~
-
-Some instructions:
-* '?' for help 
-* 'g' then '=10,000' to go to a particular region (this latter instruction only works if you have a single reference sequence).
-* 'q' to quit
-
-Try to find a real variant in the viewer. For example, type g, then
-`=8690`
