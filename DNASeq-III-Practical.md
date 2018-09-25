@@ -143,12 +143,6 @@ call -vmO z \
 
 Oh boy, what the heck are all those flags? Well, guess what, figuring that out is your homework! (No really, learning to read these manuals and understand how to use flags is SUPER IMPORTANT).
 
-To prepare our VCF for querying we next index it using tabix. (Yes, there are many many ways to index files and every piece of software uses its own. Of course)
-
-~~~
-/lustre/haven/courses/EPP622-2018Fa/software/htslib-1.9/bin/tabix -p vcf DRR021342.vcf.gz
-~~~
-
 Additionally you may find it helpful to get some statistics to assist you in filtering your variants.
 
 ~~~
