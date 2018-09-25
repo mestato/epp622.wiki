@@ -149,7 +149,7 @@ To prepare our VCF for querying we next index it using tabix. (Yes, there are ma
 /lustre/haven/courses/EPP622-2018Fa/software/htslib-1.9/bin/tabix -p vcf DRR021342.vcf.gz
 ~~~
 
-Additionally you may find it helpful to prepare graphs and statistics to assist you in filtering your variants. Because who doesn't love graphs and statistics?
+Additionally you may find it helpful to get some statistics to assist you in filtering your variants.
 
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/bcftools \
@@ -157,12 +157,6 @@ stats \
 -F GCF_000005845.2_ASM584v2_genomic.fna \
 -s - DRR021342.vcf.gz \
 > DRR021342.vcfstats
-
-mkdir plots
-
-/lustre/haven/courses/EPP622-2018Fa/software/bcftools-1.9/bin/plot-vcfstats \
--p plots/ \
-DRR021342.vcfstats
 ~~~
 
 Finally you will probably need to filter your data, because it likely has a lot of things that aren't very reliable. You can use a command such as:
@@ -177,6 +171,6 @@ filter \
 DRR021342.vcf.gz
 ~~~
 
-How many variants were lost to the filtering? What if you change the quality cut off?
+How many variants were lost to the filtering? How would you figure it out? What if you change the quality cut off?
 
 Preferably you would fire up that samtools tview or another viewer and LOOK AT THE DATA. Does the filtering make sense?
