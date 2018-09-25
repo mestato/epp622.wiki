@@ -1,6 +1,6 @@
 # Log into ACR and qsub
 
-Will it work today? Who knows, lets find out!
+Will it work today? Who knows, lets find out! You want to end up in your class project directory, back in e_coli_fixed.
 
 # Filesystem
 
