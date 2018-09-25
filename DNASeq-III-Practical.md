@@ -1,6 +1,10 @@
 # Visualize alignments with samtools
 
-Index the final bam file. (Indexing the bam file is needed for many types of software to operate on a bam file)
+We'll be using the reference genome a lot in this lesson. Lets create a symbolic link. 
+
+`ln -s ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna`
+
+Index the newest bam file. (Indexing the bam file is needed for many types of software to operate on a bam file)
 ~~~
 /lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
 index \
@@ -12,7 +16,7 @@ And launch the visualization:
 /lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
 tview \
 DRR021342_BWA_alignments_fixmate_lanesorted.bam \
-../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
+GCF_000005845.2_ASM584v2_genomic.fna
 ~~~
 
 Some instructions:
@@ -33,22 +37,59 @@ Continuing with [the HTSLIB mapping to variant workflow](http://www.htslib.org/w
 
 GATK has much better workflows for variant calling and you should use them! We just don't have enough lab time to get quite that detailed, but you should see enough of the process to be able to expand to the full recommended workflow if needed.
 
+GATK is going to help improve our alignments, so lets add it to the analysis folder name. You should start from your class project directory:
+
+`cd /lustre/haven/courses/EPP622-2018Fa/yourusername/e_coli_fixed/analysis/`
+
+Rename the 3_bwa folder
+
+~~~
+mv 3_bwa 3_bwa_and_gatk
+cd 3_bwa_and_gatk
+~~~
+
+Create an index file for the reference genome.
+
+~~~
+java \
+-jar /lustre/haven/courses/EPP622-2018Fa/software/picard-2.18.14.jar \
+CreateSequenceDictionary \
+R=GCF_000005845.2_ASM584v2_genomic.fna \
+O=GCF_000005845.2_ASM584v2_genomic.dict
+~~~
 
 In order to reduce the number of miscalls of INDELs in your data it is helpful to realign your raw gapped alignment with the Broad’s GATK Realigner.
 
-java -Xmx2g -jar GenomeAnalysisTK.jar -T RealignerTargetCreator -R <ref.fa> -I <lane.bam> -o <lane.intervals> --known <bundle/b38/Mills1000G.b38.vcf>
-java -Xmx4g -jar GenomeAnalysisTK.jar -T IndelRealigner -R <ref.fa> -I <lane.bam> -targetIntervals <lane.intervals> --known <bundle/b38/Mills1000G.b38.vcf> -o <lane_realigned.bam>
-BQSR from the Broad’s GATK allows you to reduce the effects of analysis artefacts produced by your sequencing machines. It does this in two steps, the first analyses your data to detect covariates and the second compensates for those covariates by adjusting quality scores.
+~~~
+java -Xmx2g \
+-jar /lustre/haven/courses/EPP622-2018Fa/software/GenomeAnalysisTK-3.8-1-0-gf15c1c3ef/GenomeAnalysisTK.jar \
+-T RealignerTargetCreator \
+-R GCF_000005845.2_ASM584v2_genomic.fna \
+-I DRR021342_BWA_alignments_fixmate_lanesorted.bam \
+-o DRR021342.intervals
+~~~
 
-java -Xmx4g -jar GenomeAnalysisTK.jar -T BaseRecalibrator -R <ref.fa> -knownSites >bundle/b38/dbsnp_142.b38.vcf> -I <lane.bam> -o <lane_recal.table>
-java -Xmx2g -jar GenomeAnalysisTK.jar -T PrintReads -R <ref.fa> -I <lane.bam> --BSQR <lane_recal.table> -o <lane_recal.bam>
+~~~
+java -Xmx4g \
+-jar /lustre/haven/courses/EPP622-2018Fa/software/GenomeAnalysisTK-3.8-1-0-gf15c1c3ef/GenomeAnalysisTK.jar \
+-T IndelRealigner \
+-R GCF_000005845.2_ASM584v2_genomic.fna \
+-I DRR021342_BWA_alignments_fixmate_lanesorted.bam \
+-targetIntervals DRR021342.intervals \
+-o DRR021342_BWA_alignments_fixmate_lanesorted_realigned.bam
+~~~
 
-marking PCR and optical duplicates. 
+To fully follow the workflow, next you would want to do a number of additional steps:
+* BQSR from the Broad’s GATK allows you to reduce the effects of analysis artefacts produced by your sequencing machines. 
+* Marking PCR and optical duplicates. 
+* realign indels AGAIN
 
-java -Xmx2g -jar MarkDuplicates.jar VALIDATION_STRINGENCY=LENIENT INPUT=<lane_1.bam> INPUT=<lane_2.bam> INPUT=<lane_3.bam> OUTPUT=<library.bam>
+We're going to skip those to save time, and move on. Finally lets re-index our new BAM using samtools:
 
-Lastly we index our BAM using samtools:
-
-samtools index <sample_realigned.bam>
+~~~
+/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
+index \
+DRR021342_BWA_alignments_fixmate_lanesorted_realigned.bam
+~~~
 
 # Call Variants
