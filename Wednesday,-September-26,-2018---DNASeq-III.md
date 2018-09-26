@@ -1,6 +1,7 @@
 # Class work
 * Discuss Test and Project
 * [Slides](https://github.com/mestato/epp622/blob/master/2018/Lesson10-Variants.pdf)
+* [Symbolic Linking](https://github.com/mestato/epp622/blob/master/2018/Lesson10-SymbolicLinking.pdf)
 * [[DNASeq III Practical]]
 
 # More Resources
