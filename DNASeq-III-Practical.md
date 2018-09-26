@@ -137,6 +137,14 @@ ln -s ../../raw_data/GCF_000005845.2_ASM584v2_genomic.fna
 
 To convert your BAM file into genomic positions we first use mpileup to produce a BCF file that contains all of the locations in the genome. We use this information to call genotypes and reduce our list of sites to those found to be variant by passing this file into bcftools call.
 
+To specify the ploidy of your organism, you need to create a file. Using nano, create a file named `ploidy.txt`. In this file put the following line:
+
+~~~
+*	*	*	*	1
+~~~
+
+This specifies a ploidy of 1 (i.e. haploid) for all samples at all locations.
+
 You can do this using a pipe as shown here (this one takes a realllly long time - I recommend logging out and getting a new qsub job so you have the full hour to wait):
 
 ~~~
