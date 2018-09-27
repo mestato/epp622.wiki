@@ -161,3 +161,70 @@ cat DRR016125_flagstat.txt
   + *__`properly paired`__*
   + *__`with itself and mate mapped`__*
   + *__`secondary`__*
+
+## Use `.bam` file for alignment visualization
+
+```
+cd ~/RNASeq_lab_I/analysis/alignment_STAR/alignment_output
+
+/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools index \
+DRR016125_Aligned.sortedByCoord.out.bam
+```
+This creates an index file, which ends in `.bai` (**ba**m **i**ndex).
+
+## Visualize with IGV
+
+[IGV](https://www.broadinstitute.org/igv/) (Integrative Genomics Viewer), from the Broad Institute, is a high-performance visualization tool for interactive exploration of large, integrated genomic datasets.
+
+It can read in different file formats, [details are available on this web page](https://www.broadinstitute.org/software/igv/RecommendedFileFormats)
+
+In this case, we will use:
+
+* the reference genome
+* a special index file for the reference genome
+  ```
+  cd ~/RNASeq_lab_I/raw_data
+  /lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools \
+  faidx ~/RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa
+  ```
+   This creates an index file ending in `.fa.fai`
+
+* the annotations for the reference genome in gtf format
+* the read alignment file, which must be a sorted BAM file
+* an index file for the sorted BAM file
+
+To transfer the files, you have the same two options as earlier, FileZilla or scp. Here are the file locations if you are using FileZilla (replace your `username` instead of $USER):
+
+```
+/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa
+/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa.fai
+/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.gtf
+/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016125_Aligned.sortedByCoord.out.bam
+/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016125_Aligned.sortedByCoord.out.bam
+.bai
+```
+
+For secure copy, here are example commands to run on your terminal (after you have navigated to your Desktop or another location you would like the files to be):
+
+```
+scp yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa .
+scp yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa.fai .
+scp yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.gtf .
+scp yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016125_Aligned.sortedByCoord.out.bam .
+scp yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016125_Aligned.sortedByCoord.out.bam
+.bai .
+```
+
+Now, we will visualize the mapping on IGV
+
+[Download](https://software.broadinstitute.org/software/igv/download) and unzip IGV, then launch it.
+
+Make sure that files we need to upload to IGV are in a same folder:
+
+```
+Arabidopsis_thaliana.TAIR10.28.dna.genome.fa
+Arabidopsis_thaliana.TAIR10.28.dna.genome.fa.fai
+Arabidopsis_thaliana.TAIR10.28.gtf
+DRR016125_Aligned.sortedByCoord.out.bam
+DRR016125_Aligned.sortedByCoord.out.bam.bai
+```
