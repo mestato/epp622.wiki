@@ -77,6 +77,10 @@ Your folder in the class directory on ACF:
 
 `/lustre/haven/courses/EPP622-2018Fa/yourusername`
 
+## Study Guides
+
+* [[Study-Guide-for-Test-1]]
+* [[Study-Guide-for-Test-2]]
 
 ## Books
 You don't have to buy a book for this course, but these are great resources.
