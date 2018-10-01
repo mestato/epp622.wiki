@@ -1,4 +1,4 @@
 # Class work
 
 * [[Slides]]
-* [[RNASeq I practical - RNASeq trimming, mapping & visualization]]
+* [[RNASeq I practical - RNASeq mapping & alignment visualization]]
