@@ -14,8 +14,9 @@ Now abyss
 wget http://www.bcgsc.ca/platform/bioinfo/software/abyss/releases/2.1.1/abyss-2.1.1.tar.gz
 tar xvzf abyss-2.1.1.tar.gz
 cd abyss-2.1.1/
-./autogen.sh 
-./configure --prefix=/lustre/haven/courses/EPP622-2018Fa/software/abyss-2.1.1 --with-sparsehash=/lustre/haven/courses/EPP622-2018Fa/software/sparsehash
+mkdir install
+./configure --prefix=/lustre/haven/courses/EPP622-2018Fa/software/abyss-2.1.1/install --with-sparsehash=/lustre/haven/courses/EPP622-2018Fa/software/sparsehash
 make
 make install
 ~~~
+Executables are in /lustre/haven/courses/EPP622-2018Fa/software/abyss-2.1.1/install/bin
