@@ -3,9 +3,9 @@
 No more cryptic commands to copy and paste. Its time to start using your new command line skills and figure out how to run software on your own. Your challenge is to figure out how to run an assembly. As a class we will test out different k-mer values and figure out how they change the outcome of the assembly.
 
 
-1. Read the documentation and run abyss on our trimmed E. coli reads, using your assigned kmer value.
+1. Read the documentation and run abyss on our trimmed E. coli reads, using [your assigned kmer value](https://docs.google.com/spreadsheets/d/12tYvKJ6kZa1EP-t8QJCwWQHh_t7Bzh8_bSgvaGzgDSI/edit?usp=sharing).
 2. Get some statistics on your assembly.
-3. Fill in the spreadsheet with your assembly metrics.
+3. Fill in [the spreadsheet](https://docs.google.com/spreadsheets/d/12tYvKJ6kZa1EP-t8QJCwWQHh_t7Bzh8_bSgvaGzgDSI/edit?usp=sharing) with your assembly metrics.
 
 2 EC points on a homework if you complete the challenge and get an answer pretty close to what i got.
 
