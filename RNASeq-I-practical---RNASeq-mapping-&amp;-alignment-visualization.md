@@ -49,13 +49,12 @@ mkdir genomeDir
 1. __Index reference genome__
 
     ```
-    
-    STAR --runMode genomeGenerate     \
-        --genomeDir ./genomeDir       \
-        --genomeFastaFiles ../../raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa  \
-        --runThreadN 2      \
-        --sjdbGTFfile ../../raw_data/Arabidopsis_thaliana.TAIR10.28.gtf   \
-        --sjdbOverhang 99
+     STAR --runMode genomeGenerate     \
+     --genomeDir ./genomeDir       \
+     --genomeFastaFiles ../../raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa  \
+     --runThreadN 1      \
+     --sjdbGTFfile ../../raw_data/Arabidopsis_thaliana.TAIR10.28.gtf   \
+     --sjdbOverhang 99
     ```
     
     * `runMode genomeGenerate`: run genome indices generation job, default is to run alignment.
@@ -81,41 +80,53 @@ mkdir genomeDir
 
 2. __Align the reads__
 
-    * We have 16 pairs of reads file. We can use a for loop to get the job done, instead of running the command 16 times. But, since it takes long time, let's use one of the reads `DRR016140` in alignment.
+   We have 16 pairs of reads file. We can use a for loop to get the job done, instead of running the command 16 times. But, since it takes long time, let's use one of the reads `DRR016140` in alignment.
         
-        ```
         cd ~/RNASeq_lab_I/analysis/alignment_STAR   ## make sure you are in the right directory
         mkdir alignment_output   ## create a directory to store the alignment output files
-        ```
-
-       For loop command for alignment of all 16 files to the reference genome:
-        ```
-        for i1 in `ls /lustre/haven/user/nsoltan1/class_BA/raw_data_clas/*_1.fastq`
-
-        do
-
- i2=`sed 's/_1.fastq/_2.fastq/' <(echo $i1)`
- BASE=$(basename $i1 | sed 's/_1.fastq*//g')
- echo "i1 $i1"
- echo "i2 $i2"
- echo "BASE $BASE"
-
- STAR \
-  --genomeDir genomeDir \
-  --readFilesIn $i1 $i2 \
-  --outFileNamePrefix alignment_output/$BASE.  \
-  --outSAMtype BAM SortedByCoordinate     \
-  --runThreadN 6
-
-done
-
-        ```
         
+
+   * STAR alignment for one paired read
+
+          STAR \
+          --genomeDir genomeDir \
+          --readFilesIn ../../raw_data/RNASeq_raw_data/DRR016140_1.fastq ../../raw_data/RNASeq_raw_data/DRR016140_2.fastq \
+          --outFileNamePrefix alignment_output/_  \
+          --outSAMtype BAM SortedByCoordinate     \
+          --runThreadN 1
+       
+
         * `--genomeDir`: specifies the directory where you put your genome indices
         * `--readFilesIn`: your paired RNASeq reads files.
         * `--outFileNamePrefix`: your output file name prefix. 
         * `--outSAMtype`: your output file type. Here we want the generated bam file to be sorted by coordination.
         * `--runThreadN`: the number of threads to be used.
+
+   
+   * Alignment of all 16 files to the reference genome by loop command:
+        
+        ```
+        for i1 in `ls /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_raw_data/*_1.fastq`
+
+        do
+
+          i2=`sed 's/_1.fastq/_2.fastq/' <(echo $i1)`
+          BASE=$(basename $i1 | sed 's/_1.fastq*//g')
+          echo "i1 $i1"
+          echo "i2 $i2"
+          echo "BASE $BASE"
+
+          STAR \
+          --genomeDir genomeDir \
+          --readFilesIn $i1 $i2 \
+          --outFileNamePrefix alignment_output/$BASE.  \
+          --outSAMtype BAM SortedByCoordinate     \
+          --runThreadN 1
+
+         done
+
+        ```
+        
 
 ## Obtain alignment info.
 
