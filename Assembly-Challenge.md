@@ -1,0 +1,17 @@
+## Assembly Challenge
+
+No more cryptic commands to copy and paste. Its time to start using your new command line skills and figure out how to run software on your own. Your challenge is to figure out how to run an assembly. As a class we will test out different k-mer values and figure out how they change the outcome of the assembly.
+
+
+1. Read the documentation and run abyss on our trimmed E. coli reads, using your assigned kmer value.
+2. Run Quast on your assembly.
+3. Fill in the spreadsheet with your assembly metrics.
+
+### Software
+
+Abyss has been installed and is located at:
+/lustre/haven/courses/EPP622-2018Fa/software/abyss-2.1.1/install/bin
+(You'll still have to pick the right program to use from this folder)
+
+
+Quast has been installed and is located at:
