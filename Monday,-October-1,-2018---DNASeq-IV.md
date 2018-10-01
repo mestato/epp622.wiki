@@ -1,5 +1,6 @@
 ## Class Items
 * [[Study Guide for Test 1]]
+* HW4 still due on Wednesday
 * Updates on Grades
   * HW1 - Scores ranged from 75 to 109 with an average of 96
   * HW2 - Scores ranged from 67 to 100 with an average of 86 (MAJOR CURVE, canvas is extremely generous)
