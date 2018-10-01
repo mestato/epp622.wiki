@@ -98,5 +98,6 @@ For other trainings, send them to the instructor for approval and to be added to
 * Monday December 3rd, 2:30-4:30
 * Tuesday December 11th, 2:45-4:45
 
-[[2016 Course wiki page]]
-[[software install notes]]
+## Instructor Links
+* [[2016 Course wiki page]]
+* [[software install notes]]
