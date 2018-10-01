@@ -29,10 +29,12 @@ The purpose of this site is to provide a resource for students and instructors p
 14. Wednesday, October 10, 2018 - Python I
 15. Monday, October 15, 2018 - Python II
 16. Wednesday, October 17, 2018 - Python III
-17. [[Monday, October 22, 2018 - RNASeq I]]
-18. Wednesday, October 24, 2018 - RNASeq II
-19. [[Monday, October 29, 2018 - RNASeq III]]
-20. Wednesday, October 31, 2018 - Functional Annotation
+17. Monday, October 22, 2018 - Python IV
+[[Monday, October 22, 2018 - RNASeq I]]
+18. Wednesday, October 24, 2018 - RNASeq I
+19. Monday, October 29, 2018 - RNASeq III
+[[Monday, October 29, 2018 - RNASeq III]]
+20. Wednesday, October 31, 2018 - RNASeq III
 21. Monday, November 5, 2018 - Guest Lecture
 22. Wednesday, November 7, 2018 - Guest Lecture
 23. Monday, November 12, 2018 - Test 2
