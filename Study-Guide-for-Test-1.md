@@ -34,7 +34,7 @@
 * What types of data might be a community database? 
 
 ### Lesson 5
-* Describe fasta format.
+* Describe the key features of fasta format.
 * Given two "strings" or words, create a dotplot.
 * How is a dotplot relevant to sequence alignment?
 * Given an alignment and a scoring algorithm, compute the score. Example:
