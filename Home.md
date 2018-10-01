@@ -24,11 +24,11 @@ The purpose of this site is to provide a resource for students and instructors p
 10. [[Wednesday, September 26, 2018 - DNASeq III]]
    * [Video](https://youtu.be/TOn7rijnRD4)
 11. [[Monday, October 1, 2018 - DNASeq IV]]
-12. [[Wednesday, October 3, 2018 - Python I]]
+12. [[Wednesday, October 3, 2018 - DNASeq V]]
 13. Monday, October 8, 2018 - TEST 1
-14. Wednesday, October 10, 2018 - Python II
-15. Monday, October 15, 2018 - Python III
-16. Wednesday, October 17, 2018 - Python IV
+14. Wednesday, October 10, 2018 - Python I
+15. Monday, October 15, 2018 - Python II
+16. Wednesday, October 17, 2018 - Python III
 17. [[Monday, October 22, 2018 - RNASeq I]]
 18. Wednesday, October 24, 2018 - RNASeq II
 19. [[Monday, October 29, 2018 - RNASeq III]]
