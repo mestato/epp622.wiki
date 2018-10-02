@@ -105,7 +105,7 @@ grep -c '^>' ./trinity_out_dir_copy/Trinity.fasta
 * Run the software
   
   ```
- bash /lustre/haven/courses/EPP622-2018Fa/transrate-1.0.3/transrate --assembly trinity_out_dir/Trinity.fasta \
+  bash /lustre/haven/courses/EPP622-2018Fa/transrate-1.0.3/transrate --assembly trinity_out_dir/Trinity.fasta \
             --left DRR021342_1.fastq  \
             --right DRR021342_2.fastq > transrate_output
   ```
