@@ -1,6 +1,6 @@
 ## Resources
 
-* [The main documentation for the ACF](http://www.nics.utk.edu/computing-resources/acf)
+**[The main documentation for the ACF](http://www.nics.utk.edu/computing-resources/acf)**
 
 We've already seen a bit of:
  * [Access and Login](http://www.nics.utk.edu/getting-started/access)
