@@ -9,6 +9,8 @@ No more cryptic commands to copy and paste. Its time to start using your new com
 
 2 EC points on a homework if you complete the challenge and get an answer pretty close to what i got.
 
+**An update on the assembly: Please put on the scaffold stats in the spreadsheet!**
+
 ### Software
 
 Abyss has been installed and is located at:
