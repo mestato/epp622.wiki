@@ -142,24 +142,3 @@ The ampersand (&) causes the job to be run in the background so that all the fas
 
 At this point we've moved a bit beyond the level of scripting I teach in this class. But hopefully many of you are now starting to see the power of being able to write scripts and will continue to learn more from classes or on your own!
 
-Lets check out the qsub script I used to do all the kmer assemblies for abyss at once. (You don't have to run this, just a look for fun)
-
-~~~
-#PBS -A ACF-UTK0085
-#PBS -l nodes=1,walltime=2:00:00
-
-cd $PBS_O_WORKDIR
-
-for k in `seq 26 4 68`; do
-	mkdir k$k
-	time /lustre/haven/courses/EPP622-2018Fa/software/abyss-2.1.1/install/bin/abyss-pe \
-	-C k$k \
-	name=ecoli-k$k \
-	k=$k \
-	in='/lustre/haven/courses/EPP622-2018Fa/mstaton1/e_coli_fixed/analysis/2_trimmomatic/DRR021342_1.trimmed.paired.fastq /lustre/haven/courses/EPP622-2018Fa/mstaton1/e_coli_fixed/analysis/2_trimmomatic/DRR021342_2.trimmed.paired.fastq' \
-	>& output_k$k.txt &
-done
-
-wait
-
-~~~
