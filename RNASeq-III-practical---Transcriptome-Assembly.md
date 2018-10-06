@@ -14,7 +14,7 @@ Get raw RNAseq data
 
 ```
 cd raw_data
-cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_assembly/raw_data/DRR021342* .
+cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_III/raw_data/DRR021342* .
 ```
 
 Create soft links within the analysis directory
@@ -90,24 +90,29 @@ The assembled transcripts can be found in
 The trinity assembly will take hours to finish even with very small datasets. We are going to use the results I generated a few days ago.
 
 ```
-cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNAseq_assembly/trinity_assembly/trinity_out_dir ./  ## This copies trinity results
+cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNAseq_lab_III/trinity_assembly/trinity_out_dir ./  ## This copies trinity results
 ```
 
 A quick one line command to check the number of seqeunces in the file
 
 ```
-grep -c '^>' ./trinity_out_dir_copy/Trinity.fasta
+grep -c '^>' ./trinity_out_dir/Trinity.fasta
 ```
 
 ## Assessing quality of assembly with Transrate
 
+```
+cd ..
+mkdir transrate && cd transrate
+```
   
 * Run the software
   
   ```
-  bash /lustre/haven/courses/EPP622-2018Fa/transrate-1.0.3/transrate --assembly trinity_out_dir/Trinity.fasta \
-            --left DRR021342_1.fastq  \
-            --right DRR021342_2.fastq > transrate_output
+  bash /lustre/haven/courses/EPP622-2018Fa/transrate-1.0.3/transrate --assembly \
+  ../trinity_assembly/trinity_out_dir/Trinity.fasta \
+            --left ../raw_data/DRR021342_1.fastq  \
+            --right ../raw_data/DRR021342_2.fastq > transrate_output
   ```
   
 * Results
@@ -127,3 +132,25 @@ grep -c '^>' ./trinity_out_dir_copy/Trinity.fasta
   ```
 
 * [More transrate metrics description](http://hibberdlab.com/transrate/metrics.html)
+
+## Assessing completeness of assembly by BUSCO
+
+```
+cd RNAseq_lab_III
+mkdir BUSCO && cd BUSCO
+```
+
+__Download Proteobacteria orthologs database__
+
+```
+wget https://busco.ezlab.org/datasets/proteobacteria_odb9.tar.gz
+tar -xzf  *.gz
+ln -s ../trinity_assembly/trinity_out_dir/Trinity.fasta
+```
+
+__Run the BUSCO software__
+
+```
+/lustre/haven/courses/EPP622-2018Fa/busco-3.0.2/bin/run_busco -i Trinity.fasta -l proteobacteria_odb9 -m genome -o busco-results
+```
+
