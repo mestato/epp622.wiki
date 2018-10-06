@@ -154,3 +154,8 @@ __Run the BUSCO software__
 /lustre/haven/courses/EPP622-2018Fa/busco-3.0.2/bin/run_busco -i Trinity.fasta -l proteobacteria_odb9 -m genome -o busco-results
 ```
 
+```
+cat run_busco-results/short_summary_busco-results.txt
+```
+
+
