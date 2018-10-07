@@ -109,17 +109,19 @@ mkdir transrate && cd transrate
 * Run the software
   
   ```
-  bash /lustre/haven/courses/EPP622-2018Fa/transrate-1.0.3/transrate --assembly \
+  source activate salmon
+  /lustre/haven/courses/EPP622-2018Fa/softwares/transrate-1.0.3/transrate --assembly \
   ../trinity_assembly/trinity_out_dir/Trinity.fasta \
-            --left ../raw_data/DRR021342_1.fastq  \
-            --right ../raw_data/DRR021342_2.fastq > transrate_output
+  --left ../raw_data/DRR021342_1.fastq  \
+  --right ../raw_data/DRR021342_2.fastq \
+  --loglevel debug
+           
   ```
   
 * Results
 
   ```
-  cd transrate_output
-  cat assemblies.csv
+  cd transrate_results
   ```
   
 * Modify results to make it more readable
@@ -131,7 +133,7 @@ mkdir transrate && cd transrate
   paste field_name.txt field_value.txt | column -s $'\t' -t
   ```
 
-* [More transrate metrics description](http://hibberdlab.com/transrate/metrics.html)
+* [More transrate metrics description](http://hibberdlab.com/transrate/metrics.html#read-mapping-metrics)
 
 ## Assessing completeness of assembly by BUSCO
 
