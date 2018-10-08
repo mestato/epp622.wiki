@@ -5,7 +5,8 @@ Option 1: Use your own sorted bam files from last lab (from STAR mapping).
 Option 2: Create soft-links from the folder of sorted bam files to your home directory.
 
 ```
-cd ~
+cd /lustre/haven/courses/EPP622-2018Fa/$USER
+mkdir RNASeq_lab_II && cd RNASeq_lab_II
 mkdir htseq && cd htseq
 ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_II/analysis/alignment_bam_output
 ```
