@@ -102,7 +102,7 @@ grep -c '^>' ./trinity_out_dir/Trinity.fasta
 ## Assessing quality of assembly with Transrate
 
 ```
-cd ..
+cd ../
 mkdir transrate && cd transrate
 ```
   
@@ -138,7 +138,7 @@ mkdir transrate && cd transrate
 ## Assessing completeness of assembly by BUSCO
 
 ```
-cd RNAseq_lab_III
+cd ../../
 mkdir BUSCO && cd BUSCO
 ```
 
