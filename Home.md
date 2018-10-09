@@ -28,7 +28,7 @@ The purpose of this site is to provide a resource for students and instructors p
 12. [[Wednesday, October 3, 2018 - DNASeq V]]
     * [Video](https://youtu.be/8vBD_ESZCn0)
 13. Monday, October 8, 2018 - TEST 1
-14. Wednesday, October 10, 2018 - Python Intro & Python I Practical
+14. [[Wednesday, October 10, 2018 - Python Intro & Python I Practical]]
 15. Monday, October 15, 2018 - Python II
 16. Wednesday, October 17, 2018 - Python III
 17. Monday, October 22, 2018 - Version Control & Python IV
