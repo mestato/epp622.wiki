@@ -86,6 +86,15 @@ Get an interactive session
 ```
 qsub -I -A ACF-UTK0085 -q debug -l nodes=1,ppn:1
 ```
+
+Load dependencies
+
+```
+module load jellyfish
+module load bowtie2
+module load samtools
+```
+
 Run the assembler
 
 ```
