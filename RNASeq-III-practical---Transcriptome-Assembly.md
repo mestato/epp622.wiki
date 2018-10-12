@@ -6,12 +6,30 @@ mkdir private-modules && cd private-modules
 module load anaconda3
 ```
 
-From your local computer open [anaconda cloud](https://anaconda.org/bioconda/), and search `salmon`
+From your local computer open [anaconda cloud](https://anaconda.org/bioconda/), and search `salmon`, `numpy`, and `busco`
+
+* Installing `salmon`
 
 ```
 conda create --name salmon-0.11.3
 cd salmon-0.11.3
 conda install -c bioconda salmon
+```
+
+* Installing `numpy`
+
+```
+conda create --name numpy-1.15.2
+source activate numpy-1.15.2
+conda install -c anaconda numpy
+```
+
+* Installing `busco`
+
+```
+conda create --name busco-3.0.2
+source activate busco-3.0.2
+conda install -c bioconda busco
 ```
 
 ### Working directories
@@ -93,6 +111,7 @@ Load dependencies
 module load jellyfish
 module load bowtie2
 module load samtools
+source activate numpy-1.15.2
 ```
 
 Run the assembler
@@ -145,7 +164,7 @@ mkdir transrate && cd transrate
 * Run the software
   
   ```
-  source activate salmon
+  source activate salmon-0.11.3
 
   /lustre/haven/courses/EPP622-2018Fa/softwares/transrate-1.0.3/transrate --assembly \
   ../trinity_assembly/trinity_out_dir/Trinity.fasta \
@@ -190,7 +209,7 @@ ln -s ../trinity_assembly/trinity_out_dir/Trinity.fasta
 __Run the BUSCO software__
 
 ```
-module load busco
+source activate busco-3.0.2
 
 run_busco -i Trinity.fasta -l proteobacteria_odb9 -m genome -o busco-results
 ```
