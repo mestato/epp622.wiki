@@ -1,9 +1,25 @@
+## Install softwares through Anaconda
+
+```
+cd ~
+mkdir private-modules && cd private-modules
+module load anaconda3
+```
+
+From your local computer open [anaconda cloud](https://anaconda.org/bioconda/), and search `salmon`
+
+```
+conda create --name salmon-0.11.3
+cd salmon-0.11.3
+conda install -c bioconda salmon
+```
+
 ### Working directories
 
 Create some directories for our analysis
 
 ```
-cd ~
+cd /lustre/haven/courses/EPP622-2018Fa/$USER
 mkdir RNASeq_lab_III
 cd RNASeq_lab_III
 mkdir raw_data
@@ -30,7 +46,7 @@ ln -s ../raw_data/* .
 * There are a number of required parameters
   
   ```
-  --seqType <string>  :type of reads: ( fa, or fq )
+  --seqType <string>  :type of reads: (fa, or fq)
   --max_memory <string>  :suggested max memory to use by Trinity where limiting can be enabled.
   ```
 
@@ -54,19 +70,28 @@ ln -s ../raw_data/* .
   --SS_lib_type <string>  :Strand-specific RNA-Seq read orientation.
   --min_contig_length <int>  :minimum assembled contig length to report
   --CPU <int>  :number of CPUs to use, default: 2
-  --jaccard_clip high gene density, potential UTR overlap
+  --jaccard_clip :high gene density, potential UTR overlap
+  --trimmomatic :perform quality trimming of inputted fastq file
   ```
 
-Now we have figured out all our parameters, so lets run the assembly software. 
+    Default string of `--trimmomatic` parameter is `"ILLUMINACLIP:$TRIMMOMATIC_DIR/adapters/TruSeq3-PE.fa:2:30:10 SLIDINGWINDOW:4:5 LEADING:5 TRAILING:5 MINLEN:25"`
+
+
+* More parameters in: `Trinity --show_full_usage_info`
+
+
+Now we have figured out the parameters, we can run the assembly software. But since, it takes long time to be completed, let's use the assembly I obtained few days ago. The command is also shown below.
 
 Get an interactive session
 ```
-qsub -I -A ACF-UTK0085 -q debug -l nodes=1
+qsub -I -A ACF-UTK0085 -q debug -l nodes=1,ppn:1
 ```
 Run the assembler
 
 ```
-/lustre/haven/courses/EPP622-2018Fa/Trinity-2.8.4/bin/Trinity \
+module load trinity
+
+Trinity \
  --seqType fq \
  --max_memory 6G \
  --left DRR021342_1.fastq \
@@ -75,6 +100,8 @@ Run the assembler
  --CPU 1 \
  --min_contig_length 50 \
  --jaccard_clip
+ --no_salmon
+ --trimmomatic
 ```
 
 ### Results
@@ -110,6 +137,7 @@ mkdir transrate && cd transrate
   
   ```
   source activate salmon
+
   /lustre/haven/courses/EPP622-2018Fa/softwares/transrate-1.0.3/transrate --assembly \
   ../trinity_assembly/trinity_out_dir/Trinity.fasta \
   --left ../raw_data/DRR021342_1.fastq  \
@@ -153,7 +181,9 @@ ln -s ../trinity_assembly/trinity_out_dir/Trinity.fasta
 __Run the BUSCO software__
 
 ```
-/lustre/haven/courses/EPP622-2018Fa/busco-3.0.2/bin/run_busco -i Trinity.fasta -l proteobacteria_odb9 -m genome -o busco-results
+module load busco
+
+run_busco -i Trinity.fasta -l proteobacteria_odb9 -m genome -o busco-results
 ```
 
 ```
