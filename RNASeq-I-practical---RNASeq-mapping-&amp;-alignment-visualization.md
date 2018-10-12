@@ -34,7 +34,7 @@ gunzip *gz ## uncompress all .gz files in your current directory
 
 ## Let's get an interactive session for our work
 
-    qsub -I -A ACF-UTK0085 -q debug -l nodes=1
+    qsub -I -A ACF-UTK0085 -q debug -l nodes=1:ppn=1
 
 ### Run STAR
 
