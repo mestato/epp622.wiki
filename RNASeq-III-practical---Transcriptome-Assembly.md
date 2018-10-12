@@ -12,8 +12,9 @@ From your local computer open [anaconda cloud](https://anaconda.org/bioconda/), 
 
 ```
 conda create --name salmon-0.11.3
-cd salmon-0.11.3
+source activate salmon-0.11.3
 conda install -c bioconda salmon
+source deactivate
 ```
 
 * Installing `numpy`
@@ -22,6 +23,7 @@ conda install -c bioconda salmon
 conda create --name numpy-1.15.2
 source activate numpy-1.15.2
 conda install -c anaconda numpy
+source deactivate
 ```
 
 * Installing `busco`
@@ -30,6 +32,7 @@ conda install -c anaconda numpy
 conda create --name busco-3.0.2
 source activate busco-3.0.2
 conda install -c bioconda busco
+source deactivate
 ```
 
 ### Working directories
@@ -164,6 +167,7 @@ mkdir transrate && cd transrate
 * Run the software
   
   ```
+  source deactivate
   source activate salmon-0.11.3
 
   /lustre/haven/courses/EPP622-2018Fa/softwares/transrate-1.0.3/transrate --assembly \
@@ -209,6 +213,7 @@ ln -s ../trinity_assembly/trinity_out_dir/Trinity.fasta
 __Run the BUSCO software__
 
 ```
+source deactivate
 source activate busco-3.0.2
 
 run_busco -i Trinity.fasta -l proteobacteria_odb9 -m genome -o busco-results
