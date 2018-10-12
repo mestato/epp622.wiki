@@ -16,7 +16,7 @@ ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_II/analysis/alignment_
 Get an interactive session first:
 
 ```
-qsub -I -A ACF-UTK0085 -q debug -l nodes=1
+qsub -I -A ACF-UTK0085 -q debug -l nodes=1:ppn=1
 ```
 
 ### Write a script to automatically extract counts from all sorted bam files
