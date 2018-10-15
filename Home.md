@@ -31,6 +31,7 @@ The purpose of this site is to provide a resource for students and instructors p
 14. [[Wednesday, October 10, 2018 - Python Intro & Python I Practical]]
     * [Video](https://youtu.be/C4HtogcFgPU)
 15. [[Monday, October 15, 2018 - Python II]]
+    * [Video](https://youtu.be/Wer4MStpqyI)
 16. Wednesday, October 17, 2018 - Python III
 17. Monday, October 22, 2018 - Version Control & Python IV
 18. [[Wednesday, October 24, 2018 - RNASeq I]]
