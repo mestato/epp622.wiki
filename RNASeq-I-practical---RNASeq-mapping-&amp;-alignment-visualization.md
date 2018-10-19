@@ -3,32 +3,29 @@
 ### Set up data directory
 
 ```
-cd ~ 
+cd /lustre/haven/courses/EPP622-2018Fa/$USER
 mkdir RNASeq_lab_I
 cd RNASeq_lab_I && mkdir raw_data
 ```
 
-### Reference genome
+### Get reference genome
 
 ```
-cd ~/RNASeq_lab_I/raw_data
 wget ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thaliana/dna/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa.gz
 ```
-### Genome annotation
+### Get genome annotation
 
 ```
-cd ~/RNASeq_lab_I/raw_data
 wget ftp://ftp.ensemblgenomes.org/pub/release-28/plants/gtf/arabidopsis_thaliana/Arabidopsis_thaliana.TAIR10.28.gtf.gz
 gunzip *gz ## uncompress all .gz files in your current directory
 ```
 
-### Raw reads
+### Get raw reads
 
   * RAN sequences from 4 phenotypes of A. thaliana under 4 different stress treatment. [https://www.ebi.ac.uk/ena/data/view/PRJDB2508](https://www.ebi.ac.uk/ena/data/view/PRJDB2508)
   * Phenotype and Stress Info: [https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv)
 
     ```
-    cd ~/RNASeq_lab_I/raw_data
     ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_raw_data ## create a softlink from the directory containing all 16 raw reads
     ```
 
