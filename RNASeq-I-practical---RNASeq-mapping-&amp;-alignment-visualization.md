@@ -26,7 +26,7 @@ gunzip *gz ## uncompress all .gz files in your current directory
   * Phenotype and Stress Info: [https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv)
 
     ```
-    ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_raw_data ## create a softlink from the directory containing all 16 raw reads
+    ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_I/raw_data ## create a softlink from the directory containing all 16 raw reads
     ```
 
 ## Let's get an interactive session for our work
@@ -37,7 +37,7 @@ gunzip *gz ## uncompress all .gz files in your current directory
 
 ```
 module load star
-cd ~/RNASeq_lab_I
+cd ..
 mkdir analysis 
 mkdir alignment_STAR && cd alignment_STAR
 mkdir genomeDir
@@ -66,20 +66,20 @@ mkdir genomeDir
         * Read 1: 
         
            ```
-           head -2 ../../raw_data/RNASeq_raw_data/DRR016140_1.fastq | awk "{print length}" | tail -2
+           head -2 ../../raw_data/DRR016140_1.fastq | awk "{print length}" | tail -2
            ```
            
         * Read 2: 
         
           ```
-          head -2 ../../raw_data/RNASeq_raw_data/DRR016140_2.fastq | awk "{print length}" | tail -2
+          head -2 ../../raw_data/DRR016140_2.fastq | awk "{print length}" | tail -2
           ```
 
 2. __Align the reads__
 
    We have 16 pairs of reads file. We can use a for loop to get the job done, instead of running the command 16 times. But, since it takes long time, let's use one of the reads `DRR016140` in alignment.
         
-        cd ~/RNASeq_lab_I/analysis/alignment_STAR   ## make sure you are in the right directory
+        ## make sure you are in the right directory (/RNASeq_lab_I/analysis/alignment_STAR)
         mkdir alignment_output   ## create a directory to store the alignment output files
         
 
@@ -87,7 +87,7 @@ mkdir genomeDir
 
           STAR \
           --genomeDir genomeDir \
-          --readFilesIn ../../raw_data/RNASeq_raw_data/DRR016140_1.fastq ../../raw_data/RNASeq_raw_data/DRR016140_2.fastq \
+          --readFilesIn ../../raw_data/DRR016140_1.fastq ../../raw_data/DRR016140_2.fastq \
           --outFileNamePrefix alignment_output/_  \
           --outSAMtype BAM SortedByCoordinate     \
           --runThreadN 1
@@ -103,7 +103,7 @@ mkdir genomeDir
    * Alignment of all 16 files to the reference genome by loop command:
         
         ```
-        for i1 in `ls /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_raw_data/*_1.fastq`
+        for i1 in `ls /lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_I/raw_data/*_1.fastq`
 
         do
 
@@ -136,9 +136,10 @@ mkdir genomeDir
 ## Use `.bam` file for alignment visualization
 
 ```
-cd ~/RNASeq_lab_I/analysis/alignment_STAR/alignment_output
+cd alignment_output
 
-/lustre/haven/courses/EPP622-2018Fa/software/samtools-1.9/bin/samtools index \
+module load samtools
+samtools index \
 DRR016140_Aligned.sortedByCoord.out.bam
 ```
 This creates an index file, which ends in `.bai` (**ba**m **i**ndex).
