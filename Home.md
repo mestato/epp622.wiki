@@ -38,7 +38,7 @@ The purpose of this site is to provide a resource for students and instructors p
 18. [[Wednesday, October 24, 2018 - RNASeq I]]
 19. [[Monday, October 29, 2018 - RNASeq II]]
 20. [[Wednesday, October 31, 2018 - RNASeq III]] 
-21. Monday, November 5, 2018 - Guest Lecture
+21. Monday, November 5, 2018 - Guest Lecture - **Project Proposal Due!**
 22. Wednesday, November 7, 2018 - Guest Lecture
 23. Monday, November 12, 2018 - Test 2
 24. Wednesday, November 14, 2018 - Work on Project
