@@ -88,7 +88,7 @@ mkdir genomeDir
           STAR \
           --genomeDir genomeDir \
           --readFilesIn ../../raw_data/DRR016140_1.fastq ../../raw_data/DRR016140_2.fastq \
-          --outFileNamePrefix alignment_output/_  \
+          --outFileNamePrefix alignment_output/DRR016140_  \
           --outSAMtype BAM SortedByCoordinate     \
           --runThreadN 1
        
@@ -130,7 +130,7 @@ mkdir genomeDir
   * This file `.Log.final.out` holds the actual alignment information for each read
 
        ```
-       cat alignment_output/DRR016140.Log.final.out
+       cat alignment_output/DRR016140_Log.final.out
        ```
 
 ## Use `.bam` file for alignment visualization
