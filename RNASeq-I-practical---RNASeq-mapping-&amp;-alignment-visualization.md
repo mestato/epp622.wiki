@@ -132,7 +132,7 @@ mkdir genomeDir
 
 ## Obtain alignment info.
 
-  * This file `.Log.final.out` holds the actual alignment information for each read
+  * This file `Log.final.out` holds the actual alignment information for each read
 
        ```
        cat alignment_output/DRR016140_Log.final.out
