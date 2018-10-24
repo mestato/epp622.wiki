@@ -26,9 +26,13 @@ gunzip *gz ## uncompress all .gz files in your current directory
   * RAN sequences from 4 phenotypes of A. thaliana under 4 different stress treatment. [https://www.ebi.ac.uk/ena/data/view/PRJDB2508](https://www.ebi.ac.uk/ena/data/view/PRJDB2508)
   * Phenotype and Stress Info: [https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv](https://github.com/mestato/epp622/blob/master/RNA_labs_data/experimental_info.csv)
 
-    ```
-    ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_I/raw_data ## create a softlink from the directory containing all 16 raw reads
-    ```
+
+### create a softlink from the directory containing one of the paired-end raw reads
+
+
+    ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_I/raw_data/DRR016140_1.fastq 
+    ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_I/raw_data/DRR016140_2.fastq
+
 
 ## Let's get an interactive session for our work
 
