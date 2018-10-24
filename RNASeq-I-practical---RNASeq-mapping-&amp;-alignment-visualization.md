@@ -1,4 +1,4 @@
-## Data preparation (from *Arabidopsis thaliana*)
+## RNASeq Mapping by STAR
 
 ### Set up data directory
 
@@ -9,12 +9,12 @@ cd RNASeq_lab_I && mkdir raw_data
 cd raw_data
 ```
 
-### Get reference genome
+### Get *Arabidopsis thaliana* reference genome
 
 ```
 wget ftp://ftp.ensemblgenomes.org/pub/plants/release-28/fasta/arabidopsis_thaliana/dna/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa.gz
 ```
-### Get genome annotation
+### Get *Arabidopsis thaliana* genome annotation
 
 ```
 wget ftp://ftp.ensemblgenomes.org/pub/release-28/plants/gtf/arabidopsis_thaliana/Arabidopsis_thaliana.TAIR10.28.gtf.gz
