@@ -6,6 +6,7 @@
 cd /lustre/haven/courses/EPP622-2018Fa/$USER
 mkdir RNASeq_lab_I
 cd RNASeq_lab_I && mkdir raw_data
+cd raw_data
 ```
 
 ### Get reference genome
