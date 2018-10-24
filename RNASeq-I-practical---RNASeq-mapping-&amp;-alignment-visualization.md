@@ -43,7 +43,7 @@ gunzip *gz ## uncompress all .gz files in your current directory
 ```
 module load star
 cd ..
-mkdir analysis 
+mkdir analysis && cd analysis 
 mkdir alignment_STAR && cd alignment_STAR
 mkdir genomeDir
 ```
