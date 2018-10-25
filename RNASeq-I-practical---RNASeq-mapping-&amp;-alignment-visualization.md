@@ -56,7 +56,7 @@ mkdir genomeDir
      --genomeFastaFiles ../../raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa  \
      --runThreadN 1      \
      --sjdbGTFfile ../../raw_data/Arabidopsis_thaliana.TAIR10.28.gtf   \
-     --sjdbOverhang 99
+     --sjdbOverhang 101
     ```
     
     * `--runMode genomeGenerate`: run genome indices generation job, default is to run alignment.
