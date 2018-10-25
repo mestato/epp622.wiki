@@ -56,7 +56,7 @@ mkdir genomeDir
      --genomeFastaFiles ../../raw_data/Arabidopsis_thaliana.TAIR10.28.dna.genome.fa  \
      --runThreadN 1      \
      --sjdbGTFfile ../../raw_data/Arabidopsis_thaliana.TAIR10.28.gtf   \
-     --sjdbOverhang 101
+     --sjdbOverhang 99
     ```
     
     * `--runMode genomeGenerate`: run genome indices generation job, default is to run alignment.
@@ -71,13 +71,13 @@ mkdir genomeDir
         * Read 1: 
         
            ```
-           head -2 ../../raw_data/DRR016140_1.fastq | awk "{print length}" | tail -2
+           head -2 ../../raw_data/DRR016140_1.fastq | awk "{print length}" | tail -1
            ```
            
         * Read 2: 
         
           ```
-          head -2 ../../raw_data/DRR016140_2.fastq | awk "{print length}" | tail -2
+          head -2 ../../raw_data/DRR016140_2.fastq | awk "{print length}" | tail -1
           ```
 
 2. __Align the reads__
