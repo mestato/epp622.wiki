@@ -37,6 +37,8 @@ The purpose of this site is to provide a resource for students and instructors p
 17. [[Monday, October 22, 2018 - Python IV]]
     * [Video](https://youtu.be/eX659BuPfIs)
 18. [[Wednesday, October 24, 2018 - RNASeq I]]
+    * [Video of lecture](https://youtu.be/y75OJM970I8)
+    * [Video of lab](https://youtu.be/nXRfyb3rG0A)
 19. [[Monday, October 29, 2018 - RNASeq II]]
 20. [[Wednesday, October 31, 2018 - RNASeq III]] 
 21. Monday, November 5, 2018 - Guest Lecture - **Project Proposal Due!**
