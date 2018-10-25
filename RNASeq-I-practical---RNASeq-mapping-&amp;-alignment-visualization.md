@@ -82,10 +82,11 @@ mkdir genomeDir
 
 2. __Align the reads__
 
-   We have 16 pairs of reads file. We can use a for loop to get the job done, instead of running the command 16 times. But, since it takes long time, let's use one of the reads `DRR016140` in alignment.
+We have 16 pairs of reads file. We can use a for loop to get the job done, instead of running the command 16 times. But, since it takes long time, let's use one of the reads `DRR016140` in alignment.
         
-        ## make sure you are in the right directory (/RNASeq_lab_I/analysis/alignment_STAR)
-        mkdir alignment_output   ## create a directory to store the alignment output files
+   Make sure you are in the right directory (`/RNASeq_lab_I/analysis/alignment_STAR`) and then create a directory to store the alignment output files:
+
+          mkdir alignment_output   
         
 
    * STAR alignment for one paired read
