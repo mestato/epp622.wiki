@@ -139,6 +139,14 @@ We have 16 pairs of reads file. We can use a for loop to get the job done, inste
        cat alignment_output/DRR016140_Log.final.out
        ```
 
+### If you couldn't get the analysis done, just copy the results to your directory.
+
+```
+cp /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016140_Aligned.sortedByCoord.out.bam .
+
+cp /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016140.Log.final.out .
+```
+
 ## Use `.bam` file for alignment visualization
 
 ```
