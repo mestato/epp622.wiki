@@ -80,16 +80,16 @@ chmod u+x count_reads.sh
 ./count_reads.sh
 ```
 
-Since, for each bam file a range of 30-60 min is required to process the count reads, first copy the result I obtained a few days ago to your directory.
+Since, for each bam file a range of 30-60 min is required to process the count reads, first copy all 16 results I obtained a few days ago to your directory.
 
 ```
-cp /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/two2/DRR016140.counts.txt .
+cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/2nd_sec/htseq_counts/ .
 ```
 
-Then, transfer the `.txt` file to your local computer
+Then, transfer all `.txt` files to your local computer
 
 ```
-scp yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_II/htseq/DRR016140.counts.txt .
+scp -r yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_II/htseq/htseq_counts/ .
 ```
 
 ## Differential gene expression through R envionment
@@ -111,7 +111,7 @@ library("DESeq2")
 
 ```
 # Change working directory to the folder of read counts
-setwd ("~/Desktop/htseq_read_counts")     
+setwd ("~/Desktop/htseq_counts")     
 
 # Get file names
 fileName <- list.files(path = ".", pattern = "*.txt")
