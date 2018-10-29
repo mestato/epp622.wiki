@@ -45,6 +45,34 @@ htseq-count --format=bam \
 > DRR016140_counts.txt
 ```
 
+### To extract counts from one sorted bam file through job submission to ACF
+
+```
+nano htseq_count.qsh
+```
+
+```
+#PBS -A ACF-UTK0085
+#PBS -l nodes=1,walltime=1:00:00
+
+cd $PBS_O_WORKDIR
+
+module load htseq
+
+htseq-count --format=bam \
+--order=pos \
+--stranded=no \
+--type=gene \
+--idattr=gene_id \
+../../RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016140_Aligned.sortedByCoord.out.bam \
+../../RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.gtf \
+> DRR016140_counts.txt
+```
+
+```
+chmod x+u htseq_count.qsh
+qsub htseq_count.qsh
+```
 
 ### To extract counts from all 16 sorted bam files
 
