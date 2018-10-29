@@ -180,19 +180,19 @@ All the output files are placed into a directory named `trinity_out_dir`
 The assembled transcripts can be found in
 
 ```
-  ./trinity_out_dir/Trinity.fasta
+  /trinity_out_dir/Trinity.fasta
 ```
 
 The trinity assembly will take hours to finish even with very small datasets. We are going to use the results I generated a few days ago.
 
 ```
-cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNAseq_lab_III/trinity_assembly/trinity_out_dir ./  ## This copies trinity results
+cp /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/3rd_sec/Trinity-copy.fasta . ## This copies trinity results
 ```
 
 A quick one line command to check the number of seqeunces in the file
 
 ```
-grep -c '^>' ./trinity_out_dir/Trinity.fasta
+grep -c '^>' Trinity-copy.fasta
 ```
 
 ## Assessing quality of assembly with Transrate
