@@ -130,8 +130,8 @@ Trinity \
  --SS_lib_type FR \
  --CPU 1 \
  --min_contig_length 50 \
- --jaccard_clip
- --no_salmon
+ --jaccard_clip \
+ --no_salmon \
  --trimmomatic
 ```
 
@@ -163,8 +163,8 @@ Trinity \
  --SS_lib_type FR \
  --CPU 2 \
  --min_contig_length 50 \
- --jaccard_clip
- --no_salmon
+ --jaccard_clip \
+ --no_salmon \
  --trimmomatic
 ```
 
