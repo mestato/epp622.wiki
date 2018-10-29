@@ -206,7 +206,7 @@ mkdir transrate && cd transrate
   
   ```
   source deactivate
-  source activate salmon-0.11.3
+  source activate salmon
 
   /lustre/haven/courses/EPP622-2018Fa/softwares/transrate-1.0.3/transrate --assembly \
   ../trinity_assembly/Trinity-copy.fasta \
@@ -252,7 +252,7 @@ __Run the BUSCO software__
 
 ```
 source deactivate
-source activate busco-3.0.2
+source activate busco
 
 run_busco -i Trinity.fasta -l proteobacteria_odb9 -m genome -o busco-results
 ```
