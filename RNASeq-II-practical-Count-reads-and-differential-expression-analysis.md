@@ -27,7 +27,7 @@ qsub -I -A ACF-UTK0085 -q debug -l nodes=1
   * `--order`: sorting order of alignment_file
   * `--stranded`: whether the data is from a strand-specific assay
   * `--type`: feature type (3rd column in GFF file) to be used
-  * `----idattr`: GFF attribute to be used as feature ID
+  * `--idattr`: GFF attribute to be used as feature ID
 
 
 ### To extract counts from one sorted bam file
