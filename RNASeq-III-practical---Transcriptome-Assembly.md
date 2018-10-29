@@ -1,8 +1,7 @@
 ## Install softwares through Anaconda
 
 ```
-cd ~
-mkdir private-modules && cd private-modules
+cd /lustre/haven/courses/EPP622-2018Fa/$USER
 module load anaconda3
 ```
 
@@ -11,8 +10,8 @@ From your local computer open [anaconda cloud](https://anaconda.org/bioconda/), 
 * Installing `salmon`
 
 ```
-conda create --name salmon-0.11.3
-source activate salmon-0.11.3
+conda create --name salmon
+source activate salmon
 conda install -c bioconda salmon
 source deactivate
 ```
@@ -20,8 +19,8 @@ source deactivate
 * Installing `numpy`
 
 ```
-conda create --name numpy-1.15.2
-source activate numpy-1.15.2
+conda create --name numpy
+source activate numpy
 conda install -c anaconda numpy
 source deactivate
 ```
@@ -29,8 +28,8 @@ source deactivate
 * Installing `busco`
 
 ```
-conda create --name busco-3.0.2
-source activate busco-3.0.2
+conda create --name busco
+source activate busco
 conda install -c bioconda busco
 source deactivate
 ```
@@ -47,18 +46,19 @@ mkdir raw_data
 mkdir trinity_assembly
 ```
 
-Get raw RNAseq data
+Get raw data
 
 ```
 cd raw_data
-cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_III/raw_data/DRR021342* .
+cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/3rd_sec/DRR021342* .
 ```
 
 Create soft links within the analysis directory
 
 ```
 cd ../trinity_assembly/
-ln -s ../raw_data/* .
+ln -s ../raw_data/DRR021342_1.fastq
+ln -s ../raw_data/DRR021342_2.fastq
 ```
 
 
@@ -114,7 +114,7 @@ Load dependencies
 module load jellyfish
 module load bowtie2
 module load samtools
-source activate numpy-1.15.2
+source activate numpy
 ```
 
 Run the assembler
@@ -133,6 +133,44 @@ Trinity \
  --jaccard_clip
  --no_salmon
  --trimmomatic
+```
+
+### Run trinity through job submission to ACF
+
+```
+nano trinity_assembly.qsh
+```
+
+```
+#PBS -S /bin/bash
+#PBS -j oe
+#PBS -A ACF-UTK0085
+#PBS -l nodes=1,walltime=4:30:00
+
+cd $PBS_O_WORKDIR
+
+module load jellyfish
+module load bowtie2
+module load samtools
+module load trinity
+source activate numpy
+
+Trinity \
+ --seqType fq \
+ --max_memory 5G \
+ --left DRR021342_1.fastq \
+ --right DRR021342_2.fastq  \
+ --SS_lib_type FR \
+ --CPU 2 \
+ --min_contig_length 50 \
+ --jaccard_clip
+ --no_salmon
+ --trimmomatic
+```
+
+```
+chmod u+x trinity_assembly.qsh
+qsub trinity_assembly.qsh
 ```
 
 ### Results
