@@ -66,7 +66,7 @@ Log in to ACF:
 
 Qsub to the Debug Queue (the third version!):
 
-`qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1:ppn=1`
+`qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=singleaccount`
 
 ---
 
