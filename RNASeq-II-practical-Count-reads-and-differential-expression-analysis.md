@@ -1,14 +1,13 @@
 ## Get sorted bam files
 
-Option 1: Use your own sorted bam files from last lab (from STAR mapping). 
+Option 1: Use your own sorted bam file from last lab (STAR mapping). 
 
-Option 2: Create soft-links from the folder of sorted bam files to your home directory.
+Option 2: [Copy the file to your directory](https://github.com/mestato/epp622/wiki/RNASeq-I-practical---RNASeq-mapping-%26amp%3B-alignment-visualization#if-you-couldnt-get-the-analysis-done-just-copy-the-results-to-your-directory)
 
 ```
 cd /lustre/haven/courses/EPP622-2018Fa/$USER
 mkdir RNASeq_lab_II && cd RNASeq_lab_II
 mkdir htseq && cd htseq
-ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_II/analysis/alignment_bam_output
 ```
 
 ## Count reads using htseq
@@ -16,10 +15,26 @@ ln -s /lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_II/analysis/alignment_
 Get an interactive session first:
 
 ```
-qsub -I -A ACF-UTK0085 -q debug -l nodes=1:ppn=1
+qsub -I -A ACF-UTK0085 -q debug -l nodes=1
 ```
 
-### Write a script to automatically extract counts from all sorted bam files
+### To extract counts from one sorted bam file
+
+```
+module load htseq
+
+htseq-count --format=bam \
+--order=pos \
+--stranded=no \
+--type=gene \
+--idattr=gene_id \
+../../RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016140_Aligned.sortedByCoord.out.bam \
+../../RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.gtf \
+> DRR016140_counts.txt
+```
+
+
+### To extract counts from all 16 sorted bam files
 
 ```
 nano count_reads.sh
@@ -53,10 +68,16 @@ chmod u+x count_reads.sh
 ./count_reads.sh
 ```
 
-Since, for each bam file a range of 30-60 min is required to process the count reads, copy the results I obtained a few days ago to your local computer.
+Since, for each bam file a range of 30-60 min is required to process the count reads, first copy the result I obtained a few days ago to your directory.
 
 ```
-scp -r yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/nsoltan1/RNASeq_lab_II/analysis/htseq_read_counts .
+cp /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/two2/DRR016140.counts.txt .
+```
+
+Then, transfer the `.txt` file to your local computer
+
+```
+scp yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_II/htseq/DRR016140.counts.txt .
 ```
 
 ## Differential gene expression through R envionment
