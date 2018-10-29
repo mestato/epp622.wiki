@@ -209,7 +209,7 @@ mkdir transrate && cd transrate
   source activate salmon-0.11.3
 
   /lustre/haven/courses/EPP622-2018Fa/softwares/transrate-1.0.3/transrate --assembly \
-  ../trinity_assembly/trinity_out_dir/Trinity.fasta \
+  ../trinity_assembly/Trinity-copy.fasta \
   --left ../raw_data/DRR021342_1.fastq  \
   --right ../raw_data/DRR021342_2.fastq \
   --loglevel debug
@@ -245,7 +245,7 @@ __Download Proteobacteria orthologs database__
 ```
 wget https://busco.ezlab.org/datasets/proteobacteria_odb9.tar.gz
 tar -xzf  *.gz
-ln -s ../trinity_assembly/trinity_out_dir/Trinity.fasta
+ln -s ../trinity_assembly/Trinity-copy.fasta
 ```
 
 __Run the BUSCO software__
