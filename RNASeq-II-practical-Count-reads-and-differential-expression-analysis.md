@@ -15,7 +15,7 @@ mkdir htseq && cd htseq
 Get an interactive session first:
 
 ```
-qsub -I -A ACF-UTK0085 -q debug -l nodes=1
+qsub -I -A ACF-UTK0085 -q debug -l nodes=1:ppn=1
 ```
 
 ### Required and optional arguments in htseq
@@ -89,7 +89,7 @@ cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/2nd_sec/htseq_counts/
 Then, transfer all `.txt` files to your local computer
 
 ```
-scp -r yourusername@duo.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_II/htseq/htseq_counts/ .
+scp -r yourusername@duo.acf.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_II/htseq/htseq_counts/ .
 ```
 
 ## Differential gene expression through R envionment
