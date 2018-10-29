@@ -18,6 +18,18 @@ Get an interactive session first:
 qsub -I -A ACF-UTK0085 -q debug -l nodes=1
 ```
 
+### Required and optional arguments in htseq
+
+* Required: `htseq-count [options] alignment_file gff_file`
+
+* Options: 
+  * `--format`: type of alignment file data
+  * `--order`: sorting order of alignment_file
+  * `--stranded`: whether the data is from a strand-specific assay
+  * `--type`: feature type (3rd column in GFF file) to be used
+  * `----idattr`: GFF attribute to be used as feature ID
+
+
 ### To extract counts from one sorted bam file
 
 ```
