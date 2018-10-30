@@ -12,6 +12,8 @@ Tools -> Run igvtools -> change command section to `sort` -> browse your annotat
 
 File -> Load from File -> Arabidopsis_thaliana.TAIR10.28.sorted.gtf
 
+  * If a window appeared, click on `Go`
+
 ### Load bam file
 
 File -> Load from File -> DRR016140_Aligned.sortedByCoord.out.bam
