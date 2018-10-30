@@ -40,6 +40,7 @@ The purpose of this site is to provide a resource for students and instructors p
     * [Video of lecture](https://youtu.be/y75OJM970I8)
     * [Video of lab](https://youtu.be/nXRfyb3rG0A)
     * [[RNASeq I Qsub script]] - if you need to generate the files from the lab
+    * [[Instruction of alignment visualization by IGV]]
 19. [[Monday, October 29, 2018 - RNASeq II]]
 20. [[Wednesday, October 31, 2018 - RNASeq III]] 
 21. Monday, November 5, 2018 - Guest Lecture - **Project Proposal Due!**
