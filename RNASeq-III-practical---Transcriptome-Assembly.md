@@ -254,7 +254,7 @@ __Run the BUSCO software__
 source deactivate
 source activate busco
 
-run_busco -i Trinity.fasta -l proteobacteria_odb9 -m genome -o busco-results
+run_busco -i Trinity-copy.fasta -l proteobacteria_odb9 -m genome -o busco-results
 ```
 
 ```
