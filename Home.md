@@ -37,11 +37,13 @@ The purpose of this site is to provide a resource for students and instructors p
 17. [[Monday, October 22, 2018 - Python IV]]
     * [Video](https://youtu.be/eX659BuPfIs)
 18. [[Wednesday, October 24, 2018 - RNASeq I]]
-    * [Video of lecture](https://youtu.be/y75OJM970I8)
+    * [Video of lecture](https://youtu.be/cAIEe8j_FWI) **Fixed link**
     * [Video of lab](https://youtu.be/nXRfyb3rG0A)
     * [[RNASeq I Qsub script]] - if you need to generate the files from the lab
     * [[Instruction of alignment visualization by IGV]]
 19. [[Monday, October 29, 2018 - RNASeq II]]
+    * [Video of lecture](https://youtu.be/cQ4w6i1n3NQ)
+    * [Video of lab](https://youtu.be/HPuhUP2F6Xo)
 20. [[Wednesday, October 31, 2018 - RNASeq III]] 
 21. Monday, November 5, 2018 - Guest Lecture - **Project Proposal Due!**
 22. Wednesday, November 7, 2018 - Guest Lecture
