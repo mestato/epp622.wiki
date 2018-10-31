@@ -149,6 +149,7 @@ nano trinity_assembly.qsh
 
 cd $PBS_O_WORKDIR
 
+module load anaconda3
 module load jellyfish
 module load bowtie2
 module load samtools
