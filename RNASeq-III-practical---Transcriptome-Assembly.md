@@ -207,6 +207,7 @@ mkdir transrate && cd transrate
   ```
   source deactivate
   source activate salmon
+  module load transrate
 
   transrate --assembly \
   ../trinity_assembly/Trinity-copy.fasta \
