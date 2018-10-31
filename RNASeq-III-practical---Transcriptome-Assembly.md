@@ -208,7 +208,7 @@ mkdir transrate && cd transrate
   source deactivate
   source activate salmon
 
-  /lustre/haven/courses/EPP622-2018Fa/softwares/transrate-1.0.3/transrate --assembly \
+  transrate --assembly \
   ../trinity_assembly/Trinity-copy.fasta \
   --left ../raw_data/DRR021342_1.fastq  \
   --right ../raw_data/DRR021342_2.fastq \
