@@ -50,7 +50,7 @@ Get raw data
 
 ```
 cd raw_data
-cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/3rd_sec/DRR021342* .
+cp /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/3rd_sec/*.fastq .
 ```
 
 Create soft links within the analysis directory
