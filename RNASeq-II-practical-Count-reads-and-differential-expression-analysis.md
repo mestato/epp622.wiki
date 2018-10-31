@@ -114,7 +114,7 @@ Since, for each bam file a range of 30-60 min is required to process the count r
 cp -r /lustre/haven/courses/EPP622-2018Fa/nsoltan1/rna_seq/2nd_sec/htseq_counts/ .
 ```
 
-Then, transfer all `.txt` files to your local computer
+Then, transfer all `.txt` files to desktop of your local computer
 
 ```
 scp -r yourusername@duo.acf.tennessee.edu:/lustre/haven/courses/EPP622-2018Fa/$USER/RNASeq_lab_II/htseq/htseq_counts/ .
