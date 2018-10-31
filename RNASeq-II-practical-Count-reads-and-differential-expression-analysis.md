@@ -177,6 +177,10 @@ dds <- DESeq(dds)
 #### Results
 
 ```
+res <- results(dds)
+res
+```
+```
 log2 fold change (MLE): treatment saline vs control 
 Wald test p-value: treatment saline vs control 
 DataFrame with 25861 rows and 6 columns
