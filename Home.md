@@ -45,7 +45,7 @@ The purpose of this site is to provide a resource for students and instructors p
     * [Video of lecture](https://youtu.be/cQ4w6i1n3NQ)
     * [Video of lab](https://youtu.be/HPuhUP2F6Xo)
 20. [[Wednesday, October 31, 2018 - RNASeq III]] 
-21. Monday, November 5, 2018 - Guest Lecture - **Project Proposal Due!**
+21. [[Monday, November 5, 2018]] - Guest Lecture - **Project Proposal Due!**
 22. Wednesday, November 7, 2018 - Guest Lecture
 23. Monday, November 12, 2018 - Test 2
 24. Wednesday, November 14, 2018 - Work on Project
