@@ -69,10 +69,6 @@ print(mystring[0:6])
 * What is meant by transcript level quantification (vs gene level quantification?)
 * What is BUSCO?
 
-## Lesson 21
+## Lesson 21 & 22 (Dr. Olukolu)
 
-* Coming soon
-
-## Lesson 22
-
-* Coming soon
+* Please review slides and other materials from class.
