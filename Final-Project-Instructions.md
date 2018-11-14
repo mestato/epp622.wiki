@@ -109,37 +109,37 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 
 * 2:30 Piacquadio
 * 2:42 Hu X
-* 2:54
-* 3:06
-* 3:18
-* 3:30
-* 3:42
-* 3:54 
+* 2:54 Sultana
+* 3:06 Fitzgerald
+* 3:18 Mishra
+* 3:30 Wyman
+* 3:42 Bennett
+* 3:54 Singh
 * 4:06
-* 4:18 Singh
+* 4:18 
 
 **Monday December 3rd, 2:30-4:30**
-* 2:30
+* 2:30 Brewer
 * 2:42 Furches
-* 2:54
+* 2:54 Huenemann
 * 3:06 Rafie
 * 3:18 Kapoor
 * 3:30 Duan
 * 3:42 Hu, J
 * 3:54 Peters, S
-* 4:06
-* 4:18 Yates, T
+* 4:06 Yates, T
+* 4:18 
 
 **Tuesday December 11th, 2:45-4:45**
 
 * 2:45 Tams
 * 2:57 Peters, T
-* 3:09
-* 3:21
+* 3:09 Bonifer
+* 3:21 Mihelic
 * 3:33 Yao
 * 3:45 Riley
-* 3:57
-* 4:09
-* 4:21
+* 3:57 Hendy
+* 4:09 Niyikiza
+* 4:21 Song
 * 4:33
 
