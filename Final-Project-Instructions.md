@@ -8,16 +8,19 @@ Each student will prepare a final project. This project requires that the studen
 • Providing feedback for other student’s projects – 10 points
 
 ### Grading rubric
-**For one page project proposal **- if I sent you a return email, even if it had questions, you got all the points.
+
+**For the one page project proposal **
+
+If I sent you a return email, even if it had questions about the proposed work, you got all the points.
+
+**For the final written report (30 points)**
+
+**For the code and/or methodology documentation ("lab notebook")**
+
+**For the oral presentation**
 
 
-**For one page project proposal (30 points)**
-
-
-**For code and/or methodology documentation ("lab notebook")**
-
-**For oral presentation**
-
-### Presentation time slots
 
 ### Peer grading process
+
+### Presentation time slots
