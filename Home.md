@@ -6,6 +6,7 @@ The purpose of this site is to provide a resource for students and instructors p
 
 [Syllabus Version 2](https://github.com/mestato/epp622/blob/master/2018/EPP622-2018syllabusv2.pdf) - Two students had conflicts with December 5th, so we'll have the last day of presentations on Dec 11th.
 
+[[Final Project Instructions]] - Posted 11/14/18, the full instructions are here for sure
 
 ## Course Materials
 1. [[Wednesday, August 22nd, 2018 - Introduction/ACF Registration]]
