@@ -82,9 +82,11 @@ Grades will be determined by this rubric:
 
 Your oral presentation may be quite a while in advance of the project due date. If you are not done, please give a presentation based on the project you selected, the planned methods, the work you have accomplished so far, and any difficulties you have encountered. 
 
-* 10 - Excellent - Clear, logical explanation of the project, including brief background, methods, results and conclusions. Eye contact with audience, good use of slides as visuals without reading from them, slides do not contain grammatical errors. Poised, clear voice. Answers questions fully, demonstrates knowledge of subject.
-* 7 - Good - Explanation of the project is mostly understandable, and all sections are present. Occasional eye contact, some but not extensive reading from slides, very few errors on slides. Clear voice. Provides general answers to questions but not necessarily totally thorough.
-* 4 - Poor - Explanation of the project is confusing, sections are missing. Little to no eye contact, reading from slides only. Many errors on slides. Cannot provide answers to questions.
+You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
+
+* 10 - Excellent - Clear, logical explanation of the project, including brief background, methods, results and conclusions. Eye contact with audience, good use of slides as visuals without reading from them, slides do not contain grammatical errors. Poised, clear voice. Answers questions fully, demonstrates knowledge of subject. Good use of time.
+* 7 - Good - Explanation of the project is mostly understandable, and all sections are present. Occasional eye contact, some but not extensive reading from slides, very few errors on slides. Clear voice. Provides general answers to questions but not necessarily totally thorough. Up to 2 minutes too long or too short.
+* 4 - Poor - Explanation of the project is confusing, sections are missing. Little to no eye contact, reading from slides only. Many errors on slides. Cannot provide answers to questions. Well under or over time.
 * 0 - No Points - No presentation given.
 
 
@@ -104,39 +106,40 @@ Your oral presentation may be quite a while in advance of the project due date. 
 ## Presentation time slots
 
 **Wednesday November 28th, 2:30-4:30**
-2:30
-2:42
-2:54
-3:06
-3:18
-3:30
-3:42
-3:54
-4:06
-4:18
+
+* 2:30
+* 2:42
+* 2:54
+* 3:06
+* 3:18
+* 3:30
+* 3:42
+* 3:54
+* 4:06
+* 4:18
 
 **Monday December 3rd, 2:30-4:30**
-2:30
-2:42
-2:54
-3:06
-3:18
-3:30
-3:42
-3:54
-4:06
-4:18
+* 2:30
+* 2:42
+* 2:54
+* 3:06
+* 3:18
+* 3:30
+* 3:42
+* 3:54
+* 4:06
+* 4:18
 
 **Tuesday December 11th, 2:45-4:45**
 
-2:45
-2:57
-3:09
-3:21
-3:33
-3:45
-3:57
-4:09
-4:21
-4:33
+* 2:45
+* 2:57
+* 3:09
+* 3:21
+* 3:33
+* 3:45
+* 3:57
+* 4:09
+* 4:21
+* 4:33
 
