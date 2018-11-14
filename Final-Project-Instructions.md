@@ -14,6 +14,7 @@ Each student will prepare a final project. This project requires that the studen
 If I sent you a return email, even if it had questions about the proposed work, you got all the points.
 
 **For the final written report (30 points)**
+(Thanks go to [this GA tech rubric](https://www.cc.gatech.edu/~zk15/deep_learning/ProjectRubric.pdf) for inspiration)
 
 Minimum Requirements (10 points)
 * At least one page, single spaced (figures can be added as extra pages, text can go over if you want)
