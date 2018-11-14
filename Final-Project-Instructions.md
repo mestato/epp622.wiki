@@ -94,7 +94,7 @@ Your oral presentation may be quite a while in advance of the project due date. 
 
 10 of the points for your final project will be your participation in grading peers. When you arrive in class, you will be given a google form to fill out for the presentations that day. You will provide a score based on the oral presentation rubric (1-10) for each. For full credit you will need to provide at least one constructive comment about each presentation. "Nice job" and "good job" do not count. Comments that could count might include "The results were a bit confusing, it might help to explain what GBS is" and "Text on the slides was too small to read, recommend enlarging" and "Your voice is very soft, considering asking for a mic or speaking a bit louder." The goal is not to be rude, but to provide constructive feedback.
 
-* 10 - Provide feedback for 20 or more presentations 
+* 10 - Provide feedback for 21 or more presentations 
 * 7 - Provide feedback for 14 or more presentations 
 * 4 - Provide feedback for 7 or more presentations 
 * 0 - Provide feedback for less than 7 presentations
