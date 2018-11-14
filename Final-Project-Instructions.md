@@ -116,11 +116,11 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 * 3:42
 * 3:54 Peters, S
 * 4:06
-* 4:18
+* 4:18 Singh
 
 **Monday December 3rd, 2:30-4:30**
 * 2:30
-* 2:42
+* 2:42 Furches
 * 2:54
 * 3:06 Rafie
 * 3:18 Kapoor
@@ -132,8 +132,8 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 
 **Tuesday December 11th, 2:45-4:45**
 
-* 2:45
-* 2:57
+* 2:45 Tams
+* 2:57 Peters, T
 * 3:09
 * 3:21
 * 3:33 Yao
