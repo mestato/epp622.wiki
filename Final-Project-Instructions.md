@@ -14,28 +14,56 @@ Each student will prepare a final project. This project requires that the studen
 If I sent you a return email, even if it had questions about the proposed work, you got all the points.
 
 **For the final written report (30 points)**
-Minimum Requirements (5 points)
+
+Minimum Requirements (10 points)
 * At least one page, single spaced (figures can be added as extra pages, text can go over if you want)
-* Proper scientific citations and language used throughout
+* Proper scientific citations for the data (if published), any preliminary/background information, and all software/bioinformatics approaches
+* Scientific language used throughout (this should read like a manuscript, not a set of bullet points or a casual email)
 * Proper grammar. If you need help with this, there is a [Student Writing Center](https://writingcenter.utk.edu/).
+* Sections should include Background, Methods, Results and Conclusions
 
 Organization and Formatting (5 points)
-* Excellent
-* Very Good
-* Good
-* Fair
-* Poor
+* 5 - Excellent - points are ordered within sections, flow of logic for the project is clear
+* 3 - Good - points are mostly well ordered, flow of logic for project is present but not completely clear
+* 1 - Poor - an attempt at logic and order was made, but is difficult to understand
+* 0 - No Points - Points are totally unordered, it is impossible to understand logic 
 
-Description of Hypthesis
-Goal and Rationale for the work
-Experimental Design and Methods
-Discussion and Conclusions
+Background - Goals, Rationale, Starting Data (5 points)
+* 5 - Excellent - The project's goals and rationale are clearly stated, the student's motivation for the project is clear, supporting details/prior work relative to the subject are present and cited. Source of data is given and data is described in enough detail to evaluate methodology and whether it supports goals/rationale.
+* 3 - Good - The goals and rationale are mostly clear (some minor confusion only), support details/prior work have largely been appropriately incorporated with only minor exceptions. Data source is given, may be slightly vague.
+* 1 - Poor - Goals and rationale are present but not clear, supporting details/prior work are present but not cited or not relevant to the project, data is not well described or cited appropriately
+* 0 - No Points - At least one of goals, rationale, supporting details/prior work, data description is not present
+
+Methods including Experimental Design (5 points)
+* 5 - Excellent - The project's experimental design and methods are clearly described in a logical order with proper citations, are comprehensive. The experimental design is appropriate and well-designed to the goals of the project and the data available
+* 3 - Good - The experimental design and methods are mostly clear (some minor confusion only or some out of order or some missing citations). Experimental design is mostly appropriate and somewhat aligned with the goals 
+* 1 - Poor - Experimental design and methods are present but not clear (confusing, out of order, missing most or all citations), experimental design is not appropriate to the data or not aligned with the goals
+* 0 - No Points - Experimental design or methods not present
+
+Results and Conclusions (5 points)
+* 5 - Excellent - Clear and thorough interpretation of results, presenting not just raw data but some interpretation. Conclusions tie the initial goals/rationale and the results together to tell a story
+* 3 - Good - Thorough analysis of results but some questions remain, results are mostly complete, conclusions attempt to draw links between goals/rationale and results but are not entirely successful
+* 1 - Poor - Results are present but are not clear, conclusions are present but do not draw links between goals/rationale and results
+* 0 - No Points - Results and/or conclusion missing
+
 
 
 
 **For the code and/or methodology documentation ("lab notebook")**
 
+* 30 - Excellent - 
+* 25 - Very Good - 
+* 20 - Good - 
+* 15 - Fair - 
+* 10 - Poor - 
+* 0 - No Points - no code or methodology given
+
 **For the oral presentation**
+
+* 5 - Excellent - 
+* 3 - Good - 
+* 1 - Poor - 
+* 0 - No Points - 
 
 
 
