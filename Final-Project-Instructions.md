@@ -136,7 +136,7 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 * 2:57
 * 3:09
 * 3:21
-* 3:33
+* 3:33 Yao
 * 3:45
 * 3:57
 * 4:09
