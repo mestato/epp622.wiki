@@ -1,3 +1,7 @@
+**Final projects are due December 11th, 2018 before 5pm.**
+
+(Other than the presentation which will be whatever time slot you are assigned)
+
 ## Description
 Each student will prepare a final project. This project requires that the student identify a bioinformatics research goal and appropriate dataset, execute the project, and prepare a written report with supporting data, analysis methods, code and other documentation. Final project grades are based on a 100 point scale:
 
@@ -19,6 +23,7 @@ If I sent you a return email, even if it had questions about the proposed work, 
 (Thanks go to [this GA tech rubric](https://www.cc.gatech.edu/~zk15/deep_learning/ProjectRubric.pdf) for inspiration)
 
 Minimum Requirements (10 points)
+* Student made reasonable progress toward the stated goal from the preproposal. If the project is not completed, there should have been a solid attempt with significant effort put forth to make progress, and an explanation of the problem given in the document. Because we have 4 in class sessions and I am available for meetings during the project time period, small bugs or easily solvable impediments will not be considered sufficient for not completing the project.
 * At least one page, single spaced (figures can be added as extra pages, text can go over if you want)
 * Proper scientific citations for the data (if published), any preliminary/background information, and all software/bioinformatics approaches
 * Scientific language used throughout (this should read like a manuscript, not a set of bullet points or a casual email)
@@ -56,6 +61,7 @@ Results and Conclusions (5 points)
 
 We discussed reproducible research in class. For your final project, I want to see the principles of reproducibility being followed. This means turning in a type of "lab notebook" that should include:
 
+* Student made reasonable progress toward the stated goal from the preproposal (see above)
 * an organized document that could be followed by you or someone else to complete the project in exactly the same way in the future
 * all steps used to process the data
 * a general description of where the analysis took place. For example, you might state: "The ACF was used for all computational steps. The raw data is located in the folder /nics/d/home/mstaton1/apricot_RNASeq/raw_data and all analysis steps were completed in the folder /nics/d/home/mstaton1/apricot_RNASeq/raw_data."
@@ -63,6 +69,7 @@ We discussed reproducible research in class. For your final project, I want to s
 * source code of any scripts you write
 * software versions and all parameters for each step
 
+Grades will be determined by this rubric:
 
 * 30 - Excellent - all of the above present, I feel confident I could take your raw data and recreate the analysis
 * 25 - Very Good - 80% of the above present, I am confident that with some help from you or reading software manuals, I could create the analysis 
@@ -71,15 +78,65 @@ We discussed reproducible research in class. For your final project, I want to s
 * 10 - Poor - 20% of the above, very little documentation, definitely could not be recreated or published.
 * 0 - No Points - no code or methodology given
 
-**For the oral presentation**
+## For the oral presentation (10 points)
 
-* 5 - Excellent - 
-* 3 - Good - 
-* 1 - Poor - 
-* 0 - No Points - 
+Your oral presentation may be quite a while in advance of the project due date. If you are not done, please give a presentation based on the project you selected, the planned methods, the work you have accomplished so far, and any difficulties you have encountered. 
 
+* 10 - Excellent - Clear, logical explanation of the project, including brief background, methods, results and conclusions. Eye contact with audience, good use of slides as visuals without reading from them, slides do not contain grammatical errors. Poised, clear voice. Answers questions fully, demonstrates knowledge of subject.
+* 7 - Good - Explanation of the project is mostly understandable, and all sections are present. Occasional eye contact, some but not extensive reading from slides, very few errors on slides. Clear voice. Provides general answers to questions but not necessarily totally thorough.
+* 4 - Poor - Explanation of the project is confusing, sections are missing. Little to no eye contact, reading from slides only. Many errors on slides. Cannot provide answers to questions.
+* 0 - No Points - No presentation given.
 
 
 ## Peer grading process
 
+10 of the points for your final project will be taken from the grades your peers give you. They will be averaged to provide this final point value.
+
+10 of the points for your final project will be your participation in grading peers. When you arrive in class, you will be given a google form to fill out for the presentations that day. You will provide a score based on the oral presentation rubric (1-10) for each. For full credit you will need to provide at least one constructive comment about each presentation. "Nice job" and "good job" do not count. Comments that could count might include "The results were a bit confusing, it might help to explain what GBS is" and "Text on the slides was too small to read, recommend enlarging" and "Your voice is very soft, considering asking for a mic or speaking a bit louder." The goal is not to be rude, but to provide constructive feedback.
+
+* 10 - Provide feedback for 20 or more presentations 
+* 7 - Provide feedback for 14 or more presentations 
+* 4 - Provide feedback for 7 or more presentations 
+* 0 - Provide feedback for less than 7 presentations
+
+
+
 ## Presentation time slots
+
+**Wednesday November 28th, 2:30-4:30**
+2:30
+2:42
+2:54
+3:06
+3:18
+3:30
+3:42
+3:54
+4:06
+4:18
+
+**Monday December 3rd, 2:30-4:30**
+2:30
+2:42
+2:54
+3:06
+3:18
+3:30
+3:42
+3:54
+4:06
+4:18
+
+**Tuesday December 11th, 2:45-4:45**
+
+2:45
+2:57
+3:09
+3:21
+3:33
+3:45
+3:57
+4:09
+4:21
+4:33
+
