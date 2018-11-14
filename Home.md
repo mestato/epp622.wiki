@@ -7,6 +7,7 @@ The purpose of this site is to provide a resource for students and instructors p
 [Syllabus Version 2](https://github.com/mestato/epp622/blob/master/2018/EPP622-2018syllabusv2.pdf) - Two students had conflicts with December 5th, so we'll have the last day of presentations on Dec 11th.
 
 [[Final Project Instructions]] - Posted 11/14/18, the full instructions are here for sure
+* [Video](https://youtu.be/G5xzhenP1xs) of in class project instructions
 
 ## Course Materials
 1. [[Wednesday, August 22nd, 2018 - Introduction/ACF Registration]]
@@ -53,7 +54,7 @@ The purpose of this site is to provide a resource for students and instructors p
 22. [[Wednesday, November 7, 2018]] - Guest Lecture
     * [Video](https://youtu.be/-tobYPdpHkY)
 23. Monday, November 12, 2018 - Test 2
-24. Wednesday, November 14, 2018 - Work on Project
+24. Wednesday, November 14, 2018 - Work on Project - See above for project instructions
 25. Monday, November 19, 2018 - Work on Project
 26. Wednesday, November 21, 2018 - Work on Project - No in class meeting
 27. Monday, November 26, 2018 - Work on Project
