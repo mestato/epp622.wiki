@@ -1,12 +1,12 @@
 ## Description
 Each student will prepare a final project. This project requires that the student identify a bioinformatics research goal and appropriate dataset, execute the project, and prepare a written report with supporting data, analysis methods, code and other documentation. Final project grades are based on a 100 point scale:
 
-• One page project proposal – 10 points
-• Final oral presentation – 10 points
-• Final written report – 30 points
-• Code and methodology documentation ("lab notebook") – 30 points
-• Grade from peers – 10 points
-• Providing feedback for other student’s projects – 10 points
+* One page project proposal – 10 points
+* Final oral presentation – 10 points
+* Final written report – 30 points
+* Code and methodology documentation ("lab notebook") – 30 points
+* Grade from peers – 10 points
+* Providing feedback for other student’s projects – 10 points
 
 ## Grading rubric
 
