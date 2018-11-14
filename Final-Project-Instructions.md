@@ -54,11 +54,21 @@ Results and Conclusions (5 points)
 
 ### For the code and/or methodology documentation ("lab notebook")
 
-* 30 - Excellent - 
-* 25 - Very Good - 
-* 20 - Good - 
-* 15 - Fair - 
-* 10 - Poor - 
+We discussed reproducible research in class. For your final project, I want to see the principles of reproducibility being followed. This means turning in a type of "lab notebook" that should include:
+
+* an organized document that could be followed by you or someone else to complete the project in exactly the same way in the future
+* all steps used to process the data
+* a general description of where the analysis took place. For example, you might state: "The ACF was used for all computational steps. The raw data is located in the folder /nics/d/home/mstaton1/apricot_RNASeq/raw_data and all analysis steps were completed in the folder /nics/d/home/mstaton1/apricot_RNASeq/raw_data."
+* all command lines used to execute software, process data or run a script (its not necessary to put all the cd and ls commands, but anything that would be needed to recreate the analysis should be present)
+* source code of any scripts you write
+* software versions and all parameters for each step
+
+
+* 30 - Excellent - all of the above present, I feel confident I could take your raw data and recreate the analysis
+* 25 - Very Good - 80% of the above present, I am confident that with some help from you or reading software manuals, I could create the analysis 
+* 20 - Good - 60% of the above, the majority of the analysis steps are there, but I would definitely need help to recreate
+* 15 - Fair - 40% of the above, major gaps in analysis logic and many missing command lines
+* 10 - Poor - 20% of the above, very little documentation, definitely could not be recreated or published.
 * 0 - No Points - no code or methodology given
 
 **For the oral presentation**
