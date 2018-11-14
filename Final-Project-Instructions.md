@@ -107,14 +107,14 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 
 **Wednesday November 28th, 2:30-4:30**
 
-* 2:30
-* 2:42
+* 2:30 Piacquadio
+* 2:42 Hu X
 * 2:54
 * 3:06
 * 3:18
 * 3:30
 * 3:42
-* 3:54
+* 3:54 Peters, S
 * 4:06
 * 4:18
 
@@ -122,13 +122,13 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 * 2:30
 * 2:42
 * 2:54
-* 3:06
-* 3:18
-* 3:30
-* 3:42
+* 3:06 Rafie
+* 3:18 Kapoor
+* 3:30 Duan
+* 3:42 Hu, J
 * 3:54
 * 4:06
-* 4:18
+* 4:18 Yates, T
 
 **Tuesday December 11th, 2:45-4:45**
 
@@ -137,7 +137,7 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 * 3:09
 * 3:21
 * 3:33 Yao
-* 3:45
+* 3:45 Riley
 * 3:57
 * 4:09
 * 4:21
