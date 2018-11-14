@@ -9,11 +9,12 @@ Each student will prepare a final project. This project requires that the studen
 
 ## Grading rubric
 
-**For the one page project proposal**
+### For the one page project proposal
 
 If I sent you a return email, even if it had questions about the proposed work, you got all the points.
 
-**For the final written report (30 points)**
+### For the final written report (30 points)
+
 (Thanks go to [this GA tech rubric](https://www.cc.gatech.edu/~zk15/deep_learning/ProjectRubric.pdf) for inspiration)
 
 Minimum Requirements (10 points)
@@ -50,7 +51,7 @@ Results and Conclusions (5 points)
 
 
 
-**For the code and/or methodology documentation ("lab notebook")**
+### For the code and/or methodology documentation ("lab notebook")
 
 * 30 - Excellent - 
 * 25 - Very Good - 
