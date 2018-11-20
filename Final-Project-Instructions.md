@@ -22,7 +22,7 @@ If I sent you a return email, even if it had questions about the proposed work, 
 
 (Thanks go to [this GA tech rubric](https://www.cc.gatech.edu/~zk15/deep_learning/ProjectRubric.pdf) for inspiration)
 
-_**Final reports will be examined for plagiarism and/or copied text via iThenticate.**_
+_**Final reports will be examined for plagiarism and/or copied text via iThenticate.** Evidence of academic misconduct will result in a 0 score for the final project._ 
 
 Minimum Requirements (10 points)
 * Student made reasonable progress toward the stated goal from the preproposal. If the project is not completed, there should have been a solid attempt with significant effort put forth to make progress, and an explanation of the problem given in the document. Because we have 4 in class sessions and I am available for meetings during the project time period, small bugs or easily solvable impediments will not be considered sufficient for not completing the project.
