@@ -42,7 +42,7 @@ htseq-count --format=bam \
 --idattr=gene_id \
 ../../RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016140_Aligned.sortedByCoord.out.bam \
 ../../RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.gtf \
-> DRR016140_counts.txt
+> DRR016140.counts.txt
 ```
 
 ### To extract counts from one sorted bam file through job submission to ACF
@@ -66,7 +66,7 @@ htseq-count --format=bam \
 --idattr=gene_id \
 ../../RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016140_Aligned.sortedByCoord.out.bam \
 ../../RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.gtf \
-> DRR016140_counts.txt
+> DRR016140.counts.txt
 ```
 
 ```
