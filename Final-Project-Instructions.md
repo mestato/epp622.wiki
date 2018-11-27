@@ -112,11 +112,11 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 * 2:30 Piacquadio
 * 2:42 Hu X
 * 2:54 Sultana
-* 3:06 Fitzgerald
-* 3:18 Mishra
-* 3:30 Wyman
-* 3:42 Bennett
-* 3:54 Singh
+* 3:06 Mishra
+* 3:18 Wyman
+* 3:30 Bennett
+* 3:42 Singh
+* 3:54 
 * 4:06
 * 4:18 
 
@@ -130,7 +130,7 @@ You should aim for 10 minutes to present, 2 minutes for 1-2 questions.
 * 3:42 Hu, J
 * 3:54 Peters, S
 * 4:06 Yates, T
-* 4:18 
+* 4:18 Fitzgerald
 
 **Tuesday December 11th, 2:45-4:45**
 
